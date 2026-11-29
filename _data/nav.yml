@@ -1,0 +1,13 @@
+# Links in the top menu and the footer, in order.
+- label: About
+  url: /about/
+- label: FAQ
+  url: /faq/
+- label: Grad Unions
+  url: /grad-unions/
+- label: Updates
+  url: /updates/
+- label: Misc
+  url: /misc/
+- label: Contact
+  url: /contact/

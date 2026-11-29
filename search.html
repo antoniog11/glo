@@ -1,0 +1,22 @@
+---
+layout: default
+title: Search
+permalink: /search/
+---
+<header class="page-head">
+  <div class="wrap wrap--narrow">
+    <h1>Search</h1>
+  </div>
+</header>
+
+<div class="band band--paper">
+  <div class="wrap wrap--narrow">
+    <form class="search-form" action="{{ '/search/' | relative_url }}" method="get" role="search">
+      <label for="search-input">Search updates, pages and questions</label>
+      <input id="search-input" type="search" name="q" autocomplete="off" data-index="{{ '/search.json' | relative_url }}">
+    </form>
+    <p class="search-status" id="search-status" role="status"></p>
+    <ol class="search-results" id="search-results"></ol>
+    <noscript><p>Search needs JavaScript. Turn it on in your browser settings, or browse the <a href="{{ '/updates/' | relative_url }}">updates</a>.</p></noscript>
+  </div>
+</div>

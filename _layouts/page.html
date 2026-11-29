@@ -1,0 +1,40 @@
+---
+layout: default
+---
+<header class="page-head">
+  <div class="wrap wrap--narrow">
+    <h1>{{ page.title }}</h1>
+  </div>
+</header>
+
+<div class="band band--paper">
+  <div class="wrap wrap--narrow">
+    <div class="prose">
+{% include site-links.html html=content %}
+    </div>
+
+    {%- if page.contact_details %}
+    {%- assign org = site.data.site %}
+    <dl class="contact-list">
+      {%- if org.email and org.email != "" %}
+      <div>
+        <dt>Email</dt>
+        <dd><a href="mailto:{{ org.email }}">{{ org.email }}</a></dd>
+      </div>
+      {%- endif %}
+      {%- if org.meeting and org.meeting != "" %}
+      <div>
+        <dt>Meetings</dt>
+        <dd>{{ org.meeting }}</dd>
+      </div>
+      {%- endif %}
+      {%- for link in org.links %}
+      <div>
+        <dt>{{ link.label }}</dt>
+        <dd><a href="{{ link.url }}">{{ link.url | remove: "https://" | remove: "www." }}</a></dd>
+      </div>
+      {%- endfor %}
+    </dl>
+    {%- endif %}
+  </div>
+</div>

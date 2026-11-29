@@ -1,0 +1,24 @@
+{%- comment -%}
+  Adds site.baseurl ("/glo") to links and images inside member-written text, so a
+  link typed as [contact us](/contact/) in Pages CMS still works on GitHub Pages.
+  Usage: {% include site-links.html html=some_html %}
+  Leaves full addresses (https://...), protocol-relative ones (//...) and links that
+  already start with the baseurl untouched.
+{%- endcomment -%}
+{%- assign base = site.baseurl | default: "" -%}
+{%- if base == "" -%}
+{{ include.html }}
+{%- else -%}
+{%- assign href_new = 'href="' | append: base | append: '/' -%}
+{%- assign src_new = 'src="' | append: base | append: '/' -%}
+{%- assign href_twice = 'href="' | append: base | append: base | append: '/' -%}
+{%- assign src_twice = 'src="' | append: base | append: base | append: '/' -%}
+{{ include.html
+  | replace: 'href="//', 'href="@@PROTOCOL-RELATIVE@@'
+  | replace: 'src="//', 'src="@@PROTOCOL-RELATIVE@@'
+  | replace: 'href="/', href_new
+  | replace: 'src="/', src_new
+  | replace: href_twice, href_new
+  | replace: src_twice, src_new
+  | replace: '@@PROTOCOL-RELATIVE@@', '//' }}
+{%- endif -%}

@@ -1,0 +1,11 @@
+# Jekyll build output (GitHub Pages builds the site itself)
+_site/
+.jekyll-cache/
+.jekyll-metadata
+.sass-cache/
+
+# Local tool settings
+.claude/
+
+# macOS
+.DS_Store

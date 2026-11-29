@@ -1,0 +1,97 @@
+---
+layout: default
+---
+{%- assign home = site.data.home %}
+
+<section class="hero"{% if home.hero.image and home.hero.image != "" %} style="--hero-image: url('{{ home.hero.image | relative_url }}')"{% endif %}>
+  <div class="wrap">
+    <h1 class="hero__title">{{ home.hero.title }}</h1>
+  </div>
+</section>
+
+{%- if home.announcement.show %}
+<section class="announcement" aria-label="Announcement">
+  <div class="wrap">
+    <p class="announcement__title">{{ home.announcement.title }}</p>
+    <p class="announcement__text">{{ home.announcement.text }}</p>
+    {%- if home.announcement.button_label and home.announcement.button_label != "" %}
+    <a class="btn btn--accent" href="{{ home.announcement.button_url | relative_url }}">{{ home.announcement.button_label }}</a>
+    {%- endif %}
+  </div>
+</section>
+{%- endif %}
+
+<section class="band band--paper">
+  <div class="wrap">
+    <div class="intro">
+      <p class="intro__lead">{{ home.intro.lead }}</p>
+      {%- assign intro_html = home.intro.body | markdownify %}
+      <div class="prose">{% include site-links.html html=intro_html %}</div>
+    </div>
+    <a class="btn btn--wide" href="{{ home.intro.button_url | relative_url }}">{{ home.intro.button_label }}</a>
+  </div>
+</section>
+
+<section class="band band--accent" aria-labelledby="features-title">
+  <div class="wrap">
+    <h2 class="section-title" id="features-title">{{ home.features.title }}</h2>
+    <ul class="feature-grid">
+      {%- for card in home.features.cards %}
+      <li>
+        <a class="feature" href="{{ card.url | relative_url }}">
+          {%- if card.image and card.image != "" %}
+          <img src="{{ card.image | relative_url }}" alt="" loading="lazy">
+          {%- endif %}
+          <span class="feature__title">{{ card.title }}</span>
+        </a>
+      </li>
+      {%- endfor %}
+    </ul>
+  </div>
+</section>
+
+<section class="band band--brand" aria-labelledby="resources-title">
+  <div class="wrap">
+    <h2 class="section-title section-title--center" id="resources-title">{{ home.resources.title }}</h2>
+    <ul class="resource-list">
+      {%- for row in home.resources.rows %}
+      <li>
+        <span class="resource__label">{{ row.label }}</span>
+        <a class="btn btn--light" href="{{ row.url | relative_url }}">{{ row.button_label }}</a>
+      </li>
+      {%- endfor %}
+    </ul>
+  </div>
+</section>
+
+{%- if site.posts.size > 0 %}
+<section class="band band--accent" aria-labelledby="updates-title">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 class="section-title" id="updates-title">Latest updates</h2>
+      <a href="{{ '/updates/' | relative_url }}">See all updates</a>
+    </div>
+    <div class="post-grid">
+      {%- for post in site.posts limit: 3 %}
+      <article class="post-card">
+        {%- if post.image and post.image != "" %}
+        <img src="{{ post.image | relative_url }}" alt="" loading="lazy">
+        {%- endif %}
+        <div class="post-card__body">
+          <p class="post-card__date"><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%B %-d, %Y" }}</time></p>
+          <h3 class="post-card__title"><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
+          <p class="post-card__summary">{{ post.summary | default: post.excerpt | strip_html | normalize_whitespace | truncate: 150 }}</p>
+        </div>
+      </article>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+{%- endif %}
+
+<section class="band band--brand closing">
+  <div class="wrap">
+    <h2 class="section-title">{{ home.closing.title }}</h2>
+    <a class="btn btn--light" href="{{ home.closing.button_url | relative_url }}">{{ home.closing.button_label }}</a>
+  </div>
+</section>

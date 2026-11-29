@@ -1,0 +1,24 @@
+# Jekyll settings. GitHub Pages reads this file when it builds the site.
+# Members never need to touch it: all text, posts and FAQs are edited in Pages CMS.
+
+# The address the site is served from: https://antoniog11.github.io/glo/
+# The repository is named "glo", so GitHub Pages serves the site under /glo.
+# With a custom domain, set url to the domain and baseurl to "".
+url: "https://antoniog11.github.io"
+baseurl: "/glo"
+
+permalink: /updates/:year/:title/   # web address of each post
+future: true                        # publish posts even if their date is in the future
+
+# Layout and address for each kind of file, so the files themselves hold only content.
+defaults:
+  - scope: { path: "", type: posts }
+    values: { layout: post }
+  - scope: { path: about.md }
+    values: { layout: page, permalink: /about/ }
+  - scope: { path: misc.md }
+    values: { layout: page, permalink: /misc/ }
+  - scope: { path: contact.md }
+    values: { layout: page, permalink: /contact/, contact_details: true }
+
+exclude: [README.md]

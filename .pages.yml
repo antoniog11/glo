@@ -1,0 +1,228 @@
+# Pages CMS configuration (https://pagescms.org/docs/).
+# Each entry under "content" becomes a form in the editor at app.pagescms.org.
+
+# Where uploaded images are stored, and the path written into pages.
+media:
+  input: assets/images
+  output: /assets/images
+  categories: [image]
+  rename: safe
+
+content:
+  # ---- Blog posts: one file per post in _posts/ ----
+  - name: posts
+    label: Updates
+    type: collection
+    path: _posts
+    filename: "{year}-{month}-{day}-{primary}.md"
+    view:
+      primary: title
+      sort: date
+      order: desc
+    fields:
+      - { name: title, label: Title, type: string, required: true }
+      - { name: date, label: Date, type: date, required: true }
+      - { name: author, label: Author, type: string }
+      - name: summary
+        label: Summary
+        type: text
+        description: One or two sentences shown in lists and link previews. Leave blank to use the first paragraph.
+      - { name: image, label: Cover image, type: image }
+      - name: body
+        label: Post
+        type: rich-text
+        options: { format: markdown }
+
+  # ---- Home page: every section of the front page ----
+  - name: home
+    label: Home page
+    type: file
+    path: _data/home.yml
+    fields:
+      - name: hero
+        label: Top banner
+        type: object
+        fields:
+          - { name: title, label: Headline, type: string, required: true }
+          - name: image
+            label: Background photo
+            type: image
+            description: Optional. The photo is tinted with the site color so the headline stays readable.
+      - name: announcement
+        label: Announcement bar
+        type: object
+        fields:
+          - { name: show, label: Show the announcement bar, type: boolean, default: true }
+          - { name: title, label: First line, type: string }
+          - { name: text, label: Second line, type: string }
+          - { name: button_label, label: Button text, type: string }
+          - { name: button_url, label: Button link, type: string }
+      - name: intro
+        label: Introduction
+        type: object
+        fields:
+          - { name: lead, label: Large paragraph, type: text }
+          - name: body
+            label: Smaller text
+            type: rich-text
+            options: { format: markdown, media: false }
+          - { name: button_label, label: Button text, type: string }
+          - { name: button_url, label: Button link, type: string }
+      - name: features
+        label: Image cards
+        type: object
+        fields:
+          - { name: title, label: Section heading, type: string }
+          - name: cards
+            label: Cards
+            type: object
+            list:
+              collapsible: { summary: "{title}" }
+            fields:
+              - { name: title, label: Caption, type: string }
+              - { name: image, label: Image, type: image }
+              - { name: url, label: Link, type: string }
+      - name: resources
+        label: Resource buttons
+        type: object
+        fields:
+          - { name: title, label: Section heading, type: string }
+          - name: rows
+            label: Rows
+            type: object
+            list:
+              collapsible: { summary: "{label}" }
+            fields:
+              - { name: label, label: Label, type: string }
+              - { name: button_label, label: Button text, type: string }
+              - { name: url, label: Button link, type: string }
+      - name: closing
+        label: Closing banner
+        type: object
+        fields:
+          - { name: title, label: Headline, type: string }
+          - { name: button_label, label: Button text, type: string }
+          - { name: button_url, label: Button link, type: string }
+
+  # ---- Standalone pages ----
+  - name: pages
+    label: Pages
+    type: group
+    items:
+      - name: about
+        label: About
+        type: file
+        path: about.md
+        fields:
+          - { name: title, label: Title, type: string, required: true }
+          - name: body
+            label: Text
+            type: rich-text
+            options: { format: markdown }
+      - name: contact
+        label: Contact
+        type: file
+        path: contact.md
+        fields:
+          - { name: title, label: Title, type: string, required: true }
+          - name: body
+            label: Text
+            type: rich-text
+            options: { format: markdown }
+      - name: misc
+        label: Misc
+        type: file
+        path: misc.md
+        fields:
+          - { name: title, label: Title, type: string, required: true }
+          - name: body
+            label: Text
+            type: rich-text
+            options: { format: markdown }
+      - name: faq
+        label: FAQ
+        type: file
+        path: _data/faq.yml
+        fields:
+          - name: sections
+            label: Sections
+            type: object
+            list:
+              collapsible: { summary: "{title}" }
+            fields:
+              - { name: title, label: Section heading, type: string }
+              - name: questions
+                label: Questions
+                type: object
+                list:
+                  collapsible: { summary: "{question}" }
+                fields:
+                  - { name: question, label: Question, type: string, required: true }
+                  - name: answer
+                    label: Answer
+                    type: rich-text
+                    options: { format: markdown, media: false }
+          - name: references
+            label: References
+            description: Sources cited in the answers, in the order of their numbers.
+            type: object
+            list:
+              collapsible: { summary: "{label}" }
+            fields:
+              - { name: label, label: Title, type: string, required: true }
+              - { name: url, label: Link, type: string, required: true }
+      - name: grad_unions
+        label: Grad Unions
+        type: file
+        path: _data/grad_unions.yml
+        fields:
+          - { name: title, label: Page title, type: string }
+          - name: intro
+            label: Introduction
+            type: rich-text
+            options: { format: markdown, media: false }
+          - name: unions
+            label: Unions
+            description: The page sorts them by school, so new ones can go anywhere in the list.
+            type: object
+            list:
+              collapsible: { summary: "{school}" }
+            fields:
+              - { name: school, label: School, type: string, required: true }
+              - { name: name, label: Union name, type: string }
+              - { name: short_name, label: Short name, type: string }
+              - { name: local, label: Affiliation and local, type: string, description: "For example: UAW 2322" }
+              - { name: state, label: State, type: string, description: "Two-letter code, for example: OH" }
+
+  # ---- Name, logo and contact details used across the site ----
+  - name: site
+    label: Site settings
+    type: file
+    path: _data/site.yml
+    fields:
+      - { name: name, label: Organization name, type: string, required: true }
+      - name: short_name
+        label: Short name
+        type: string
+        description: Shown in the top-left corner and browser tabs, where the full name is too long. Leave blank to use the full name.
+      - name: logo
+        label: Logo
+        type: image
+        description: Optional. Shown in the top-left corner. Without one, the first letter of the name is used.
+      - name: description
+        label: Short description
+        type: text
+        description: One sentence. Shown by search engines and in link previews.
+      - { name: email, label: Contact email, type: string }
+      - { name: meeting, label: Meeting time and place, type: string }
+      - name: links
+        label: Social links
+        type: object
+        list: true
+        fields:
+          - { name: label, label: Name, type: string }
+          - { name: url, label: Link, type: string }
+      - name: share_image
+        label: Link preview image
+        type: image
+        description: Optional. Shown when someone shares a page that has no cover image.

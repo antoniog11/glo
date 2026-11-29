@@ -1,0 +1,42 @@
+---
+layout: default
+title: FAQ
+permalink: /faq/
+---
+<header class="page-head">
+  <div class="wrap wrap--narrow">
+    <h1>Frequently asked questions</h1>
+  </div>
+</header>
+
+<div class="band band--paper">
+  <div class="wrap wrap--narrow">
+    {%- for section in site.data.faq.sections %}
+    <section class="faq-section">
+      {%- if section.title and section.title != "" %}
+      <h2 class="faq-section__title">{{ section.title }}</h2>
+      {%- endif %}
+      {%- for item in section.questions %}
+      <details class="faq">
+        <summary>{{ item.question }}</summary>
+        {%- assign answer_html = item.answer | markdownify %}
+        <div class="prose">{% include site-links.html html=answer_html %}</div>
+      </details>
+      {%- endfor %}
+    </section>
+    {%- endfor %}
+
+    <p class="faq-more">Didn’t find your question? <a href="{{ '/contact/' | relative_url }}">Contact us</a> and we’ll answer it.</p>
+
+    {%- if site.data.faq.references.size > 0 %}
+    <section class="faq-references">
+      <h2 class="faq-section__title">References</h2>
+      <ol>
+        {%- for ref in site.data.faq.references %}
+        <li><a href="{{ ref.url }}">{{ ref.label }}</a></li>
+        {%- endfor %}
+      </ol>
+    </section>
+    {%- endif %}
+  </div>
+</div>

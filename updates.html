@@ -1,0 +1,35 @@
+---
+layout: default
+title: Updates
+permalink: /updates/
+---
+<header class="page-head">
+  <div class="wrap wrap--narrow">
+    <h1>Updates</h1>
+  </div>
+</header>
+
+<div class="band band--paper">
+  <div class="wrap wrap--narrow">
+    {%- if site.posts.size == 0 %}
+    <p>No updates yet. Check back soon.</p>
+    {%- endif %}
+    <ul class="post-list">
+      {%- for post in site.posts %}
+      <li>
+        <div>
+          <h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
+          <p class="post-list__meta">
+            <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%B %-d, %Y" }}</time>
+            {%- if post.author and post.author != "" %} by {{ post.author }}{% endif %}
+          </p>
+          <p class="post-list__summary">{{ post.summary | default: post.excerpt | strip_html | normalize_whitespace | truncate: 200 }}</p>
+        </div>
+        {%- if post.image and post.image != "" %}
+        <img src="{{ post.image | relative_url }}" alt="" loading="lazy">
+        {%- endif %}
+      </li>
+      {%- endfor %}
+    </ul>
+  </div>
+</div>

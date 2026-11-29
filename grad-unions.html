@@ -1,0 +1,59 @@
+---
+layout: default
+title: Grad Unions
+permalink: /grad-unions/
+---
+{%- assign data = site.data.grad_unions %}
+{%- assign unions = data.unions | sort_natural: "school" %}
+<header class="page-head">
+  <div class="wrap">
+    <h1>{{ data.title | default: "List of graduate unions" }}</h1>
+  </div>
+</header>
+
+<div class="band band--paper">
+  <div class="wrap">
+    {%- if data.intro and data.intro != "" %}
+    {%- assign intro_html = data.intro | markdownify %}
+    <div class="prose">{% include site-links.html html=intro_html %}</div>
+    {%- endif %}
+
+    <div class="union-filter">
+      <label for="union-filter">Find a school, union or state</label>
+      <input id="union-filter" type="search" autocomplete="off" placeholder="For example: Yale, UAW or MA">
+      <p class="union-filter__status" id="union-filter-status" aria-live="polite">{{ unions.size }} unions</p>
+    </div>
+
+    <div class="union-table-wrap">
+      <table class="union-table" id="union-table">
+        <thead>
+          <tr>
+            <th scope="col">School</th>
+            <th scope="col">Union</th>
+            <th scope="col">Affiliation and local</th>
+            <th scope="col">State</th>
+          </tr>
+        </thead>
+        <tbody>
+          {%- for u in unions %}
+          <tr>
+            <th scope="row" data-label="School">{{ u.school }}</th>
+            {%- assign short = "" %}
+            {%- if u.short_name != "" and u.short_name != u.name %}{% assign short = u.short_name %}{% endif %}
+            <td data-label="Union"><span>
+              {%- if u.name != "" and short != "" %}{{ u.name }} <span class="union-table__short">({{ short }})</span>
+              {%- elsif u.name != "" %}{{ u.name }}
+              {%- elsif short != "" %}{{ short }}
+              {%- else %}<span class="union-table__none">Not listed</span>
+              {%- endif -%}
+            </span></td>
+            <td data-label="Affiliation">{{ u.local }}</td>
+            <td data-label="State">{{ u.state }}</td>
+          </tr>
+          {%- endfor %}
+        </tbody>
+      </table>
+    </div>
+    <p class="union-filter__empty" id="union-filter-empty" hidden>No unions match that search. Try a different word or check the spelling.</p>
+  </div>
+</div>

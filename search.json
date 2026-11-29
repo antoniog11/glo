@@ -1,0 +1,43 @@
+---
+layout: null
+permalink: /search.json
+---
+[
+{%- for post in site.posts %}
+  {
+    "title": {{ post.title | jsonify }},
+    "url": {{ post.url | relative_url | jsonify }},
+    "kind": {{ post.date | date: "%B %-d, %Y" | jsonify }},
+    "text": {{ post.content | strip_html | normalize_whitespace | truncate: 4000 | jsonify }}
+  },
+{%- endfor %}
+{%- assign pages = site.pages | where: "layout", "page" %}
+{%- for p in pages %}
+  {
+    "title": {{ p.title | jsonify }},
+    "url": {{ p.url | relative_url | jsonify }},
+    "kind": "Page",
+    "text": {{ p.content | markdownify | strip_html | normalize_whitespace | truncate: 4000 | jsonify }}
+  },
+{%- endfor %}
+{%- for section in site.data.faq.sections %}
+{%- for item in section.questions %}
+  {
+    "title": {{ item.question | jsonify }},
+    "url": {{ '/faq/' | relative_url | jsonify }},
+    "kind": "FAQ",
+    "text": {{ item.answer | markdownify | strip_html | normalize_whitespace | jsonify }}
+  },
+{%- endfor %}
+{%- endfor %}
+{%- for u in site.data.grad_unions.unions %}
+{%- assign q = u.school | uri_escape %}
+  {
+    "title": {{ u.school | jsonify }},
+    "url": {{ '/grad-unions/?q=' | append: q | relative_url | jsonify }},
+    "kind": "Graduate union",
+    "text": {{ u.name | append: " " | append: u.short_name | append: " " | append: u.local | append: " " | append: u.state | normalize_whitespace | jsonify }}
+  },
+{%- endfor %}
+  null
+]
