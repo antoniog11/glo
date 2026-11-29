@@ -1,11 +1,11 @@
 # Jekyll settings. GitHub Pages reads this file when it builds the site.
 # Members never need to touch it: all text, posts and FAQs are edited in Pages CMS.
 
-# The address the site is served from: https://antoniog11.github.io/glo/
-# The repository is named "glo", so GitHub Pages serves the site under /glo.
-# With a custom domain, set url to the domain and baseurl to "".
-url: "https://antoniog11.github.io"
-baseurl: "/glo"
+# The address the site is served from: https://glocwru.org
+# The custom domain is also set in the CNAME file and in the repository's Settings → Pages.
+# Without a custom domain it would be url: "https://antoniog11.github.io" and baseurl: "/glo".
+url: "https://glocwru.org"
+baseurl: ""
 
 # No GitHub Pages theme. Without this line GitHub adds its default "Primer" theme,
 # whose stylesheet replaces this site's assets/css/style.css.
