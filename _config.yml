@@ -7,6 +7,10 @@
 url: "https://antoniog11.github.io"
 baseurl: "/glo"
 
+# No GitHub Pages theme. Without this line GitHub adds its default "Primer" theme,
+# whose stylesheet replaces this site's assets/css/style.css.
+theme: null
+
 permalink: /updates/:year/:title/   # web address of each post
 future: true                        # publish posts even if their date is in the future
 
