@@ -1,11 +1,5 @@
 title: List of graduate unions
-intro: >+
-  Besides the contracts mentioned on our [About page](/about/), there are over
-  150 graduate unions across the country. Type in the box to find a school,
-  union or state.
-
-
-
+intro: >
   <iframe
     src="https://raw.githack.com/mattl10687-ship-it/grad_map/main/.github/workflows/US_Grad_Unions_Map.html"
     width="100%"
@@ -15,6 +9,10 @@ intro: >+
     title="US Graduate Student Union Map">
   </iframe>
 
+
+  Besides the contracts mentioned on our [About page](/about/), there are over
+  150 graduate unions across the country. Type in the box to find a school,
+  union or state.
 unions:
   - school: American University
     name: Graduate Student Workers Union
