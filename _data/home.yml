@@ -1,6 +1,5 @@
 hero:
   title: The organization for graduate students at Case Western Reserve University
-  image: ""
 announcement:
   show: true
   title: "Your announcement headline goes here:"
@@ -8,25 +7,15 @@ announcement:
   button_label: Read the announcement
   button_url: /updates/
 intro:
-  lead: Use this paragraph to say who your organization is, who it represents, and how many people are part of it. Keep it to two or three sentences.
-  body: |
-    Use this smaller paragraph for what you have done so far and what you are working toward. Name real things: events you run, problems you have solved, wins you are proud of.
-
-    New here? Start with the [frequently asked questions](/faq/).
+  lead: Want to be a part of our union?
+  body: "Join our union here:"
   button_label: Join the organization
-  button_url: /contact/
+  button_url: https://docs.google.com/forms/d/e/1FAIpQLSdAHwnZgJeUp01a_Hxu_4F8avwnk7XPx-jCT6jkXnesoGgJVg/viewform
 features:
   title: What we’re working on
   cards:
-    - title: First campaign or project
-      image: /assets/images/placeholder-1.svg
-      url: /updates/
-    - title: Second campaign or project
-      image: /assets/images/placeholder-2.svg
-      url: /updates/
-    - title: Third campaign or project
-      image: /assets/images/placeholder-3.svg
-      url: /updates/
+    - title: "Tell us your priorities here:"
+      url: https://docs.google.com/forms/d/e/1FAIpQLSfZlxSg5H6k3o9eBM9ccyu3f7gfhQDnApVZFvMkiqj9jiGnGw/viewform
 resources:
   title: Resources for members
   rows:
@@ -40,6 +29,6 @@ resources:
       button_label: Browse documents
       url: /misc/
 closing:
-  title: Want to get involved?
+  title: Have any questions? Want to get involved?
   button_label: Contact us
   button_url: /contact/
