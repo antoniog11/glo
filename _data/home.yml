@@ -1,7 +1,7 @@
 hero:
   title: The organization for graduate students at Case Western Reserve University
 announcement:
-  show: true
+  show: false
   title: "Your announcement headline goes here:"
   text: add the one detail people need to know
   button_label: Read the announcement
