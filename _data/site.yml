@@ -1,12 +1,13 @@
 name: Graduate Labor Organization at Case Western Reserve University (GLO-CWRU)
 short_name: GLO-CWRU
-logo: ""
-description: Graduate student members from across all schools and departments at CWRU, fighting for better pay, benefits, working conditions, and protections for all graduate students.
+description: >-
+  Graduate student members from across all schools and departments at CWRU,
+  fighting for better pay, benefits, working conditions, and protections for all
+  graduate students.
 email: glocwru@gmail.com
 meeting: Thursdays at 6 pm in the Robbins graduate student lounge and on Zoom.
 links:
+  - label: Meeting Zoom link
+    url: https://tr.ee/ocpxTPbXxv
   - label: Instagram
     url: https://www.instagram.com/
-  - label: Discord
-    url: https://discord.com/
-share_image: ""
