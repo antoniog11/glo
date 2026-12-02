@@ -1,783 +1,725 @@
-# Graduate unions shown on the Grad Unions page (/grad-unions/), sorted by school on the page.
-# Edit in Pages CMS under Pages -> Grad Unions, or add an entry here with the same five fields.
-
 title: List of graduate unions
-intro: |
-  Besides the contracts mentioned on our [About page](/about/), there are over 150 graduate unions across the country. Type in the box to find a school, union or state.
+intro: >+
+  Besides the contracts mentioned on our [About page](/about/), there are over
+  150 graduate unions across the country. Type in the box to find a school,
+  union or state.
+
+
+
+  <iframe
+    src="https://raw.githack.com/mattl10687-ship-it/grad_map/main/.github/workflows/US_Grad_Unions_Map.html"
+    width="100%"
+    height="750"
+    style="border: none; width: 100%;"
+    loading="lazy"
+    title="US Graduate Student Union Map">
+  </iframe>
 
 unions:
-  - school: "American University"
-    name: "Graduate Student Workers Union"
-    short_name: ""
-    local: "SEIU 500"
-    state: "DC"
-  - school: "Arizona State University"
-    name: "United Campus Workers of Arizona"
-    short_name: ""
-    local: "CWA 7065"
-    state: "AZ"
-  - school: "Auburn University"
-    name: "United Campus Workers of Alabama at Auburn University"
-    short_name: "UCW Auburn"
-    local: "CWA 3965"
-    state: "AL"
-  - school: "Austin Peay State University"
-    name: "United Campus Workers of Tennessee"
-    short_name: ""
-    local: "CWA 3865"
-    state: "TN"
-  - school: "Boston College"
-    name: "Boston College Graduate Employees Union"
-    short_name: "BCGEU"
-    local: "UAW"
-    state: "MA"
-  - school: "Boston University"
-    name: "Boston University Graduate Workers Union"
-    short_name: "BUGWU"
-    local: "SEIU 509"
-    state: "MA"
-  - school: "Brandeis University"
-    name: ""
-    short_name: ""
-    local: "SEIU 509"
-    state: "MA"
-  - school: "Brown University"
-    name: "Graduate Labor Organization"
-    short_name: "GLO"
-    local: "AFT 6516"
-    state: "RI"
-  - school: "California State University System"
-    name: "Academic Student Employees"
-    short_name: "ASE"
-    local: "UAW 4123"
-    state: "CA"
-  - school: "Central Michigan University"
-    name: "Graduate Student Union"
-    short_name: "GSU"
-    local: "AFT 6522"
-    state: "MI"
-  - school: "Chattanooga State Community College"
-    name: "United Campus Workers of Tennessee"
-    short_name: ""
-    local: "CWA 3865"
-    state: "TN"
-  - school: "City University of New York (CUNY)"
-    name: "Graduate Center Chapter of the Professional Staff Congress"
-    short_name: "PSC GC"
-    local: "AFT 2334"
-    state: "NY"
-  - school: "Clark University"
-    name: "Clark University Graduate Workers United"
-    short_name: ""
-    local: "IBT 170"
-    state: "MA"
-  - school: "College of William & Mary"
-    name: "United Campus Workers of Virginia"
-    short_name: ""
-    local: "CWA 2265"
-    state: "VA"
-  - school: "Colorado State University"
-    name: "Graduate Workers Organizing Cooperative"
-    short_name: "GWOK"
-    local: ""
-    state: "CO"
-  - school: "Columbia University"
-    name: "Student Workers of Columbia"
-    short_name: "SWC"
-    local: "UAW 2710"
-    state: "NY"
-  - school: "Columbus State University"
-    name: "United Campus Workers of Georgia"
-    short_name: ""
-    local: "CWA 3265"
-    state: "GA"
-  - school: "Cornell University"
-    name: "Cornell Graduate Students United"
-    short_name: "CGSU-UE"
-    local: "UE 300"
-    state: "NY"
-  - school: "Dartmouth College"
-    name: "Graduate Organized Laborers at Dartmouth"
-    short_name: "GOLD"
-    local: "UE 261"
-    state: "NH"
-  - school: "Duke University"
-    name: "Duke Graduate Students Union"
-    short_name: ""
-    local: "SEIU 27"
-    state: "NC"
-  - school: "East Tennessee State University"
-    name: "United Campus Workers of Tennessee"
-    short_name: ""
-    local: "CWA 3865"
-    state: "TN"
-  - school: "Eastern Kentucky University"
-    name: "United Campus Workers of Kentucky"
-    short_name: "UCWKY-EKU (?)"
-    local: "CWA 3365"
-    state: "KY"
-  - school: "Emerson College"
-    name: "Emerson College Student Union"
-    short_name: "ECSU"
-    local: "independent"
-    state: "MA"
-  - school: "Emory University"
-    name: "EmoryUnite!"
-    short_name: ""
-    local: "SEIU 29"
-    state: "GA"
-  - school: "Florida A&M University"
-    name: "Graduate Assistants United"
-    short_name: "GAU"
-    local: "NEA/AFT"
-    state: "FL"
-  - school: "Florida State University"
-    name: "Graduate Assistants United"
-    short_name: "GAU"
-    local: "NEA/AFT"
-    state: "FL"
-  - school: "Fordham University"
-    name: "Fordham Graduate Student Workers"
-    short_name: "FGSW"
-    local: "CWA 1104"
-    state: "NY"
-  - school: "George Washington University"
-    name: "Graduate Workers United"
-    short_name: "GWU"
-    local: "(?)"
-    state: "DC"
-  - school: "Georgetown University"
-    name: "Georgetown Alliance of Graduate Employees"
-    short_name: "GAGE"
-    local: "AFT 6440"
-    state: "DC"
-  - school: "Georgia College & State University"
-    name: "United Campus Workers of Georgia"
-    short_name: "UCWGA-GCSU"
-    local: "CWA 3265"
-    state: "GA"
-  - school: "Georgia Gwinnett College"
-    name: "United Campus Workers of Georgia"
-    short_name: "UCWGA-GGC"
-    local: "CWA 3265"
-    state: "GA"
-  - school: "Georgia Institute of Technology (GA Tech)"
-    name: "United Campus Workers of Georgia"
-    short_name: "UCWGA-GT"
-    local: "CWA 3265"
-    state: "GA"
-  - school: "Georgia Southern University"
-    name: "United Campus Workers of Georgia"
-    short_name: ""
-    local: "CWA 3265"
-    state: "GA"
-  - school: "Georgia Southwestern State University"
-    name: "United Campus Workers of Georgia"
-    short_name: "UCWGSW"
-    local: "CWA 3265"
-    state: "GA"
-  - school: "Georgia State University"
-    name: "United Campus Workers of Georgia"
-    short_name: "UCWGA-GSU"
-    local: "CWA 3265"
-    state: "GA"
-  - school: "Georgia State University Perimeter College"
-    name: "United Campus Workers of Georgia"
-    short_name: ""
-    local: "CWA 3265"
-    state: "GA"
-  - school: "Harvard University"
-    name: "Harvard Graduate Students Union"
-    short_name: "HGSU"
-    local: "UAW 5118"
-    state: "MA"
-  - school: "Icahn School of Medicine at Mount Sinai"
-    name: "Sinai Student Workers"
-    short_name: "SSW"
-    local: "UAW"
-    state: "NY"
-  - school: "Illinois State University"
-    name: "Graduate Workers Union"
-    short_name: "GWU"
-    local: "SEIU 73"
-    state: "IL"
-  - school: "Indiana University - Bloomington"
-    name: "Indiana Graduate Workers Coalition"
-    short_name: ""
-    local: "UE"
-    state: "IN"
-  - school: "Johns Hopkins University"
-    name: "Teachers and Researchers United"
-    short_name: "TRU"
-    local: "UE 197"
-    state: "MD"
-  - school: "Kennesaw State University"
-    name: "United Campus Workers of Georgia"
-    short_name: "UCWGA-KSU"
-    local: "CWA 3265"
-    state: "GA"
-  - school: "Kentucky Community & Technical College System"
-    name: "United Campus Workers of Kentucky"
-    short_name: ""
-    local: "CWA 3365"
-    state: "KY"
-  - school: "Lemoyne-Owen College"
-    name: "United Campus Workers of Tennessee"
-    short_name: ""
-    local: "CWA 3865"
-    state: "TN"
-  - school: "Louisiana State University"
-    name: "United Campus Workers of Louisiana"
-    short_name: ""
-    local: "CWA 3465"
-    state: "LA"
-  - school: "Loyola University Chicago"
-    name: "Loyola Graduate Workers' Union"
-    short_name: "LGWU"
-    local: "SEIU 73"
-    state: "IL"
-  - school: "Massachusetts Institute of Technology (MIT)"
-    name: "Graduate Student Union"
-    short_name: "GSU"
-    local: "UE 256"
-    state: "MA"
-  - school: "Michigan State University"
-    name: "Graduate Employees Union"
-    short_name: "GEU"
-    local: "AFT 6196"
-    state: "MI"
-  - school: "Middle Tennessee State University"
-    name: "United Campus Workers of Tennessee"
-    short_name: ""
-    local: "CWA 3865"
-    state: "TN"
-  - school: "Mississippi State University"
-    name: "United Campus Workers of Mississippi"
-    short_name: ""
-    local: "CWA 3565"
-    state: "MS"
-  - school: "Montana State University"
-    name: "Graduate Employee Organization"
-    short_name: "GEO"
-    local: "AFT 7756"
-    state: "MT"
-  - school: "Morehead State University"
-    name: "United Campus Workers of Kentucky"
-    short_name: ""
-    local: "CWA 3365"
-    state: "KY"
-  - school: "Murray State University"
-    name: "United Campus Workers of Kentucky"
-    short_name: ""
-    local: "CWA 3365"
-    state: "KY"
-  - school: "New Jersey Institute of Technology"
-    name: "Graduate Student & Research Employee Unit"
-    short_name: "GSRE"
-    local: "AFT/AAUP 6323(?)"
-    state: "NJ"
-  - school: "New Mexico State University"
-    name: "Graduate Workers United"
-    short_name: "GWU"
-    local: "UE 1498"
-    state: "NM"
-  - school: "New York University (NYU)"
-    name: "Graduate Student Organizing Committee"
-    short_name: "GSOC"
-    local: "UAW 2110"
-    state: "NY"
-  - school: "North Carolina State University"
-    name: "NC State Graduate Workers Union"
-    short_name: ""
-    local: "UE 150"
-    state: "NC"
-  - school: "Northeastern University"
-    name: "Graduate Employees of Northeastern University"
-    short_name: "GENU"
-    local: "UAW"
-    state: "MA"
-  - school: "Northern Arizona University"
-    name: "University Union of Northern Arizona"
-    short_name: "UUNA"
-    local: "AFT 5196"
-    state: "AZ"
-  - school: "Northwestern University"
-    name: "Northwestern University Graduate Workers"
-    short_name: "NUGW"
-    local: "UE 1122"
-    state: "IL"
-  - school: "Oregon Health & Science University"
-    name: "Graduate Researchers United"
-    short_name: "GRU"
-    local: "AFSCME 402"
-    state: "OR"
-  - school: "Oregon State University"
-    name: "Coalition of Graduate Employees"
-    short_name: "CGE"
-    local: "AFT 6069"
-    state: "OR"
-  - school: "Pellissippi State Community College"
-    name: "United Campus Workers of Tennessee"
-    short_name: ""
-    local: "CWA 3865"
-    state: "TN"
-  - school: "Pennsylvania State University"
-    name: "Coalition of Graduate Employees at Pennsylvania State University"
-    short_name: "CGEPSU"
-    local: "To be decided"
-    state: "PA"
-  - school: "Portland State University"
-    name: "Graduate Employees Union"
-    short_name: "GEU"
-    local: "AFT/AAUP 6666"
-    state: "OR"
-  - school: "Princeton University"
-    name: "Princeton Graduate Students United"
-    short_name: "PGSU"
-    local: "UE"
-    state: "NJ"
-  - school: "Purdue University"
-    name: "Graduate Rights and Our Well-Being"
-    short_name: "GROW"
-    local: "(?)"
-    state: "IN"
-  - school: "Rutgers University"
-    name: "Rutgers AAUP-AFT Academic Worker Union"
-    short_name: "Rutgers AAUP"
-    local: "AFT/AAUP 6323"
-    state: "NJ"
-  - school: "Saint Louis University"
-    name: "Graduate Workers SLU Union"
-    short_name: "SLUUnion"
-    local: "UAW"
-    state: "MO"
-  - school: "Southern Illinois University at Carbondale"
-    name: "Graduate Assistants United"
+  - school: American University
+    name: Graduate Student Workers Union
+    local: SEIU 500
+    state: DC
+  - school: Arizona State University
+    name: United Campus Workers of Arizona
+    local: CWA 7065
+    state: AZ
+  - school: Auburn University
+    name: United Campus Workers of Alabama at Auburn University
+    short_name: UCW Auburn
+    local: CWA 3965
+    state: AL
+  - school: Austin Peay State University
+    name: United Campus Workers of Tennessee
+    local: CWA 3865
+    state: TN
+  - school: Boston College
+    name: Boston College Graduate Employees Union
+    short_name: BCGEU
+    local: UAW
+    state: MA
+  - school: Boston University
+    name: Boston University Graduate Workers Union
+    short_name: BUGWU
+    local: SEIU 509
+    state: MA
+  - school: Brandeis University
+    local: SEIU 509
+    state: MA
+  - school: Brown University
+    name: Graduate Labor Organization
+    short_name: GLO
+    local: AFT 6516
+    state: RI
+  - school: California State University System
+    name: Academic Student Employees
+    short_name: ASE
+    local: UAW 4123
+    state: CA
+  - school: Central Michigan University
+    name: Graduate Student Union
+    short_name: GSU
+    local: AFT 6522
+    state: MI
+  - school: Chattanooga State Community College
+    name: United Campus Workers of Tennessee
+    local: CWA 3865
+    state: TN
+  - school: City University of New York (CUNY)
+    name: Graduate Center Chapter of the Professional Staff Congress
+    short_name: PSC GC
+    local: AFT 2334
+    state: NY
+  - school: Clark University
+    name: Clark University Graduate Workers United
+    local: IBT 170
+    state: MA
+  - school: College of William & Mary
+    name: United Campus Workers of Virginia
+    local: CWA 2265
+    state: VA
+  - school: Colorado State University
+    name: Graduate Workers Organizing Cooperative
+    short_name: GWOK
+    state: CO
+  - school: Columbia University
+    name: Student Workers of Columbia
+    short_name: SWC
+    local: UAW 2710
+    state: NY
+  - school: Columbus State University
+    name: United Campus Workers of Georgia
+    local: CWA 3265
+    state: GA
+  - school: Cornell University
+    name: Cornell Graduate Students United
+    short_name: CGSU-UE
+    local: UE 300
+    state: NY
+  - school: Dartmouth College
+    name: Graduate Organized Laborers at Dartmouth
+    short_name: GOLD
+    local: UE 261
+    state: NH
+  - school: Duke University
+    name: Duke Graduate Students Union
+    local: SEIU 27
+    state: NC
+  - school: East Tennessee State University
+    name: United Campus Workers of Tennessee
+    local: CWA 3865
+    state: TN
+  - school: Eastern Kentucky University
+    name: United Campus Workers of Kentucky
+    short_name: UCWKY-EKU (?)
+    local: CWA 3365
+    state: KY
+  - school: Emerson College
+    name: Emerson College Student Union
+    short_name: ECSU
+    local: independent
+    state: MA
+  - school: Emory University
+    name: EmoryUnite!
+    local: SEIU 29
+    state: GA
+  - school: Florida A&M University
+    name: Graduate Assistants United
+    short_name: GAU
+    local: NEA/AFT
+    state: FL
+  - school: Florida State University
+    name: Graduate Assistants United
+    short_name: GAU
+    local: NEA/AFT
+    state: FL
+  - school: Fordham University
+    name: Fordham Graduate Student Workers
+    short_name: FGSW
+    local: CWA 1104
+    state: NY
+  - school: George Washington University
+    name: Graduate Workers United
+    short_name: GWU
+    local: (?)
+    state: DC
+  - school: Georgetown University
+    name: Georgetown Alliance of Graduate Employees
+    short_name: GAGE
+    local: AFT 6440
+    state: DC
+  - school: Georgia College & State University
+    name: United Campus Workers of Georgia
+    short_name: UCWGA-GCSU
+    local: CWA 3265
+    state: GA
+  - school: Georgia Gwinnett College
+    name: United Campus Workers of Georgia
+    short_name: UCWGA-GGC
+    local: CWA 3265
+    state: GA
+  - school: Georgia Institute of Technology (GA Tech)
+    name: United Campus Workers of Georgia
+    short_name: UCWGA-GT
+    local: CWA 3265
+    state: GA
+  - school: Georgia Southern University
+    name: United Campus Workers of Georgia
+    local: CWA 3265
+    state: GA
+  - school: Georgia Southwestern State University
+    name: United Campus Workers of Georgia
+    short_name: UCWGSW
+    local: CWA 3265
+    state: GA
+  - school: Georgia State University
+    name: United Campus Workers of Georgia
+    short_name: UCWGA-GSU
+    local: CWA 3265
+    state: GA
+  - school: Georgia State University Perimeter College
+    name: United Campus Workers of Georgia
+    local: CWA 3265
+    state: GA
+  - school: Harvard University
+    name: Harvard Graduate Students Union
+    short_name: HGSU
+    local: UAW 5118
+    state: MA
+  - school: Icahn School of Medicine at Mount Sinai
+    name: Sinai Student Workers
+    short_name: SSW
+    local: UAW
+    state: NY
+  - school: Illinois State University
+    name: Graduate Workers Union
+    short_name: GWU
+    local: SEIU 73
+    state: IL
+  - school: Indiana University - Bloomington
+    name: Indiana Graduate Workers Coalition
+    local: UE
+    state: IN
+  - school: Johns Hopkins University
+    name: Teachers and Researchers United
+    short_name: TRU
+    local: UE 197
+    state: MD
+  - school: Kennesaw State University
+    name: United Campus Workers of Georgia
+    short_name: UCWGA-KSU
+    local: CWA 3265
+    state: GA
+  - school: Kentucky Community & Technical College System
+    name: United Campus Workers of Kentucky
+    local: CWA 3365
+    state: KY
+  - school: Lemoyne-Owen College
+    name: United Campus Workers of Tennessee
+    local: CWA 3865
+    state: TN
+  - school: Louisiana State University
+    name: United Campus Workers of Louisiana
+    local: CWA 3465
+    state: LA
+  - school: Loyola University Chicago
+    name: Loyola Graduate Workers' Union
+    short_name: LGWU
+    local: SEIU 73
+    state: IL
+  - school: Massachusetts Institute of Technology (MIT)
+    name: Graduate Student Union
+    short_name: GSU
+    local: UE 256
+    state: MA
+  - school: Michigan State University
+    name: Graduate Employees Union
+    short_name: GEU
+    local: AFT 6196
+    state: MI
+  - school: Middle Tennessee State University
+    name: United Campus Workers of Tennessee
+    local: CWA 3865
+    state: TN
+  - school: Mississippi State University
+    name: United Campus Workers of Mississippi
+    local: CWA 3565
+    state: MS
+  - school: Montana State University
+    name: Graduate Employee Organization
+    short_name: GEO
+    local: AFT 7756
+    state: MT
+  - school: Morehead State University
+    name: United Campus Workers of Kentucky
+    local: CWA 3365
+    state: KY
+  - school: Murray State University
+    name: United Campus Workers of Kentucky
+    local: CWA 3365
+    state: KY
+  - school: New Jersey Institute of Technology
+    name: Graduate Student & Research Employee Unit
+    short_name: GSRE
+    local: AFT/AAUP 6323(?)
+    state: NJ
+  - school: New Mexico State University
+    name: Graduate Workers United
+    short_name: GWU
+    local: UE 1498
+    state: NM
+  - school: New York University (NYU)
+    name: Graduate Student Organizing Committee
+    short_name: GSOC
+    local: UAW 2110
+    state: NY
+  - school: North Carolina State University
+    name: NC State Graduate Workers Union
+    local: UE 150
+    state: NC
+  - school: Northeastern University
+    name: Graduate Employees of Northeastern University
+    short_name: GENU
+    local: UAW
+    state: MA
+  - school: Northern Arizona University
+    name: University Union of Northern Arizona
+    short_name: UUNA
+    local: AFT 5196
+    state: AZ
+  - school: Northwestern University
+    name: Northwestern University Graduate Workers
+    short_name: NUGW
+    local: UE 1122
+    state: IL
+  - school: Oregon Health & Science University
+    name: Graduate Researchers United
+    short_name: GRU
+    local: AFSCME 402
+    state: OR
+  - school: Oregon State University
+    name: Coalition of Graduate Employees
+    short_name: CGE
+    local: AFT 6069
+    state: OR
+  - school: Pellissippi State Community College
+    name: United Campus Workers of Tennessee
+    local: CWA 3865
+    state: TN
+  - school: Pennsylvania State University
+    name: Coalition of Graduate Employees at Pennsylvania State University
+    short_name: CGEPSU
+    local: To be decided
+    state: PA
+  - school: Portland State University
+    name: Graduate Employees Union
+    short_name: GEU
+    local: AFT/AAUP 6666
+    state: OR
+  - school: Princeton University
+    name: Princeton Graduate Students United
+    short_name: PGSU
+    local: UE
+    state: NJ
+  - school: Purdue University
+    name: Graduate Rights and Our Well-Being
+    short_name: GROW
+    local: (?)
+    state: IN
+  - school: Rutgers University
+    name: Rutgers AAUP-AFT Academic Worker Union
+    short_name: Rutgers AAUP
+    local: AFT/AAUP 6323
+    state: NJ
+  - school: Saint Louis University
+    name: Graduate Workers SLU Union
+    short_name: SLUUnion
+    local: UAW
+    state: MO
+  - school: Southern Illinois University at Carbondale
+    name: Graduate Assistants United
     short_name: "[97][98]"
-    local: "NEA"
-    state: "IL"
-  - school: "Southern Illinois University Edwardsville"
-    name: "SIUE Graduate Workers Forward"
-    short_name: ""
-    local: "SEIU 73"
-    state: "IL"
-  - school: "Southwest Tennessee Community College"
-    name: "United Campus Workers of Tennessee"
-    short_name: ""
-    local: "CWA 3865"
-    state: "TN"
-  - school: "Stanford University"
-    name: "Stanford Graduate Workers Union"
-    short_name: "SGWU"
-    local: "UE 1043"
-    state: "CA"
-  - school: "State University of New York (SUNY)"
-    name: "Graduate Student Employees Union"
-    short_name: "GSEU"
-    local: "CWA 1104"
-    state: "NY"
-  - school: "Stony Brook University"
-    name: "Research Assistants Union"
-    short_name: "RA Union"
-    local: "CWA 1104"
-    state: "NY"
-  - school: "Syracuse University"
-    name: "Syracuse Graduate Employees United"
-    short_name: "SGEU"
-    local: "SEIU 200 United"
-    state: "NY"
-  - school: "Temple University"
-    name: "Temple University Graduate Students' Association"
-    short_name: "TUGSA"
-    local: "AFT 6290"
-    state: "PA"
-  - school: "Tennessee State University"
-    name: "United Campus Workers of Tennessee"
-    short_name: ""
-    local: "CWA 3865"
-    state: "TN"
-  - school: "Tennessee Tech University"
-    name: "United Campus Workers of Tennessee"
-    short_name: ""
-    local: "CWA 3865"
-    state: "TN"
-  - school: "Texas A&M"
-    name: "Texas A&M Graduate Workers Union"
-    short_name: ""
-    local: "independent"
-    state: "TX"
-  - school: "The New School"
-    name: "Student Employees at The New School"
-    short_name: "SENS"
-    local: "UAW 7902"
-    state: "NY"
-  - school: "Troy University"
-    name: ""
-    short_name: ""
-    local: ""
-    state: "AL"
-  - school: "Tufts University"
-    name: "Tufts University Graduate Workers Union"
-    short_name: "TUGWU"
-    local: "SEIU 509"
-    state: "MA"
-  - school: "Tulane University"
-    name: "Solidarity Tulane"
-    short_name: ""
-    local: "independent"
-    state: "LA"
-  - school: "University of Alabama"
-    name: "United Campus Workers of Alabama - University of Alabama"
-    short_name: "UCWAL - UA"
-    local: "CWA 3965"
-    state: "AL"
-  - school: "University of Alabama at Birmingham"
-    name: ""
-    short_name: ""
-    local: ""
-    state: "AL"
-  - school: "University of Alaska"
-    name: "Alaskan Graduate Workers Association"
-    short_name: "AGWA"
-    local: "UAW"
-    state: "AK"
-  - school: "University of Arizona"
-    name: "United Campus Workers of Arizona"
-    short_name: ""
-    local: "CWA 7065"
-    state: "AZ"
-  - school: "University of Arkansas"
-    name: "Fayetteville Education Association"
-    short_name: ""
-    local: "NEA 965"
-    state: "AR"
-  - school: "University of California system"
-    name: "Academic Student Employees"
-    short_name: "ASE"
-    local: "UAW 4811"
-    state: "CA"
-  - school: "University of California system"
-    name: "Student Researchers (Student Researchers United-UAW)"
-    short_name: "SR"
-    local: "UAW 4811"
-    state: "CA"
-  - school: "University of Chicago"
-    name: "Graduate Students United [115]"
-    short_name: "GSU"
-    local: "UE 1103"
-    state: "IL"
-  - school: "University of Colorado Boulder"
-    name: "United Campus Workers Colorado"
-    short_name: ""
-    local: "CWA 7799"
-    state: "CO"
-  - school: "University of Connecticut (UConn)"
-    name: "Graduate Employee & Postdoc Union"
-    short_name: "GEU"
-    local: "UAW 6950"
-    state: "CT"
-  - school: "University of Florida"
-    name: "Graduate Assistants United [119]"
-    short_name: "GAU"
-    local: "NEA/AFT"
-    state: "FL"
-  - school: "University of Georgia"
-    name: "United Campus Workers of Georgia"
-    short_name: "UCWGA-UGA"
-    local: "CWA 3265"
-    state: "GA"
-  - school: "University of Hawai'i at Mānoa"
-    name: "Academic Labor United [121]"
-    short_name: ""
-    local: ""
-    state: "HI"
-  - school: "University of Illinois Chicago"
-    name: "Graduate Employees Organization"
-    short_name: "GEO"
-    local: "AFT 6297"
-    state: "IL"
-  - school: "University of Illinois Springfield"
-    name: "Association of Graduate Employees"
-    short_name: ""
-    local: "AFT 4100"
-    state: "IL"
-  - school: "University of Illinois Urbana-Champaign"
-    name: "Graduate Employees' Organization"
-    short_name: "GEO"
-    local: "AFT 6300"
-    state: "IL"
-  - school: "University of Iowa"
-    name: "Campaign to Organize Graduate Students"
-    short_name: "COGS"
-    local: "UE 896"
-    state: "IA"
-  - school: "University of Kansas"
-    name: "Graduate Teaching Assistants Coalition"
-    short_name: "GTAC"
-    local: "AFT 6403"
-    state: "KS"
-  - school: "University of Kentucky"
-    name: "United Campus Workers of Kentucky"
-    short_name: ""
-    local: "CWA 3365"
-    state: "KY"
-  - school: "University of Louisville"
-    name: "United Campus Workers of Kentucky"
-    short_name: ""
-    local: "CWA 3365"
-    state: "KY"
-  - school: "University of Maine"
-    name: "University of Maine Graduate Workers Union"
-    short_name: "UMGWU"
-    local: "UAW"
-    state: "ME"
-  - school: "University of Maryland"
-    name: "University of Maryland Graduate Labor Union"
-    short_name: ""
-    local: "UAW"
-    state: "MD"
-  - school: "University of Massachusetts Amherst"
-    name: "Graduate Employee Organization"
-    short_name: "GEO"
-    local: "UAW 2322"
-    state: "MA"
-  - school: "University of Massachusetts Boston"
-    name: "Graduate Employee Organization"
-    short_name: "GEO"
-    local: "UAW 1596"
-    state: "MA"
-  - school: "University of Massachusetts Dartmouth"
-    name: ""
-    short_name: ""
-    local: "AFT 6350"
-    state: "MA"
-  - school: "University of Massachusetts Lowell"
-    name: "Graduate Employee Organization"
-    short_name: "GEO"
-    local: "UAW 1596"
-    state: "MA"
-  - school: "University of Memphis"
-    name: "United Campus Workers of Tennessee"
-    short_name: ""
-    local: "CWA 3865"
-    state: "TN"
-  - school: "University of Miami"
-    name: "Graduate Workers Union"
-    short_name: "GWU (?)"
-    local: "To be decided"
-    state: "FL"
-  - school: "University of Michigan"
-    name: "Graduate Employees' Organization"
-    short_name: "GEO"
-    local: "AFT 3550"
-    state: "MI"
-  - school: "University of Minnesota"
-    name: "Graduate Labor Union"
-    short_name: "GLU"
-    local: "UE 1105"
-    state: "MN"
-  - school: "University of Mississippi"
-    name: "United Campus Workers of Mississippi"
-    short_name: ""
-    local: "CWA 3565"
-    state: "MS"
-  - school: "University of Missouri - Kansas City"
-    name: "Graduate Rights Organization"
-    short_name: ""
-    local: "independent"
-    state: "MO"
-  - school: "University of Nebraska-Lincoln"
-    name: "Unionize UNL"
-    short_name: ""
-    local: "To be decided"
-    state: "NE"
-  - school: "University of New Hampshire"
-    name: "Graduate Employees United"
-    short_name: "UNH-GEU-UAW"
-    local: "UAW"
-    state: "NH"
-  - school: "University of New Mexico"
-    name: "United Grad Workers"
-    short_name: "UGW"
-    local: "UE 1466"
-    state: "NM"
-  - school: "University of New Orleans"
-    name: "United Campus Workers of Louisiana"
-    short_name: ""
-    local: "CWA 3465"
-    state: "LA"
-  - school: "University of North Carolina at Chapel Hill"
-    name: "The Workers Union at UNC"
-    short_name: ""
-    local: "UE 150"
-    state: "NC"
-  - school: "University of North Carolina Charlotte"
-    name: ""
-    short_name: ""
-    local: "UE 150"
-    state: "NC"
-  - school: "University of North Carolina Greensboro"
-    name: ""
-    short_name: ""
-    local: "UE 150"
-    state: "NC"
-  - school: "University of North Georgia"
-    name: "United Campus Workers of Georgia"
-    short_name: "UCWGA-UNG"
-    local: "CWA 3265"
-    state: "GA"
-  - school: "University of Oregon"
-    name: "Graduate Teaching Fellows Federation"
-    short_name: "GTFF"
-    local: "AFT 3544"
-    state: "OR"
-  - school: "University of Pennsylvania (UPenn)"
-    name: "Graduate Employees Together at the University of Pennsylvania"
-    short_name: "GET-UP"
-    local: "UAW 5124"
-    state: "PA"
-  - school: "University of Rhode Island"
-    name: "Graduate Assistants United"
-    short_name: "GAU"
-    local: "NEA"
-    state: "RI"
-  - school: "University of South Carolina"
-    name: "United Campus Workers of South Carolina"
-    short_name: ""
-    local: "CWA 3765"
-    state: "SC"
-  - school: "University of South Florida"
-    name: "Graduate Assistants United"
-    short_name: "GAU"
-    local: "NEA/AFT"
-    state: "FL"
-  - school: "University of Southern California"
-    name: "Graduate Student Worker Organizing Committee"
-    short_name: "GSWOC"
-    local: "UAW"
-    state: "CA"
-  - school: "University of Southern Mississippi"
-    name: "United Campus Workers of Mississippi"
-    short_name: ""
-    local: "CWA 3565"
-    state: "MS"
-  - school: "University of Tennessee at Chattanooga"
-    name: "United Campus Workers of Tennessee"
-    short_name: ""
-    local: "CWA 3865"
-    state: "TN"
-  - school: "University of Tennessee at Martin"
-    name: "United Campus Workers of Tennessee"
-    short_name: ""
-    local: "CWA 3865"
-    state: "TN"
-  - school: "University of Tennessee Health Science Center"
-    name: "United Campus Workers of Tennessee"
-    short_name: ""
-    local: "CWA 3865"
-    state: "TN"
-  - school: "University of Tennessee Knoxville"
-    name: "United Campus Workers of Tennessee"
-    short_name: ""
-    local: "CWA 3865"
-    state: "TN"
-  - school: "University of Texas at Austin"
-    name: "UT Graduate Workers Union"
-    short_name: "UTGWU"
-    local: "independent"
-    state: "TX"
-  - school: "University of Vermont"
-    name: "Graduate Students United"
-    short_name: "GSU"
-    local: "UAW 2322"
-    state: "VT"
-  - school: "University of Virginia"
-    name: "United Campus Workers of Virginia"
-    short_name: ""
-    local: "CWA 2265"
-    state: "VA"
-  - school: "University of Washington"
-    name: "Researchers United"
-    short_name: "UW Researchers United"
-    local: "UAW 4121"
-    state: "WA"
-  - school: "University of Washington"
-    name: "Academic Student Employees"
-    short_name: "ASEs"
-    local: "UAW 4121"
-    state: "WA"
-  - school: "University of West Georgia"
-    name: "United Campus Workers of Georgia"
-    short_name: "UCWGA-UWG"
-    local: "CWA 3265"
-    state: "GA"
-  - school: "University of Wisconsin - Milwaukee"
-    name: "AAUP // UW-Milwaukee Chapter"
-    short_name: "UWM-AAUP"
-    local: "AAUP"
-    state: "WI"
-  - school: "University of Wisconsin-Madison"
-    name: "Teaching Assistants' Association"
-    short_name: "TAA"
-    local: "AFT 3220"
-    state: "WI"
-  - school: "Vanderbilt University"
-    name: "Vanderbilt Graduate Workers United"
-    short_name: "VGWU"
-    local: "UAW"
-    state: "TN"
-  - school: "Virginia Commonwealth University"
-    name: "United Campus Workers of Virginia"
-    short_name: ""
-    local: "CWA 2265"
-    state: "VA"
-  - school: "Washington State University"
-    name: "Coalition of Academic Student Employees"
-    short_name: "CASE"
-    local: "UAW 4591"
-    state: "WA"
-  - school: "Washington University in St. Louis"
-    name: "Washington University Undergraduate and Graduate Workers' Union"
-    short_name: "WUGWU"
-    local: "independent"
-    state: "MO"
-  - school: "Wayne State University"
-    name: "Graduate Employees Organizing Committee"
-    short_name: "GEOC"
-    local: "AFT 6123"
-    state: "MI"
-  - school: "Western Michigan University"
-    name: "Teaching Assistants Union"
-    short_name: "TAU"
-    local: "AFT 1729"
-    state: "MI"
-  - school: "Western Washington University"
-    name: "Educational Student Employees"
-    short_name: "Western Academic Workers United"
-    local: "WAWU-UAW 4929"
-    state: "WA"
-  - school: "Western Washington University"
-    name: "Operational Student Employees"
-    short_name: "Western Academic Workers United"
-    local: "WAWU-UAW 4929"
-    state: "WA"
-  - school: "Winston Salem State University"
-    name: ""
-    short_name: ""
-    local: "UE 150"
-    state: "NC"
-  - school: "Woods Hole Oceanographic Institution (WHOI-MIT Joint Program)"
-    name: "Graduate Student Union"
-    short_name: "GSU"
-    local: "UE"
-    state: "MA"
-  - school: "Worcester Polytechnic University (WPI)"
-    name: "Graduate Workers Union"
-    short_name: "WPI-GWU"
-    local: "UAW 2322"
-    state: "MA"
-  - school: "Yale University"
-    name: "Local 33"
-    short_name: "Local 33"
-    local: "UNITE HERE! 33"
-    state: "CT"
+    local: NEA
+    state: IL
+  - school: Southern Illinois University Edwardsville
+    name: SIUE Graduate Workers Forward
+    local: SEIU 73
+    state: IL
+  - school: Southwest Tennessee Community College
+    name: United Campus Workers of Tennessee
+    local: CWA 3865
+    state: TN
+  - school: Stanford University
+    name: Stanford Graduate Workers Union
+    short_name: SGWU
+    local: UE 1043
+    state: CA
+  - school: State University of New York (SUNY)
+    name: Graduate Student Employees Union
+    short_name: GSEU
+    local: CWA 1104
+    state: NY
+  - school: Stony Brook University
+    name: Research Assistants Union
+    short_name: RA Union
+    local: CWA 1104
+    state: NY
+  - school: Syracuse University
+    name: Syracuse Graduate Employees United
+    short_name: SGEU
+    local: SEIU 200 United
+    state: NY
+  - school: Temple University
+    name: Temple University Graduate Students' Association
+    short_name: TUGSA
+    local: AFT 6290
+    state: PA
+  - school: Tennessee State University
+    name: United Campus Workers of Tennessee
+    local: CWA 3865
+    state: TN
+  - school: Tennessee Tech University
+    name: United Campus Workers of Tennessee
+    local: CWA 3865
+    state: TN
+  - school: Texas A&M
+    name: Texas A&M Graduate Workers Union
+    local: independent
+    state: TX
+  - school: The New School
+    name: Student Employees at The New School
+    short_name: SENS
+    local: UAW 7902
+    state: NY
+  - school: Troy University
+    state: AL
+  - school: Tufts University
+    name: Tufts University Graduate Workers Union
+    short_name: TUGWU
+    local: SEIU 509
+    state: MA
+  - school: Tulane University
+    name: Solidarity Tulane
+    local: independent
+    state: LA
+  - school: University of Alabama
+    name: United Campus Workers of Alabama - University of Alabama
+    short_name: UCWAL - UA
+    local: CWA 3965
+    state: AL
+  - school: University of Alabama at Birmingham
+    state: AL
+  - school: University of Alaska
+    name: Alaskan Graduate Workers Association
+    short_name: AGWA
+    local: UAW
+    state: AK
+  - school: University of Arizona
+    name: United Campus Workers of Arizona
+    local: CWA 7065
+    state: AZ
+  - school: University of Arkansas
+    name: Fayetteville Education Association
+    local: NEA 965
+    state: AR
+  - school: University of California system
+    name: Academic Student Employees
+    short_name: ASE
+    local: UAW 4811
+    state: CA
+  - school: University of California system
+    name: Student Researchers (Student Researchers United-UAW)
+    short_name: SR
+    local: UAW 4811
+    state: CA
+  - school: University of Chicago
+    name: Graduate Students United [115]
+    short_name: GSU
+    local: UE 1103
+    state: IL
+  - school: University of Colorado Boulder
+    name: United Campus Workers Colorado
+    local: CWA 7799
+    state: CO
+  - school: University of Connecticut (UConn)
+    name: Graduate Employee & Postdoc Union
+    short_name: GEU
+    local: UAW 6950
+    state: CT
+  - school: University of Florida
+    name: Graduate Assistants United [119]
+    short_name: GAU
+    local: NEA/AFT
+    state: FL
+  - school: University of Georgia
+    name: United Campus Workers of Georgia
+    short_name: UCWGA-UGA
+    local: CWA 3265
+    state: GA
+  - school: University of Hawai'i at Mānoa
+    name: Academic Labor United [121]
+    state: HI
+  - school: University of Illinois Chicago
+    name: Graduate Employees Organization
+    short_name: GEO
+    local: AFT 6297
+    state: IL
+  - school: University of Illinois Springfield
+    name: Association of Graduate Employees
+    local: AFT 4100
+    state: IL
+  - school: University of Illinois Urbana-Champaign
+    name: Graduate Employees' Organization
+    short_name: GEO
+    local: AFT 6300
+    state: IL
+  - school: University of Iowa
+    name: Campaign to Organize Graduate Students
+    short_name: COGS
+    local: UE 896
+    state: IA
+  - school: University of Kansas
+    name: Graduate Teaching Assistants Coalition
+    short_name: GTAC
+    local: AFT 6403
+    state: KS
+  - school: University of Kentucky
+    name: United Campus Workers of Kentucky
+    local: CWA 3365
+    state: KY
+  - school: University of Louisville
+    name: United Campus Workers of Kentucky
+    local: CWA 3365
+    state: KY
+  - school: University of Maine
+    name: University of Maine Graduate Workers Union
+    short_name: UMGWU
+    local: UAW
+    state: ME
+  - school: University of Maryland
+    name: University of Maryland Graduate Labor Union
+    local: UAW
+    state: MD
+  - school: University of Massachusetts Amherst
+    name: Graduate Employee Organization
+    short_name: GEO
+    local: UAW 2322
+    state: MA
+  - school: University of Massachusetts Boston
+    name: Graduate Employee Organization
+    short_name: GEO
+    local: UAW 1596
+    state: MA
+  - school: University of Massachusetts Dartmouth
+    local: AFT 6350
+    state: MA
+  - school: University of Massachusetts Lowell
+    name: Graduate Employee Organization
+    short_name: GEO
+    local: UAW 1596
+    state: MA
+  - school: University of Memphis
+    name: United Campus Workers of Tennessee
+    local: CWA 3865
+    state: TN
+  - school: University of Miami
+    name: Graduate Workers Union
+    short_name: GWU (?)
+    local: To be decided
+    state: FL
+  - school: University of Michigan
+    name: Graduate Employees' Organization
+    short_name: GEO
+    local: AFT 3550
+    state: MI
+  - school: University of Minnesota
+    name: Graduate Labor Union
+    short_name: GLU
+    local: UE 1105
+    state: MN
+  - school: University of Mississippi
+    name: United Campus Workers of Mississippi
+    local: CWA 3565
+    state: MS
+  - school: University of Missouri - Kansas City
+    name: Graduate Rights Organization
+    local: independent
+    state: MO
+  - school: University of Nebraska-Lincoln
+    name: Unionize UNL
+    local: To be decided
+    state: NE
+  - school: University of New Hampshire
+    name: Graduate Employees United
+    short_name: UNH-GEU-UAW
+    local: UAW
+    state: NH
+  - school: University of New Mexico
+    name: United Grad Workers
+    short_name: UGW
+    local: UE 1466
+    state: NM
+  - school: University of New Orleans
+    name: United Campus Workers of Louisiana
+    local: CWA 3465
+    state: LA
+  - school: University of North Carolina at Chapel Hill
+    name: The Workers Union at UNC
+    local: UE 150
+    state: NC
+  - school: University of North Carolina Charlotte
+    local: UE 150
+    state: NC
+  - school: University of North Carolina Greensboro
+    local: UE 150
+    state: NC
+  - school: University of North Georgia
+    name: United Campus Workers of Georgia
+    short_name: UCWGA-UNG
+    local: CWA 3265
+    state: GA
+  - school: University of Oregon
+    name: Graduate Teaching Fellows Federation
+    short_name: GTFF
+    local: AFT 3544
+    state: OR
+  - school: University of Pennsylvania (UPenn)
+    name: Graduate Employees Together at the University of Pennsylvania
+    short_name: GET-UP
+    local: UAW 5124
+    state: PA
+  - school: University of Rhode Island
+    name: Graduate Assistants United
+    short_name: GAU
+    local: NEA
+    state: RI
+  - school: University of South Carolina
+    name: United Campus Workers of South Carolina
+    local: CWA 3765
+    state: SC
+  - school: University of South Florida
+    name: Graduate Assistants United
+    short_name: GAU
+    local: NEA/AFT
+    state: FL
+  - school: University of Southern California
+    name: Graduate Student Worker Organizing Committee
+    short_name: GSWOC
+    local: UAW
+    state: CA
+  - school: University of Southern Mississippi
+    name: United Campus Workers of Mississippi
+    local: CWA 3565
+    state: MS
+  - school: University of Tennessee at Chattanooga
+    name: United Campus Workers of Tennessee
+    local: CWA 3865
+    state: TN
+  - school: University of Tennessee at Martin
+    name: United Campus Workers of Tennessee
+    local: CWA 3865
+    state: TN
+  - school: University of Tennessee Health Science Center
+    name: United Campus Workers of Tennessee
+    local: CWA 3865
+    state: TN
+  - school: University of Tennessee Knoxville
+    name: United Campus Workers of Tennessee
+    local: CWA 3865
+    state: TN
+  - school: University of Texas at Austin
+    name: UT Graduate Workers Union
+    short_name: UTGWU
+    local: independent
+    state: TX
+  - school: University of Vermont
+    name: Graduate Students United
+    short_name: GSU
+    local: UAW 2322
+    state: VT
+  - school: University of Virginia
+    name: United Campus Workers of Virginia
+    local: CWA 2265
+    state: VA
+  - school: University of Washington
+    name: Researchers United
+    short_name: UW Researchers United
+    local: UAW 4121
+    state: WA
+  - school: University of Washington
+    name: Academic Student Employees
+    short_name: ASEs
+    local: UAW 4121
+    state: WA
+  - school: University of West Georgia
+    name: United Campus Workers of Georgia
+    short_name: UCWGA-UWG
+    local: CWA 3265
+    state: GA
+  - school: University of Wisconsin - Milwaukee
+    name: AAUP // UW-Milwaukee Chapter
+    short_name: UWM-AAUP
+    local: AAUP
+    state: WI
+  - school: University of Wisconsin-Madison
+    name: Teaching Assistants' Association
+    short_name: TAA
+    local: AFT 3220
+    state: WI
+  - school: Vanderbilt University
+    name: Vanderbilt Graduate Workers United
+    short_name: VGWU
+    local: UAW
+    state: TN
+  - school: Virginia Commonwealth University
+    name: United Campus Workers of Virginia
+    local: CWA 2265
+    state: VA
+  - school: Washington State University
+    name: Coalition of Academic Student Employees
+    short_name: CASE
+    local: UAW 4591
+    state: WA
+  - school: Washington University in St. Louis
+    name: Washington University Undergraduate and Graduate Workers' Union
+    short_name: WUGWU
+    local: independent
+    state: MO
+  - school: Wayne State University
+    name: Graduate Employees Organizing Committee
+    short_name: GEOC
+    local: AFT 6123
+    state: MI
+  - school: Western Michigan University
+    name: Teaching Assistants Union
+    short_name: TAU
+    local: AFT 1729
+    state: MI
+  - school: Western Washington University
+    name: Educational Student Employees
+    short_name: Western Academic Workers United
+    local: WAWU-UAW 4929
+    state: WA
+  - school: Western Washington University
+    name: Operational Student Employees
+    short_name: Western Academic Workers United
+    local: WAWU-UAW 4929
+    state: WA
+  - school: Winston Salem State University
+    local: UE 150
+    state: NC
+  - school: Woods Hole Oceanographic Institution (WHOI-MIT Joint Program)
+    name: Graduate Student Union
+    short_name: GSU
+    local: UE
+    state: MA
+  - school: Worcester Polytechnic University (WPI)
+    name: Graduate Workers Union
+    short_name: WPI-GWU
+    local: UAW 2322
+    state: MA
+  - school: Yale University
+    name: Local 33
+    short_name: Local 33
+    local: UNITE HERE! 33
+    state: CT
