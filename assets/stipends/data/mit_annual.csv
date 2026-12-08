@@ -1,0 +1,7 @@
+calendar_year,capture_date,fips,adults,children,food_usd,childcare_usd,medical_usd,housing_usd,transportation_usd,civic_usd,internet_mobile_usd,other_usd,required_after_tax_usd,taxes_usd,required_before_tax_usd,source_id,component_sum_usd,component_sum_minus_after_tax,after_tax_plus_tax_minus_pretax,vintage_note
+2021,2021-06-20,39035,1,0,3246,0,2720,7020,5149,1956,,2835,22925,5117,28042,MIT2021,22926,1,0,internet & mobile not separately reported
+2022,2022-05-31,39035,1,0,3423,0,2637,7777,5305,2894,,4939,27099,5439,32538,MIT2022,26975,-124,0,internet & mobile not separately reported
+2023,2023-06-07,39035,1,0,4010,0,3262,7786,5356,2959,,4811,28316,4143,32459,MIT2023,28184,-132,0,internet & mobile not separately reported
+2024,2024-06-14,39035,1,0,4867,0,3115,9681,8561,2889,1443,4086,34642,5421,40063,MIT2024,34642,0,0,separate internet & mobile category introduced
+2025,2025-07-26,39035,1,0,4930,0,3519,10593,8541,3126,1446,4112,36268,6016,42284,MIT2025,36267,-1,0,
+2026,2026-05-16,39035,1,0,4849,0,3635,11232,7728,3347,1449,4549,36790,6742,43532,MIT2026,36789,-1,0,

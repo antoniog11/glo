@@ -1,0 +1,9 @@
+row,group,usd,claim,note
+"CWRU Clinical Psychology, year 5",cwru,10200,dept_clinpsy_rate_y5,Fall 2024 entrants
+"CWRU Clinical Psychology, years 1–4",cwru,20400,dept_clinpsy_rate,Fall 2024 entrants
+"CWRU English PhD, year 1",cwru,24000,dept_english_phd_y1,over 10.5 months
+"CWRU English PhD, continuing",cwru,26000,dept_english_phd_cont,over 12 months
+CWRU School of Medicine (BSTP),cwru,39000,bstp_stipend_ay2026,AY2026–27
+UChicago contract floor,peer,47741,peer_uchicago_ay2026,"all PhD primary funding, 2026–27"
+Penn contract floor,peer,49000,peer_penn_ay2026,"all stipended PhD workers, from Apr 2026"
+Johns Hopkins contract floor,peer,52000,peer_jhu_ay2026,"all covered PhD employees, from Jul 2026"

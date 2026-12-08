@@ -1,0 +1,25 @@
+key,institution,label,region,ay_start,usd,mit_usd,series,evidence_tier,source_ids,union_from,coverage,gap_usd
+cwru,CWRU,CWRU (BSTP),Cuyahoga County,2021,31000.0,28042,bstp_official,official,BSTP2021;BSTP2022,,1.1054846301975607,2958.0
+cwru,CWRU,CWRU (BSTP),Cuyahoga County,2022,33500.0,32538,bstp_official,official,BSTP2022;BSTP2023,,1.0295654311881492,962.0
+cwru,CWRU,CWRU (BSTP),Cuyahoga County,2023,35000.0,32459,bstp_official,official,BSTP2023;BSTP2024,,1.0782833728703904,2541.0
+cwru,CWRU,CWRU (BSTP),Cuyahoga County,2024,37000.0,40063,bstp_official,official,BSTP2024,,0.9235454159698475,-3063.0
+cwru,CWRU,CWRU (BSTP),Cuyahoga County,2025,38000.0,42284,bstp_official,official,BSTP_CURRENT,,0.8986850818276416,-4284.0
+cwru,CWRU,CWRU (BSTP),Cuyahoga County,2026,39000.0,43532,bstp_official,official,BSTP_CURRENT,,0.8958926766516585,-4532.0
+jhu,Johns Hopkins,Johns Hopkins,Baltimore city,2021,,32956,missing,missing,,2024.0,,
+jhu,Johns Hopkins,Johns Hopkins,Baltimore city,2022,35608.0,34319,som_biomedical_program,official_document,PEER_JHU_SOM_HGMB_PDF;MITPEER_24510_2022,2024.0,1.0375593694454968,1289.0
+jhu,Johns Hopkins,Johns Hopkins,Baltimore city,2023,37600.0,37422,som_biomedical_program,official_document,PEER_JHU_SOM_BCMB_2023_PDF;MITPEER_24510_2023,2024.0,1.0047565603121158,178.0
+jhu,Johns Hopkins,Johns Hopkins,Baltimore city,2024,47000.0,42485,contract_minimum_all_phd,contract,PEER_JHU_TRU_CBA_2024;MITPEER_24510_2024,2024.0,1.1062728021654702,4515.0
+jhu,Johns Hopkins,Johns Hopkins,Baltimore city,2025,50000.0,43997,contract_minimum_all_phd,contract,PEER_JHU_TRU_CBA_2024;MITPEER_24510_2025,2024.0,1.1364411209855216,6003.0
+jhu,Johns Hopkins,Johns Hopkins,Baltimore city,2026,52000.0,43733,contract_minimum_all_phd,contract,PEER_JHU_TRU_CBA_2024;MITPEER_24510_2026,2024.0,1.1890334529988795,8267.0
+penn,Penn,Penn,Philadelphia County,2021,,30098,missing,missing,,2026.0,,
+penn,Penn,Penn,Philadelphia County,2022,37000.0,37169,bgs_biomedical_program,official_document,PEER_PENN_BGS_LETTER_2023;MITPEER_42101_2022,2026.0,0.995453200247518,-169.0
+penn,Penn,Penn,Philadelphia County,2023,40000.0,36455,bgs_biomedical_program,official_document,PEER_PENN_BGS_LETTER_2023;MITPEER_42101_2023,2026.0,1.097243176518996,3545.0
+penn,Penn,Penn,Philadelphia County,2024,41500.0,46355,bgs_biomedical_program,official_document,PEER_PENN_BGS_MEMO_FY2025;MITPEER_42101_2024,2026.0,0.8952648042282386,-4855.0
+penn,Penn,Penn,Philadelphia County,2025,42745.0,48387,bgs_biomedical_program,official_document,PEER_PENN_BGS_LETTER_2025;MITPEER_42101_2025,2026.0,0.8833984334635336,-5642.0
+penn,Penn,Penn,Philadelphia County,2026,49000.0,48554,bgs_biomedical_program,official_page,PEER_PENN_BGS_FACTS;MITPEER_42101_2026,2026.0,1.0091856489681592,446.0
+uchicago,UChicago,UChicago,Cook County,2021,32000.0,33953,university_minimum,official_statement,PEER_UC_PROVOST_2021;MITPEER_17031_2021,2024.0,0.9424793096339057,-1953.0
+uchicago,UChicago,UChicago,Cook County,2022,33000.0,36470,university_minimum,student_newspaper,PEER_UC_MAROON_2023;MITPEER_17031_2022,2024.0,0.9048533040855498,-3470.0
+uchicago,UChicago,UChicago,Cook County,2023,37000.0,39990,university_minimum,student_newspaper,PEER_UC_MAROON_2023;MITPEER_17031_2023,2024.0,0.9252313078269567,-2990.0
+uchicago,UChicago,UChicago,Cook County,2024,45000.0,49273,contract_minimum_phd_primary_funding,contract_summary,PEER_UC_GSU_HIGHLIGHTS;MITPEER_17031_2024,2024.0,0.9132790777910823,-4273.0
+uchicago,UChicago,UChicago,Cook County,2025,46350.0,50790,contract_minimum_phd_primary_funding,contract_summary,PEER_UC_GSU_HIGHLIGHTS;MITPEER_17031_2025,2024.0,0.9125812167749557,-4440.0
+uchicago,UChicago,UChicago,Cook County,2026,47741.0,52909,contract_minimum_phd_primary_funding,contract_summary,PEER_UC_GSU_HIGHLIGHTS;MITPEER_17031_2026,2024.0,0.9023228562248389,-5168.0

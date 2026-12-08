@@ -1,0 +1,30 @@
+/* Scoped styles for the GLO-CWRU stipend post. Uses the host site's tokens
+   (--brand, --accent, --light, --rule, --muted, --text) so it follows _data/theme.yml. */
+.stipends { --stipends-gap: 2rem; }
+.stipends .intro__lead { margin-bottom: 1.5rem; }
+.stipends-draft { padding: 0.6rem 0.9rem; border-left: 4px solid var(--accent, #da7638); background: var(--light, #e5e5e5); }
+.stipends-tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr)); gap: 1rem; margin: 1.5rem 0 2.5rem; }
+.stipends-tiles > div { padding: 1rem 1.1rem; background: var(--light, #e5e5e5); border-radius: 4px; }
+.stipends-tile-label { display: block; color: var(--muted, #595959); font-size: 0.9rem; font-weight: 600; }
+.stipends-tile-value { display: block; margin: 0.2rem 0; color: var(--brand, #003071); font: 700 1.9rem/1.1 var(--display, sans-serif); font-variant-numeric: tabular-nums; }
+.stipends-tile-note { display: block; color: var(--muted, #595959); font-size: 0.85rem; }
+.stipends-fig { margin: 1.5rem 0 var(--stipends-gap); }
+.stipends-fig img { width: 100%; height: auto; border: 1px solid var(--rule, #e5e5e5); }
+/* The site's post column is narrow (44rem), which would shrink chart text to ~9px. On wide screens the chart
+   alone extends past the column, centered on it; the caption, table and downloads stay in the reading column. */
+.stipends-fig picture { display: block; }
+@media (min-width: 48rem) {
+  .stipends-fig picture { position: relative; left: 50%; width: min(100vw - 2.5rem, 62rem); transform: translateX(-50%); }
+}
+.stipends-fig figcaption { max-width: 68ch; margin-top: 0.6rem; color: var(--muted, #595959); font-size: 0.92rem; line-height: 1.5; }
+.stipends-fig figcaption strong { color: var(--text, #000); }
+.stipends-src { display: block; margin-top: 0.3rem; font-size: 0.85rem; }
+.stipends-dl { margin: 0.4rem 0 0; font-size: 0.9rem; }
+.stipends-details { margin: 0.75rem 0; border-top: 1px solid var(--rule, #e5e5e5); }
+.stipends-details > summary { padding: 0.7rem 0; color: var(--brand, #003071); font-weight: 600; cursor: pointer; }
+.stipends-more > summary { font-weight: 500; }
+.stipends-tablewrap { overflow-x: auto; }
+.stipends .union-table { margin: 0.5rem 0 1rem; font-variant-numeric: tabular-nums; }
+.stipends .union-table td.num { text-align: right; }
+.stipends-files { columns: 2 16rem; padding-left: 1.2em; }
+.stipends-attrib { margin-top: 2.5rem; padding-top: 1rem; border-top: 1px solid var(--rule, #e5e5e5); color: var(--muted, #595959); font-size: 0.9rem; }

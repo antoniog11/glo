@@ -1,0 +1,7 @@
+row,program,school,ay_start,usd,source_id,basis,kind,mit_matched_usd,coverage
+School of Medicine standard (BSTP page),BSTP,School of Medicine,2024,37000,BSTP2024,official program page,som,40063,0.9235454159698475
+Pharmacology handbook,Pharmacology,School of Medicine,2025,38000,HB_PHRM_2025,departmental handbook,som_dept,42284,0.8986850818276416
+Epidemiology & Biostatistics flyer,Epidemiology & Biostatistics,School of Medicine,2024,37000,FLYER_EPBI_2024,recruiting flyer (year not stated; AY2024–25 assumed),som_dept,40063,0.9235454159698475
+"Biomedical Engineering, tier 1 (latest stated)",Biomedical Engineering,Engineering / Medicine,2022,36000,HB_BME_2022,departmental handbook (Fall 2022; later years not documented),other,32538,1.1063986723215933
+"Clinical Psychology, years 1–4",Clinical Psychology,Arts and Sciences,2024,20400,WEB_PSYCH_FAQ_20261202,official department page (Fall 2024 entrants),cas,40063,0.5091980131293213
+"Clinical Psychology, year 5",Clinical Psychology,Arts and Sciences,2024,10200,WEB_PSYCH_FAQ_20261202,official department page (Fall 2024 entrants),cas,40063,0.25459900656466067

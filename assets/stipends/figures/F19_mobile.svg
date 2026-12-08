@@ -1,0 +1,277 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg role="img" aria-labelledby="F19-title F19-desc" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.4pt" height="648pt" viewBox="0 0 302.4 648" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <title id="F19-title">Peers guarantee every PhD student at least $47,741; CWRU has no published floor</title>
+ <desc id="F19-desc">Horizontal bars: CWRU Clinical Psychology year 5 $10,200, years 1–4 $20,400; CWRU English PhD year 1 $24,000, continuing $26,000; CWRU School of Medicine $39,000; contract floors UChicago $47,741, Penn $49,000, Johns Hopkins $52,000. A dashed line marks the 2026 Cuyahoga County estimate $43,532.</desc>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>cwru-compensation-research</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 648 
+L 302.4 648 
+L 302.4 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 28.296 491.146 
+L 218.376 491.146 
+L 218.376 201.5353 
+L 28.296 201.5353 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <path d="M 28.296 491.146 
+L 28.296 201.5353 
+" clip-path="url(#p52292564cc)" style="fill: none; stroke: #e4e9ef; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_2"/>
+     <g id="text_1">
+      <text style="fill: #55667a; font: 8.17px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: middle" x="28.296" y="500.793923" transform="rotate(-0 28.296 500.793923)">$0K</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_3">
+      <path d="M 91.319873 491.146 
+L 91.319873 201.5353 
+" clip-path="url(#p52292564cc)" style="fill: none; stroke: #e4e9ef; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_4"/>
+     <g id="text_2">
+      <text style="fill: #55667a; font: 8.17px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: middle" x="91.319873" y="500.793923" transform="rotate(-0 91.319873 500.793923)">$20K</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_5">
+      <path d="M 154.343745 491.146 
+L 154.343745 201.5353 
+" clip-path="url(#p52292564cc)" style="fill: none; stroke: #e4e9ef; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_6"/>
+     <g id="text_3">
+      <text style="fill: #55667a; font: 8.17px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: middle" x="154.343745" y="500.793923" transform="rotate(-0 154.343745 500.793923)">$40K</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_7">
+      <path d="M 217.367618 491.146 
+L 217.367618 201.5353 
+" clip-path="url(#p52292564cc)" style="fill: none; stroke: #e4e9ef; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8"/>
+     <g id="text_4">
+      <text style="fill: #55667a; font: 8.17px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: middle" x="217.367618" y="500.793923" transform="rotate(-0 217.367618 500.793923)">$60K</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2"/>
+   <g id="patch_3">
+    <path d="M 28.296 491.146 
+L 218.376 491.146 
+" style="fill: none; stroke: #b4bfcb; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 28.296 485.863792 
+L 192.158069 485.863792 
+L 192.158069 474.570796 
+L 28.296 474.570796 
+z
+" clip-path="url(#p52292564cc)" style="fill: #2f6916"/>
+   </g>
+   <g id="text_5">
+    <text style="fill: #243f5b; font: 700 8.772px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: start" x="194.048785" y="482.637818" transform="rotate(-0 194.048785 482.637818)">$52,000</text>
+   </g>
+   <g id="text_6">
+    <text style="fill: #55667a; font: 7.224px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: start" x="28.296" y="471.064834" transform="rotate(-0 28.296 471.064834)">Johns Hopkins contract floor</text>
+   </g>
+   <g id="patch_5">
+    <path d="M 28.296 449.434773 
+L 182.704488 449.434773 
+L 182.704488 438.141778 
+L 28.296 438.141778 
+z
+" clip-path="url(#p52292564cc)" style="fill: #2f6916"/>
+   </g>
+   <g id="text_7">
+    <text style="fill: #243f5b; font: 700 8.772px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: start" x="184.595204" y="446.208799" transform="rotate(-0 184.595204 446.208799)">$49,000</text>
+   </g>
+   <g id="text_8">
+    <text style="fill: #55667a; font: 7.224px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: start" x="28.296" y="434.635815" transform="rotate(-0 28.296 434.635815)">Penn contract floor</text>
+   </g>
+   <g id="patch_6">
+    <path d="M 28.296 413.005755 
+L 178.737135 413.005755 
+L 178.737135 401.712759 
+L 28.296 401.712759 
+z
+" clip-path="url(#p52292564cc)" style="fill: #2f6916"/>
+   </g>
+   <g id="text_9">
+    <text style="fill: #243f5b; font: 700 8.772px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: start" x="180.627851" y="409.77978" transform="rotate(-0 180.627851 409.77978)">$47,741</text>
+   </g>
+   <g id="text_10">
+    <text style="fill: #55667a; font: 7.224px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: start" x="28.296" y="398.206796" transform="rotate(-0 28.296 398.206796)">UChicago contract floor</text>
+   </g>
+   <g id="patch_7">
+    <path d="M 28.296 376.576736 
+L 151.192552 376.576736 
+L 151.192552 365.28374 
+L 28.296 365.28374 
+z
+" clip-path="url(#p52292564cc)" style="fill: #3679b5"/>
+   </g>
+   <g id="text_11">
+    <text style="fill: #243f5b; font: 700 8.772px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: start" x="153.083268" y="373.350761" transform="rotate(-0 153.083268 373.350761)">$39,000</text>
+   </g>
+   <g id="text_12">
+    <text style="fill: #55667a; font: 7.224px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: start" x="28.296" y="361.777778" transform="rotate(-0 28.296 361.777778)">CWRU School of Medicine (BSTP)</text>
+   </g>
+   <g id="patch_8">
+    <path d="M 28.296 340.147717 
+L 110.227034 340.147717 
+L 110.227034 328.854721 
+L 28.296 328.854721 
+z
+" clip-path="url(#p52292564cc)" style="fill: #3679b5"/>
+   </g>
+   <g id="text_13">
+    <text style="fill: #243f5b; font: 700 8.772px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: start" x="112.117751" y="336.921743" transform="rotate(-0 112.117751 336.921743)">$26,000</text>
+   </g>
+   <g id="text_14">
+    <text style="fill: #55667a; font: 7.224px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: start" x="28.296" y="325.348759" transform="rotate(-0 28.296 325.348759)">CWRU English PhD, continuing</text>
+   </g>
+   <g id="patch_9">
+    <path d="M 28.296 303.718698 
+L 103.924647 303.718698 
+L 103.924647 292.425702 
+L 28.296 292.425702 
+z
+" clip-path="url(#p52292564cc)" style="fill: #3679b5"/>
+   </g>
+   <g id="text_15">
+    <text style="fill: #243f5b; font: 700 8.772px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: start" x="105.815363" y="300.492724" transform="rotate(-0 105.815363 300.492724)">$24,000</text>
+   </g>
+   <g id="text_16">
+    <text style="fill: #55667a; font: 7.224px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: start" x="28.296" y="288.91974" transform="rotate(-0 28.296 288.91974)">CWRU English PhD, year 1</text>
+   </g>
+   <g id="patch_10">
+    <path d="M 28.296 267.289679 
+L 92.58035 267.289679 
+L 92.58035 255.996683 
+L 28.296 255.996683 
+z
+" clip-path="url(#p52292564cc)" style="fill: #3679b5"/>
+   </g>
+   <g id="text_17">
+    <text style="fill: #243f5b; font: 700 8.772px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: start" x="94.471066" y="264.063705" transform="rotate(-0 94.471066 264.063705)">$20,400</text>
+   </g>
+   <g id="text_18">
+    <text style="fill: #55667a; font: 7.224px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: start" x="28.296" y="252.490721" transform="rotate(-0 28.296 252.490721)">CWRU Clinical Psychology, years 1–4</text>
+   </g>
+   <g id="patch_11">
+    <path d="M 28.296 230.86066 
+L 60.438175 230.86066 
+L 60.438175 219.567664 
+L 28.296 219.567664 
+z
+" clip-path="url(#p52292564cc)" style="fill: #3679b5"/>
+   </g>
+   <g id="text_19">
+    <text style="fill: #243f5b; font: 700 8.772px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: start" x="62.328891" y="227.634686" transform="rotate(-0 62.328891 227.634686)">$10,200</text>
+   </g>
+   <g id="text_20">
+    <text style="fill: #55667a; font: 7.224px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: start" x="28.296" y="216.061702" transform="rotate(-0 28.296 216.061702)">CWRU Clinical Psychology, year 5</text>
+   </g>
+   <g id="line2d_9">
+    <path d="M 165.473761 491.146 
+L 165.473761 201.5353 
+" clip-path="url(#p52292564cc)" style="fill: none; stroke-dasharray: 4.644,2.322; stroke-dashoffset: 0; stroke: #d97706; stroke-width: 1.161"/>
+   </g>
+  </g>
+  <g id="patch_12">
+   <path d="M 25.2 160.26906 
+L 34.85952 160.26906 
+L 34.85952 154.59306 
+L 25.2 154.59306 
+z
+" style="fill: #3679b5; stroke: #3679b5; stroke-linejoin: miter"/>
+  </g>
+  <g id="patch_13">
+   <path d="M 25.2 173.13466 
+L 34.85952 173.13466 
+L 34.85952 167.45866 
+L 25.2 167.45866 
+z
+" style="fill: #2f6916; stroke: #2f6916; stroke-linejoin: miter"/>
+  </g>
+  <g id="line2d_10">
+   <path d="M 25.2 183.5785 
+L 41.2992 183.5785 
+" style="fill: none; stroke-dasharray: 5.96625,2.58; stroke-dashoffset: 0; stroke: #d97706; stroke-width: 1.6125"/>
+  </g>
+  <g id="text_21">
+   <text style="fill: #55667a; font: 700 7.31px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: start" x="25.2" y="27.154458" transform="rotate(-0 25.2 27.154458)">F19  ·  GUARANTEED FLOORS</text>
+  </g>
+  <g id="text_22">
+   <text style="fill: #243f5b; font: 700 12.47px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" transform="translate(25.2 44.964252)">Peers guarantee every PhD</text>
+   <text style="fill: #243f5b; font: 700 12.47px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" transform="translate(25.2 58.551583)">student at least $47,741; CWRU</text>
+   <text style="fill: #243f5b; font: 700 12.47px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" transform="translate(25.2 72.041493)">has no published floor</text>
+  </g>
+  <g id="text_23">
+   <text style="fill: #55667a; font: 9.03px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" transform="translate(25.2 93.602089)">CWRU stipends documented on official program</text>
+   <text style="fill: #55667a; font: 9.03px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" transform="translate(25.2 104.056783)">pages, against the minimum each peer's union</text>
+   <text style="fill: #55667a; font: 9.03px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" transform="translate(25.2 114.511477)">contract guarantees to all covered PhD students</text>
+   <text style="fill: #55667a; font: 9.03px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" transform="translate(25.2 124.966171)">in AY2026–27.</text>
+  </g>
+  <g id="text_24">
+   <text style="fill: #55667a; font: 700 6.536px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: start" x="25.2" y="630.800716" transform="rotate(-0 25.2 630.800716)">Data freeze 2026-12-01 · GLO-CWRU · Not an official CWRU publication</text>
+  </g>
+  <g id="text_25">
+   <text style="fill: #55667a; font: 6.536px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" transform="translate(25.2 540.227075)">Sources: CWRU BSTP page; Psychological Sciences graduate FAQ;</text>
+   <text style="fill: #55667a; font: 6.536px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" transform="translate(25.2 548.042599)">English Department assistantships page; Johns Hopkins TRU-UE</text>
+   <text style="fill: #55667a; font: 6.536px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" transform="translate(25.2 555.858123)">contract (Art. 27); Penn GET-UP/UAW contract (Art. 5); UChicago GSU</text>
+   <text style="fill: #55667a; font: 6.536px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" transform="translate(25.2 563.673647)">contract summary; Living Wage Institute (MIT Living Wage</text>
+   <text style="fill: #55667a; font: 6.536px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" transform="translate(25.2 571.489171)">Calculator), Cuyahoga County OH, one adult/no children, published</text>
+   <text style="fill: #55667a; font: 6.536px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" transform="translate(25.2 579.304696)">vintages 2021–2026.</text>
+   <text style="fill: #55667a; font: 6.536px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" transform="translate(25.2 587.12022)">CWRU rates are program-specific: Clinical Psychology figures apply</text>
+   <text style="fill: #55667a; font: 6.536px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" transform="translate(25.2 594.935744)">to Fall 2024 entrants; English rates carry no year on the page.</text>
+   <text style="fill: #55667a; font: 6.536px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" transform="translate(25.2 602.751268)">Penn's floor rises to $50,470 in July 2027. Peer floors are compared</text>
+   <text style="fill: #55667a; font: 6.536px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" transform="translate(25.2 610.566792)">with Cuyahoga County's benchmark only for scale; each peer's own</text>
+   <text style="fill: #55667a; font: 6.536px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" transform="translate(25.2 618.382316)">local benchmark is shown in F20.</text>
+  </g>
+  <g id="text_26">
+   <text style="fill: #55667a; font: 7.568px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: start" x="46.2528" y="159.935595" transform="rotate(-0 46.2528 159.935595)">CWRU documented stipend</text>
+  </g>
+  <g id="text_27">
+   <text style="fill: #55667a; font: 7.568px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: start" x="46.2528" y="172.801195" transform="rotate(-0 46.2528 172.801195)">Peer contract floor (all PhD students)</text>
+  </g>
+  <g id="text_28">
+   <text style="fill: #55667a; font: 7.568px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: start" x="46.2528" y="185.666795" transform="rotate(-0 46.2528 185.666795)">Cuyahoga County living wage, 2026</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p52292564cc">
+   <rect x="28.296" y="201.5353" width="190.08" height="289.6107"/>
+  </clipPath>
+ </defs>
+</svg>

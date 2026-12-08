@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg role="img" aria-labelledby="F14-title F14-desc" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.4pt" height="432pt" viewBox="0 0 302.4 432" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <title id="F14-title">The stipend&#x27;s margin over the benchmark shrank by about this much each month</title>
+ <desc id="F14-desc">Large figure $624 per month ($7,490 per year), with equivalents of 8.0 months of the 2026 MIT housing estimate or 18.5 months of its food estimate.</desc>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>cwru-compensation-research</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 432 
+L 302.4 432 
+L 302.4 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 26.120862 272.308002 
+L 35.329476 264.020249 
+L 44.538092 272.308002 
+z
+" clip-path="url(#pa87a36a424)" style="fill: #8493a4; stroke: #8493a4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 28.883446 282.437478 
+L 41.775507 282.437478 
+L 41.775507 271.755485 
+L 28.883446 271.755485 
+z
+" clip-path="url(#pa87a36a424)" style="fill: #8493a4; stroke: #8493a4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 26.120862 303.617293 
+L 44.538092 303.617293 
+L 41.775507 314.667631 
+L 28.883446 314.667631 
+z
+" clip-path="url(#pa87a36a424)" style="fill: #8493a4; stroke: #8493a4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 40.854645 303.617293 
+C 40.854645 301.786288 40.272134 300.028403 39.236361 298.733687 
+C 38.200588 297.438971 36.79428 296.710832 35.329476 296.710832 
+C 33.864673 296.710832 32.458365 297.438971 31.422592 298.733687 
+C 30.386819 300.028403 29.804308 301.786288 29.804308 303.617293 
+" clip-path="url(#pa87a36a424)" style="fill: none; stroke: #8493a4; stroke-width: 1.6125; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 25.2 240.998711 
+L 277.2 240.998711 
+" clip-path="url(#pa87a36a424)" style="fill: none; stroke: #e4e9ef; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="fill: #55667a; font: 9.46px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" transform="translate(25.2 146.892068)">Compared with 2021, the stipend's margin</text>
+    <text style="fill: #55667a; font: 9.46px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" transform="translate(25.2 157.485198)">over the benchmark is</text>
+   </g>
+   <g id="text_2">
+    <text style="fill: #ce5848; font: 700 22.36px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: start" x="25.2" y="189.845066" transform="rotate(-0 25.2 189.845066)">$624 a month</text>
+   </g>
+   <g id="text_3">
+    <text style="fill: #243f5b; font: 9.89px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" transform="translate(25.2 219.045998)">smaller — $7,490 a year</text>
+    <text style="fill: #243f5b; font: 9.89px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" transform="translate(25.2 231.623605)">(from +$2,958 in 2021 to −$4,532 in 2026)</text>
+   </g>
+   <g id="text_4">
+    <text style="fill: #55667a; font: 8.17px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: start" x="25.2" y="252.731803" transform="rotate(-0 25.2 252.731803)">The same annual amount, described another way:</text>
+   </g>
+   <g id="text_5">
+    <text style="fill: #243f5b; font: 700 12.04px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: start" x="52.825845" y="271.025982" transform="rotate(-0 52.825845 271.025982)">8.0 months</text>
+   </g>
+   <g id="text_6">
+    <text style="fill: #55667a; font: 8.17px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: start" x="52.825845" y="281.929303" transform="rotate(-0 52.825845 281.929303)">of the 2026 MIT housing estimate ($936/mo)</text>
+   </g>
+   <g id="text_7">
+    <text style="fill: #243f5b; font: 700 12.04px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: start" x="52.825845" y="303.256135" transform="rotate(-0 52.825845 303.256135)">18.5 months</text>
+   </g>
+   <g id="text_8">
+    <text style="fill: #55667a; font: 8.17px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: start" x="52.825845" y="314.159456" transform="rotate(-0 52.825845 314.159456)">of the 2026 MIT food estimate ($404/mo)</text>
+   </g>
+  </g>
+  <g id="text_9">
+   <text style="fill: #55667a; font: 700 7.31px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: start" x="25.2" y="27.154458" transform="rotate(-0 25.2 27.154458)">F14  ·  LOST MARGIN</text>
+  </g>
+  <g id="text_10">
+   <text style="fill: #243f5b; font: 700 12.47px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" transform="translate(25.2 44.964252)">The stipend's margin over the</text>
+   <text style="fill: #243f5b; font: 700 12.47px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" transform="translate(25.2 58.551583)">benchmark shrank by about this</text>
+   <text style="fill: #243f5b; font: 700 12.47px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" transform="translate(25.2 72.138915)">much each month</text>
+  </g>
+  <g id="text_11">
+   <text style="fill: #55667a; font: 9.03px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" transform="translate(25.2 93.602089)">Change in stipend minus MIT published estimate,</text>
+   <text style="fill: #55667a; font: 9.03px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" transform="translate(25.2 104.056783)">2021 → 2026 (primary alignment), with alternative</text>
+   <text style="fill: #55667a; font: 9.03px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" transform="translate(25.2 114.511477)">descriptions of the same amount.</text>
+  </g>
+  <g id="text_12">
+   <text style="fill: #55667a; font: 700 6.536px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: start" x="25.2" y="414.800716" transform="rotate(-0 25.2 414.800716)">Data freeze 2026-12-01 · GLO-CWRU · Not an official CWRU publication</text>
+  </g>
+  <g id="text_13">
+   <text style="fill: #55667a; font: 6.536px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" transform="translate(25.2 347.673647)">Sources: Living Wage Institute (MIT Living Wage Calculator),</text>
+   <text style="fill: #55667a; font: 6.536px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" transform="translate(25.2 355.489171)">Cuyahoga County OH, one adult/no children, published vintages</text>
+   <text style="fill: #55667a; font: 6.536px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" transform="translate(25.2 363.304696)">2021–2026; CWRU BSTP Stipend &amp; Benefits page (archived 2021–2024;</text>
+   <text style="fill: #55667a; font: 6.536px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" transform="translate(25.2 371.12022)">live 2026-12-01).</text>
+   <text style="fill: #55667a; font: 6.536px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" transform="translate(25.2 378.935744)">Published historical estimates; not a comparable inflation index.</text>
+   <text style="fill: #55667a; font: 6.536px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" transform="translate(25.2 386.751268)">Category and tax-model changes in 2024 and 2026. Equivalents are</text>
+   <text style="fill: #55667a; font: 6.536px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" transform="translate(25.2 394.566792)">alternative descriptions of a benchmark-margin change, not actual</text>
+   <text style="fill: #55667a; font: 6.536px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" transform="translate(25.2 402.382316)">losses.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pa87a36a424">
+   <rect x="25.2" y="136.0205" width="252" height="184.1723"/>
+  </clipPath>
+ </defs>
+</svg>

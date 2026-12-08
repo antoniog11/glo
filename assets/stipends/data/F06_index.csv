@@ -1,0 +1,26 @@
+series,key,year,value,index,status
+University revenue,revenue,2021,1294878567,100.0,verified_secondary
+University revenue,revenue,2022,1531453122,118.27001859704116,verified_secondary
+University revenue,revenue,2023,1525353038,117.79892546479998,verified_secondary
+University revenue,revenue,2024,1607017960,124.10568843711505,verified_secondary
+University revenue,revenue,2025,1735353050,134.01666335558397,verified_secondary
+Other salaries & wages,other_salaries,2021,372082385,100.0,verified_secondary
+Other salaries & wages,other_salaries,2022,388833567,104.50200887634065,verified_secondary
+Other salaries & wages,other_salaries,2023,408676822,109.83503613050642,verified_secondary
+Other salaries & wages,other_salaries,2024,456398996,122.6607370838047,verified_secondary
+Other salaries & wages,other_salaries,2025,480414094,129.11497920010376,verified_secondary
+MIT living-wage estimate,mit,2021,28042,100.0,verified
+MIT living-wage estimate,mit,2022,32538,116.03309321731687,verified
+MIT living-wage estimate,mit,2023,32459,115.75137294058912,verified
+MIT living-wage estimate,mit,2024,40063,142.8678410954996,verified
+MIT living-wage estimate,mit,2025,42284,150.78810355894728,verified
+BSTP stipend (AY ending in year),stipend_end,2021,30500,100.0,verified_secondary
+BSTP stipend (AY ending in year),stipend_end,2022,31000,101.63934426229508,verified_secondary
+BSTP stipend (AY ending in year),stipend_end,2023,33500,109.8360655737705,verified_secondary
+BSTP stipend (AY ending in year),stipend_end,2024,35000,114.75409836065573,verified_secondary
+BSTP stipend (AY ending in year),stipend_end,2025,37000,121.31147540983606,verified_secondary
+BSTP stipend (AY starting in year),stipend_start,2021,31000,100.0,sensitivity
+BSTP stipend (AY starting in year),stipend_start,2022,33500,108.06451612903226,sensitivity
+BSTP stipend (AY starting in year),stipend_start,2023,35000,112.90322580645162,sensitivity
+BSTP stipend (AY starting in year),stipend_start,2024,37000,119.35483870967742,sensitivity
+BSTP stipend (AY starting in year),stipend_start,2025,38000,122.58064516129032,sensitivity

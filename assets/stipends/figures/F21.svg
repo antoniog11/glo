@@ -1,0 +1,721 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg role="img" aria-labelledby="F21-title F21-desc" xmlns:xlink="http://www.w3.org/1999/xlink" width="720pt" height="446.4pt" viewBox="0 0 720 446.4" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <title id="F21-title">Stipends and local living-wage estimates at CWRU and three unionized peers, 2021–2026</title>
+ <desc id="F21-desc">Four small line charts, 2021–2026. CWRU from $31,000 to $39,000 vs Cuyahoga $43,532; Johns Hopkins from $35,608 (2022–23) to $52,000 vs Baltimore $43,733; Penn from $37,000 to $49,000 vs Philadelphia $48,554; UChicago from $32,000 to $47,741 vs Cook County $52,909.</desc>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>cwru-compensation-research</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 446.4 
+L 720 446.4 
+L 720 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 69.84 242.12 
+L 306 242.12 
+L 306 182.42 
+L 69.84 182.42 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1"/>
+     <g id="text_1">
+      <text style="fill: #55667a; font: 8.4px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: middle" x="85.325902" y="252.502688" transform="rotate(-0 85.325902 252.502688)">’21</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2"/>
+     <g id="text_2">
+      <text style="fill: #55667a; font: 8.4px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: middle" x="124.040656" y="252.502688" transform="rotate(-0 124.040656 252.502688)">’22</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3"/>
+     <g id="text_3">
+      <text style="fill: #55667a; font: 8.4px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: middle" x="162.75541" y="252.502688" transform="rotate(-0 162.75541 252.502688)">’23</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4"/>
+     <g id="text_4">
+      <text style="fill: #55667a; font: 8.4px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: middle" x="201.470164" y="252.502688" transform="rotate(-0 201.470164 252.502688)">’24</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5"/>
+     <g id="text_5">
+      <text style="fill: #55667a; font: 8.4px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: middle" x="240.184918" y="252.502688" transform="rotate(-0 240.184918 252.502688)">’25</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_6"/>
+     <g id="text_6">
+      <text style="fill: #55667a; font: 8.4px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: middle" x="278.899672" y="252.502688" transform="rotate(-0 278.899672 252.502688)">’26</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_7">
+      <path d="M 69.84 233.355795 
+L 306 233.355795 
+" clip-path="url(#p7c0173d9f6)" style="fill: none; stroke: #e4e9ef; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8"/>
+     <g id="text_7">
+      <text style="fill: #55667a; font: 8.4px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: end" x="65.84" y="236.547139" transform="rotate(-0 65.84 236.547139)">$30K</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_9">
+      <path d="M 69.84 213.696297 
+L 306 213.696297 
+" clip-path="url(#p7c0173d9f6)" style="fill: none; stroke: #e4e9ef; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_10"/>
+     <g id="text_8">
+      <text style="fill: #55667a; font: 8.4px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: end" x="65.84" y="216.88764" transform="rotate(-0 65.84 216.88764)">$40K</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_11">
+      <path d="M 69.84 194.036798 
+L 306 194.036798 
+" clip-path="url(#p7c0173d9f6)" style="fill: none; stroke: #e4e9ef; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_12"/>
+     <g id="text_9">
+      <text style="fill: #55667a; font: 8.4px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: end" x="65.84" y="197.228142" transform="rotate(-0 65.84 197.228142)">$50K</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 69.84 242.12 
+L 69.84 182.42 
+" style="fill: none; stroke: #b4bfcb; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 69.84 242.12 
+L 306 242.12 
+" style="fill: none; stroke: #b4bfcb; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_13">
+    <path d="M 85.325902 237.205125 
+L 124.040656 228.366215 
+L 162.75541 228.521525 
+L 201.470164 213.572442 
+L 240.184918 209.206067 
+L 278.899672 206.752562 
+" clip-path="url(#p7c0173d9f6)" style="fill: none; stroke-dasharray: 6,3; stroke-dashoffset: 0; stroke: #d97706; stroke-width: 1.5"/>
+   </g>
+   <g id="text_10">
+    <text style="fill: #243f5b; font: 700 8.8px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: start" x="282.771148" y="218.090497" transform="rotate(-0 282.771148 218.090497)">$39,000</text>
+   </g>
+   <g id="text_11">
+    <text style="fill: #243f5b; font: 9.6px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: start" x="69.84" y="179.42" transform="rotate(-0 69.84 179.42)">CWRU (BSTP) · Cuyahoga County</text>
+   </g>
+   <g id="line2d_14">
+    <path d="M 85.325902 231.389846 
+L 124.040656 226.474971 
+L 162.75541 223.526046 
+L 201.470164 219.594146 
+L 240.184918 217.628196 
+L 278.899672 215.662247 
+" clip-path="url(#p7c0173d9f6)" style="fill: none; stroke: #3679b5; stroke-width: 1.8; stroke-linecap: square"/>
+   </g>
+   <g id="PathCollection_1">
+    <defs>
+     <path id="mdf8487c34c" d="M 0 3.24037 
+C 0.859356 3.24037 1.683631 2.898944 2.291288 2.291288 
+C 2.898944 1.683631 3.24037 0.859356 3.24037 0 
+C 3.24037 -0.859356 2.898944 -1.683631 2.291288 -2.291288 
+C 1.683631 -2.898944 0.859356 -3.24037 0 -3.24037 
+C -0.859356 -3.24037 -1.683631 -2.898944 -2.291288 -2.291288 
+C -2.898944 -1.683631 -3.24037 -0.859356 -3.24037 0 
+C -3.24037 0.859356 -2.898944 1.683631 -2.291288 2.291288 
+C -1.683631 2.898944 -0.859356 3.24037 0 3.24037 
+z
+" style="stroke: #3679b5; stroke-width: 1.6"/>
+    </defs>
+    <g clip-path="url(#p7c0173d9f6)">
+     <use xlink:href="#mdf8487c34c" x="85.325902" y="231.389846" style="fill: #3679b5; stroke: #3679b5; stroke-width: 1.6"/>
+    </g>
+   </g>
+   <g id="PathCollection_2">
+    <g clip-path="url(#p7c0173d9f6)">
+     <use xlink:href="#mdf8487c34c" x="124.040656" y="226.474971" style="fill: #3679b5; stroke: #3679b5; stroke-width: 1.6"/>
+    </g>
+   </g>
+   <g id="PathCollection_3">
+    <g clip-path="url(#p7c0173d9f6)">
+     <use xlink:href="#mdf8487c34c" x="162.75541" y="223.526046" style="fill: #3679b5; stroke: #3679b5; stroke-width: 1.6"/>
+    </g>
+   </g>
+   <g id="PathCollection_4">
+    <g clip-path="url(#p7c0173d9f6)">
+     <use xlink:href="#mdf8487c34c" x="201.470164" y="219.594146" style="fill: #3679b5; stroke: #3679b5; stroke-width: 1.6"/>
+    </g>
+   </g>
+   <g id="PathCollection_5">
+    <g clip-path="url(#p7c0173d9f6)">
+     <use xlink:href="#mdf8487c34c" x="240.184918" y="217.628196" style="fill: #3679b5; stroke: #3679b5; stroke-width: 1.6"/>
+    </g>
+   </g>
+   <g id="PathCollection_6">
+    <g clip-path="url(#p7c0173d9f6)">
+     <use xlink:href="#mdf8487c34c" x="278.899672" y="215.662247" style="fill: #3679b5; stroke: #3679b5; stroke-width: 1.6"/>
+    </g>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_5">
+    <path d="M 404.64 242.12 
+L 640.8 242.12 
+L 640.8 182.42 
+L 404.64 182.42 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_3">
+    <g id="xtick_7">
+     <g id="line2d_15"/>
+     <g id="text_12">
+      <text style="fill: #55667a; font: 8.4px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: middle" x="420.125902" y="252.502688" transform="rotate(-0 420.125902 252.502688)">’21</text>
+     </g>
+    </g>
+    <g id="xtick_8">
+     <g id="line2d_16"/>
+     <g id="text_13">
+      <text style="fill: #55667a; font: 8.4px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: middle" x="458.840656" y="252.502688" transform="rotate(-0 458.840656 252.502688)">’22</text>
+     </g>
+    </g>
+    <g id="xtick_9">
+     <g id="line2d_17"/>
+     <g id="text_14">
+      <text style="fill: #55667a; font: 8.4px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: middle" x="497.55541" y="252.502688" transform="rotate(-0 497.55541 252.502688)">’23</text>
+     </g>
+    </g>
+    <g id="xtick_10">
+     <g id="line2d_18"/>
+     <g id="text_15">
+      <text style="fill: #55667a; font: 8.4px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: middle" x="536.270164" y="252.502688" transform="rotate(-0 536.270164 252.502688)">’24</text>
+     </g>
+    </g>
+    <g id="xtick_11">
+     <g id="line2d_19"/>
+     <g id="text_16">
+      <text style="fill: #55667a; font: 8.4px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: middle" x="574.984918" y="252.502688" transform="rotate(-0 574.984918 252.502688)">’25</text>
+     </g>
+    </g>
+    <g id="xtick_12">
+     <g id="line2d_20"/>
+     <g id="text_17">
+      <text style="fill: #55667a; font: 8.4px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: middle" x="613.699672" y="252.502688" transform="rotate(-0 613.699672 252.502688)">’26</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_4">
+    <g id="ytick_4">
+     <g id="line2d_21">
+      <path d="M 404.64 233.355795 
+L 640.8 233.355795 
+" clip-path="url(#p76fc0642d7)" style="fill: none; stroke: #e4e9ef; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_22"/>
+     <g id="text_18">
+      <text style="fill: #55667a; font: 8.4px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: end" x="400.64" y="236.547139" transform="rotate(-0 400.64 236.547139)">$30K</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_23">
+      <path d="M 404.64 213.696297 
+L 640.8 213.696297 
+" clip-path="url(#p76fc0642d7)" style="fill: none; stroke: #e4e9ef; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_24"/>
+     <g id="text_19">
+      <text style="fill: #55667a; font: 8.4px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: end" x="400.64" y="216.88764" transform="rotate(-0 400.64 216.88764)">$40K</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_25">
+      <path d="M 404.64 194.036798 
+L 640.8 194.036798 
+" clip-path="url(#p76fc0642d7)" style="fill: none; stroke: #e4e9ef; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_26"/>
+     <g id="text_20">
+      <text style="fill: #55667a; font: 8.4px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: end" x="400.64" y="197.228142" transform="rotate(-0 400.64 197.228142)">$50K</text>
+     </g>
+    </g>
+   </g>
+   <g id="line2d_27">
+    <path d="M 516.912787 242.12 
+L 516.912787 182.42 
+" clip-path="url(#p76fc0642d7)" style="fill: none; stroke: #7d8a99; stroke-width: 0.75; stroke-linecap: square"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 404.64 242.12 
+L 404.64 182.42 
+" style="fill: none; stroke: #b4bfcb; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 404.64 242.12 
+L 640.8 242.12 
+" style="fill: none; stroke: #b4bfcb; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_28">
+    <path d="M 420.125902 227.544448 
+L 458.840656 224.864858 
+L 497.55541 218.764515 
+L 536.270164 208.810911 
+L 574.984918 205.838395 
+L 613.699672 206.357406 
+" clip-path="url(#p76fc0642d7)" style="fill: none; stroke-dasharray: 6,3; stroke-dashoffset: 0; stroke: #d97706; stroke-width: 1.5"/>
+   </g>
+   <g id="text_21">
+    <text style="fill: #55667a; font: 7.6px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: start" x="518.848525" y="189.374382" transform="rotate(-0 518.848525 189.374382)">contract</text>
+   </g>
+   <g id="text_22">
+    <text style="fill: #243f5b; font: 700 8.8px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: start" x="617.571148" y="192.533148" transform="rotate(-0 617.571148 192.533148)">$52,000</text>
+   </g>
+   <g id="text_23">
+    <text style="fill: #243f5b; font: 9.6px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: start" x="404.64" y="179.42" transform="rotate(-0 404.64 179.42)">Johns Hopkins · Baltimore city</text>
+   </g>
+   <g id="line2d_29">
+    <path d="M 458.840656 222.330749 
+L 497.55541 218.414576 
+L 536.270164 199.934647 
+L 574.984918 194.036798 
+L 613.699672 190.104898 
+" clip-path="url(#p76fc0642d7)" style="fill: none; stroke: #2f6916; stroke-width: 1.8; stroke-linecap: square"/>
+   </g>
+   <g id="PathCollection_7">
+    <defs>
+     <path id="m858bf98c5e" d="M 0 3.24037 
+C 0.859356 3.24037 1.683631 2.898944 2.291288 2.291288 
+C 2.898944 1.683631 3.24037 0.859356 3.24037 0 
+C 3.24037 -0.859356 2.898944 -1.683631 2.291288 -2.291288 
+C 1.683631 -2.898944 0.859356 -3.24037 0 -3.24037 
+C -0.859356 -3.24037 -1.683631 -2.898944 -2.291288 -2.291288 
+C -2.898944 -1.683631 -3.24037 -0.859356 -3.24037 0 
+C -3.24037 0.859356 -2.898944 1.683631 -2.291288 2.291288 
+C -1.683631 2.898944 -0.859356 3.24037 0 3.24037 
+z
+" style="stroke: #2f6916; stroke-width: 1.6"/>
+    </defs>
+    <g clip-path="url(#p76fc0642d7)">
+     <use xlink:href="#m858bf98c5e" x="458.840656" y="222.330749" style="fill: #2f6916; stroke: #2f6916; stroke-width: 1.6"/>
+    </g>
+   </g>
+   <g id="PathCollection_8">
+    <g clip-path="url(#p76fc0642d7)">
+     <use xlink:href="#m858bf98c5e" x="497.55541" y="218.414576" style="fill: #2f6916; stroke: #2f6916; stroke-width: 1.6"/>
+    </g>
+   </g>
+   <g id="PathCollection_9">
+    <g clip-path="url(#p76fc0642d7)">
+     <use xlink:href="#m858bf98c5e" x="536.270164" y="199.934647" style="fill: #2f6916; stroke: #2f6916; stroke-width: 1.6"/>
+    </g>
+   </g>
+   <g id="PathCollection_10">
+    <g clip-path="url(#p76fc0642d7)">
+     <use xlink:href="#m858bf98c5e" x="574.984918" y="194.036798" style="fill: #2f6916; stroke: #2f6916; stroke-width: 1.6"/>
+    </g>
+   </g>
+   <g id="PathCollection_11">
+    <g clip-path="url(#p76fc0642d7)">
+     <use xlink:href="#m858bf98c5e" x="613.699672" y="190.104898" style="fill: #2f6916; stroke: #2f6916; stroke-width: 1.6"/>
+    </g>
+   </g>
+  </g>
+  <g id="axes_3">
+   <g id="patch_8">
+    <path d="M 69.84 350.78 
+L 306 350.78 
+L 306 291.08 
+L 69.84 291.08 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_5">
+    <g id="xtick_13">
+     <g id="line2d_30"/>
+     <g id="text_24">
+      <text style="fill: #55667a; font: 8.4px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: middle" x="85.325902" y="361.162688" transform="rotate(-0 85.325902 361.162688)">’21</text>
+     </g>
+    </g>
+    <g id="xtick_14">
+     <g id="line2d_31"/>
+     <g id="text_25">
+      <text style="fill: #55667a; font: 8.4px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: middle" x="124.040656" y="361.162688" transform="rotate(-0 124.040656 361.162688)">’22</text>
+     </g>
+    </g>
+    <g id="xtick_15">
+     <g id="line2d_32"/>
+     <g id="text_26">
+      <text style="fill: #55667a; font: 8.4px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: middle" x="162.75541" y="361.162688" transform="rotate(-0 162.75541 361.162688)">’23</text>
+     </g>
+    </g>
+    <g id="xtick_16">
+     <g id="line2d_33"/>
+     <g id="text_27">
+      <text style="fill: #55667a; font: 8.4px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: middle" x="201.470164" y="361.162688" transform="rotate(-0 201.470164 361.162688)">’24</text>
+     </g>
+    </g>
+    <g id="xtick_17">
+     <g id="line2d_34"/>
+     <g id="text_28">
+      <text style="fill: #55667a; font: 8.4px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: middle" x="240.184918" y="361.162688" transform="rotate(-0 240.184918 361.162688)">’25</text>
+     </g>
+    </g>
+    <g id="xtick_18">
+     <g id="line2d_35"/>
+     <g id="text_29">
+      <text style="fill: #55667a; font: 8.4px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: middle" x="278.899672" y="361.162688" transform="rotate(-0 278.899672 361.162688)">’26</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_6">
+    <g id="ytick_7">
+     <g id="line2d_36">
+      <path d="M 69.84 342.015795 
+L 306 342.015795 
+" clip-path="url(#p663a3bfd09)" style="fill: none; stroke: #e4e9ef; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_37"/>
+     <g id="text_30">
+      <text style="fill: #55667a; font: 8.4px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: end" x="65.84" y="345.207139" transform="rotate(-0 65.84 345.207139)">$30K</text>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_38">
+      <path d="M 69.84 322.356297 
+L 306 322.356297 
+" clip-path="url(#p663a3bfd09)" style="fill: none; stroke: #e4e9ef; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_39"/>
+     <g id="text_31">
+      <text style="fill: #55667a; font: 8.4px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: end" x="65.84" y="325.54764" transform="rotate(-0 65.84 325.54764)">$40K</text>
+     </g>
+    </g>
+    <g id="ytick_9">
+     <g id="line2d_40">
+      <path d="M 69.84 302.696798 
+L 306 302.696798 
+" clip-path="url(#p663a3bfd09)" style="fill: none; stroke: #e4e9ef; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_41"/>
+     <g id="text_32">
+      <text style="fill: #55667a; font: 8.4px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: end" x="65.84" y="305.888142" transform="rotate(-0 65.84 305.888142)">$50K</text>
+     </g>
+    </g>
+   </g>
+   <g id="line2d_42">
+    <path d="M 259.542295 350.78 
+L 259.542295 291.08 
+" clip-path="url(#p663a3bfd09)" style="fill: none; stroke: #7d8a99; stroke-width: 0.75; stroke-linecap: square"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 69.84 350.78 
+L 69.84 291.08 
+" style="fill: none; stroke: #b4bfcb; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 69.84 350.78 
+L 306 350.78 
+" style="fill: none; stroke: #b4bfcb; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_43">
+    <path d="M 85.325902 341.823132 
+L 124.040656 327.921901 
+L 162.75541 329.325589 
+L 201.470164 309.862685 
+L 240.184918 305.867875 
+L 278.899672 305.539561 
+" clip-path="url(#p663a3bfd09)" style="fill: none; stroke-dasharray: 6,3; stroke-dashoffset: 0; stroke: #d97706; stroke-width: 1.5"/>
+   </g>
+   <g id="text_33">
+    <text style="fill: #55667a; font: 7.6px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: start" x="261.478033" y="298.034382" transform="rotate(-0 261.478033 298.034382)">contract</text>
+   </g>
+   <g id="text_34">
+    <text style="fill: #243f5b; font: 700 8.8px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: start" x="282.771148" y="307.090998" transform="rotate(-0 282.771148 307.090998)">$49,000</text>
+   </g>
+   <g id="text_35">
+    <text style="fill: #243f5b; font: 9.6px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: start" x="69.84" y="288.08" transform="rotate(-0 69.84 288.08)">Penn · Philadelphia County</text>
+   </g>
+   <g id="line2d_44">
+    <path d="M 124.040656 328.254146 
+L 162.75541 322.356297 
+L 201.470164 319.407372 
+L 240.184918 316.959764 
+L 278.899672 304.662748 
+" clip-path="url(#p663a3bfd09)" style="fill: none; stroke: #2f6916; stroke-width: 1.8; stroke-linecap: square"/>
+   </g>
+   <g id="PathCollection_12">
+    <g clip-path="url(#p663a3bfd09)">
+     <use xlink:href="#m858bf98c5e" x="124.040656" y="328.254146" style="fill: #2f6916; stroke: #2f6916; stroke-width: 1.6"/>
+    </g>
+   </g>
+   <g id="PathCollection_13">
+    <g clip-path="url(#p663a3bfd09)">
+     <use xlink:href="#m858bf98c5e" x="162.75541" y="322.356297" style="fill: #2f6916; stroke: #2f6916; stroke-width: 1.6"/>
+    </g>
+   </g>
+   <g id="PathCollection_14">
+    <g clip-path="url(#p663a3bfd09)">
+     <use xlink:href="#m858bf98c5e" x="201.470164" y="319.407372" style="fill: #2f6916; stroke: #2f6916; stroke-width: 1.6"/>
+    </g>
+   </g>
+   <g id="PathCollection_15">
+    <g clip-path="url(#p663a3bfd09)">
+     <use xlink:href="#m858bf98c5e" x="240.184918" y="316.959764" style="fill: #2f6916; stroke: #2f6916; stroke-width: 1.6"/>
+    </g>
+   </g>
+   <g id="PathCollection_16">
+    <g clip-path="url(#p663a3bfd09)">
+     <use xlink:href="#m858bf98c5e" x="278.899672" y="304.662748" style="fill: #2f6916; stroke: #2f6916; stroke-width: 1.6"/>
+    </g>
+   </g>
+  </g>
+  <g id="axes_4">
+   <g id="patch_11">
+    <path d="M 404.64 350.78 
+L 640.8 350.78 
+L 640.8 291.08 
+L 404.64 291.08 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_7">
+    <g id="xtick_19">
+     <g id="line2d_45"/>
+     <g id="text_36">
+      <text style="fill: #55667a; font: 8.4px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: middle" x="420.125902" y="361.162688" transform="rotate(-0 420.125902 361.162688)">’21</text>
+     </g>
+    </g>
+    <g id="xtick_20">
+     <g id="line2d_46"/>
+     <g id="text_37">
+      <text style="fill: #55667a; font: 8.4px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: middle" x="458.840656" y="361.162688" transform="rotate(-0 458.840656 361.162688)">’22</text>
+     </g>
+    </g>
+    <g id="xtick_21">
+     <g id="line2d_47"/>
+     <g id="text_38">
+      <text style="fill: #55667a; font: 8.4px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: middle" x="497.55541" y="361.162688" transform="rotate(-0 497.55541 361.162688)">’23</text>
+     </g>
+    </g>
+    <g id="xtick_22">
+     <g id="line2d_48"/>
+     <g id="text_39">
+      <text style="fill: #55667a; font: 8.4px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: middle" x="536.270164" y="361.162688" transform="rotate(-0 536.270164 361.162688)">’24</text>
+     </g>
+    </g>
+    <g id="xtick_23">
+     <g id="line2d_49"/>
+     <g id="text_40">
+      <text style="fill: #55667a; font: 8.4px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: middle" x="574.984918" y="361.162688" transform="rotate(-0 574.984918 361.162688)">’25</text>
+     </g>
+    </g>
+    <g id="xtick_24">
+     <g id="line2d_50"/>
+     <g id="text_41">
+      <text style="fill: #55667a; font: 8.4px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: middle" x="613.699672" y="361.162688" transform="rotate(-0 613.699672 361.162688)">’26</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_8">
+    <g id="ytick_10">
+     <g id="line2d_51">
+      <path d="M 404.64 342.015795 
+L 640.8 342.015795 
+" clip-path="url(#p88667ab0a8)" style="fill: none; stroke: #e4e9ef; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_52"/>
+     <g id="text_42">
+      <text style="fill: #55667a; font: 8.4px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: end" x="400.64" y="345.207139" transform="rotate(-0 400.64 345.207139)">$30K</text>
+     </g>
+    </g>
+    <g id="ytick_11">
+     <g id="line2d_53">
+      <path d="M 404.64 322.356297 
+L 640.8 322.356297 
+" clip-path="url(#p88667ab0a8)" style="fill: none; stroke: #e4e9ef; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_54"/>
+     <g id="text_43">
+      <text style="fill: #55667a; font: 8.4px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: end" x="400.64" y="325.54764" transform="rotate(-0 400.64 325.54764)">$40K</text>
+     </g>
+    </g>
+    <g id="ytick_12">
+     <g id="line2d_55">
+      <path d="M 404.64 302.696798 
+L 640.8 302.696798 
+" clip-path="url(#p88667ab0a8)" style="fill: none; stroke: #e4e9ef; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_56"/>
+     <g id="text_44">
+      <text style="fill: #55667a; font: 8.4px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: end" x="400.64" y="305.888142" transform="rotate(-0 400.64 305.888142)">$50K</text>
+     </g>
+    </g>
+   </g>
+   <g id="line2d_57">
+    <path d="M 516.912787 350.78 
+L 516.912787 291.08 
+" clip-path="url(#p88667ab0a8)" style="fill: none; stroke: #7d8a99; stroke-width: 0.75; stroke-linecap: square"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 404.64 350.78 
+L 404.64 291.08 
+" style="fill: none; stroke: #b4bfcb; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 404.64 350.78 
+L 640.8 350.78 
+" style="fill: none; stroke: #b4bfcb; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_58">
+    <path d="M 420.125902 334.244396 
+L 458.840656 329.2961 
+L 497.55541 322.375956 
+L 536.270164 304.126043 
+L 574.984918 301.143697 
+L 613.699672 296.97785 
+" clip-path="url(#p88667ab0a8)" style="fill: none; stroke-dasharray: 6,3; stroke-dashoffset: 0; stroke: #d97706; stroke-width: 1.5"/>
+   </g>
+   <g id="text_45">
+    <text style="fill: #55667a; font: 7.6px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: start" x="518.848525" y="298.034382" transform="rotate(-0 518.848525 298.034382)">contract</text>
+   </g>
+   <g id="text_46">
+    <text style="fill: #243f5b; font: 700 8.8px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: start" x="617.571148" y="309.566129" transform="rotate(-0 617.571148 309.566129)">$47,741</text>
+   </g>
+   <g id="text_47">
+    <text style="fill: #243f5b; font: 9.6px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: start" x="404.64" y="288.08" transform="rotate(-0 404.64 288.08)">UChicago · Cook County</text>
+   </g>
+   <g id="line2d_59">
+    <path d="M 420.125902 338.083896 
+L 458.840656 336.117946 
+L 497.55541 328.254146 
+L 536.270164 312.526547 
+L 574.984918 309.872515 
+L 613.699672 307.137879 
+" clip-path="url(#p88667ab0a8)" style="fill: none; stroke: #2f6916; stroke-width: 1.8; stroke-linecap: square"/>
+   </g>
+   <g id="PathCollection_17">
+    <g clip-path="url(#p88667ab0a8)">
+     <use xlink:href="#m858bf98c5e" x="420.125902" y="338.083896" style="fill: #2f6916; stroke: #2f6916; stroke-width: 1.6"/>
+    </g>
+   </g>
+   <g id="PathCollection_18">
+    <defs>
+     <path id="m3ff3ccb6a6" d="M 0 3.24037 
+C 0.859356 3.24037 1.683631 2.898944 2.291288 2.291288 
+C 2.898944 1.683631 3.24037 0.859356 3.24037 0 
+C 3.24037 -0.859356 2.898944 -1.683631 2.291288 -2.291288 
+C 1.683631 -2.898944 0.859356 -3.24037 0 -3.24037 
+C -0.859356 -3.24037 -1.683631 -2.898944 -2.291288 -2.291288 
+C -2.898944 -1.683631 -3.24037 -0.859356 -3.24037 0 
+C -3.24037 0.859356 -2.898944 1.683631 -2.291288 2.291288 
+C -1.683631 2.898944 -0.859356 3.24037 0 3.24037 
+z
+" style="stroke: #2f6916; stroke-width: 1.6"/>
+    </defs>
+    <g clip-path="url(#p88667ab0a8)">
+     <use xlink:href="#m3ff3ccb6a6" x="458.840656" y="336.117946" style="fill: #ffffff; stroke: #2f6916; stroke-width: 1.6"/>
+    </g>
+   </g>
+   <g id="PathCollection_19">
+    <g clip-path="url(#p88667ab0a8)">
+     <use xlink:href="#m3ff3ccb6a6" x="497.55541" y="328.254146" style="fill: #ffffff; stroke: #2f6916; stroke-width: 1.6"/>
+    </g>
+   </g>
+   <g id="PathCollection_20">
+    <g clip-path="url(#p88667ab0a8)">
+     <use xlink:href="#m3ff3ccb6a6" x="536.270164" y="312.526547" style="fill: #ffffff; stroke: #2f6916; stroke-width: 1.6"/>
+    </g>
+   </g>
+   <g id="PathCollection_21">
+    <g clip-path="url(#p88667ab0a8)">
+     <use xlink:href="#m3ff3ccb6a6" x="574.984918" y="309.872515" style="fill: #ffffff; stroke: #2f6916; stroke-width: 1.6"/>
+    </g>
+   </g>
+   <g id="PathCollection_22">
+    <g clip-path="url(#p88667ab0a8)">
+     <use xlink:href="#m3ff3ccb6a6" x="613.699672" y="307.137879" style="fill: #ffffff; stroke: #2f6916; stroke-width: 1.6"/>
+    </g>
+   </g>
+  </g>
+  <g id="line2d_60">
+   <path d="M 25.2 137.78 
+L 43.92 137.78 
+" style="fill: none; stroke: #243f5b; stroke-width: 1.875; stroke-linecap: square"/>
+  </g>
+  <g id="line2d_61">
+   <path d="M 242.32 137.78 
+L 261.04 137.78 
+" style="fill: none; stroke-dasharray: 6.9375,3; stroke-dashoffset: 0; stroke: #d97706; stroke-width: 1.875"/>
+  </g>
+  <g id="text_48">
+   <text style="fill: #55667a; font: 700 8.5px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: start" x="25.2" y="28.058672" transform="rotate(-0 25.2 28.058672)">F21  ·  PEER TRAJECTORIES</text>
+  </g>
+  <g id="text_49">
+   <text style="fill: #243f5b; font: 700 16px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" transform="translate(25.2 49.9075)">Stipends and local living-wage estimates at CWRU and three</text>
+   <text style="fill: #243f5b; font: 700 16px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" transform="translate(25.2 67.341125)">unionized peers, 2021–2026</text>
+  </g>
+  <g id="text_50">
+   <text style="fill: #55667a; font: 10.5px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" transform="translate(25.2 91.968359)">One panel per university: stipend (solid) and its county's MIT estimate (dashed). Vertical lines mark when each</text>
+   <text style="fill: #55667a; font: 10.5px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" transform="translate(25.2 104.12498)">union contract took effect. Missing years are left blank.</text>
+  </g>
+  <g id="text_51">
+   <text style="fill: #55667a; font: 700 7.6px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: start" x="25.2" y="428.979438" transform="rotate(-0 25.2 428.979438)">Data freeze 2026-12-01 · GLO-CWRU · Not an official CWRU publication</text>
+  </g>
+  <g id="text_52">
+   <text style="fill: #55667a; font: 7.6px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" transform="translate(25.2 396.3638)">Sources: See F18 sources; peer source table in the data download.</text>
+   <text style="fill: #55667a; font: 7.6px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" transform="translate(25.2 405.451619)">Before contracts, peer values are program rates (Johns Hopkins School of Medicine, Penn BGS) or the university minimum (UChicago). Hollow points come from a</text>
+   <text style="fill: #55667a; font: 7.6px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" transform="translate(25.2 414.539438)">student newspaper or a union contract summary. Johns Hopkins and Penn have no reliable 2021–22 value.</text>
+  </g>
+  <g id="text_53">
+   <text style="fill: #55667a; font: 8.8px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: start" x="49.68" y="140.20825" transform="rotate(-0 49.68 140.20825)">Stipend (hollow = secondary source)</text>
+  </g>
+  <g id="text_54">
+   <text style="fill: #55667a; font: 8.8px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: start" x="266.8" y="140.20825" transform="rotate(-0 266.8 140.20825)">Local living-wage estimate</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p7c0173d9f6">
+   <rect x="69.84" y="182.42" width="236.16" height="59.7"/>
+  </clipPath>
+  <clipPath id="p76fc0642d7">
+   <rect x="404.64" y="182.42" width="236.16" height="59.7"/>
+  </clipPath>
+  <clipPath id="p663a3bfd09">
+   <rect x="69.84" y="291.08" width="236.16" height="59.7"/>
+  </clipPath>
+  <clipPath id="p88667ab0a8">
+   <rect x="404.64" y="291.08" width="236.16" height="59.7"/>
+  </clipPath>
+ </defs>
+</svg>

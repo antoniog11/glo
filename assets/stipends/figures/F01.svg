@@ -1,0 +1,304 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg role="img" aria-labelledby="F01-title F01-desc" xmlns:xlink="http://www.w3.org/1999/xlink" width="720pt" height="446.4pt" viewBox="0 0 720 446.4" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <title id="F01-title">Graduate stipends fell below Cuyahoga County&#x27;s published living-wage benchmark</title>
+ <desc id="F01-desc">Line chart, 2021 to 2026. The MIT living-wage estimate for one adult in Cuyahoga County rises from $28,042 to $43,532 (+55.2%). The BSTP stipend rises from $31,000 (AY2021–22) to $39,000 (AY2026–27), +25.8%. The stipend is above the estimate in 2021–2023 and below it from 2024; a marker at 2024 notes a change in MIT categories.</desc>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>cwru-compensation-research</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 446.4 
+L 720 446.4 
+L 720 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 69.84 327.56 
+L 590.4 327.56 
+L 590.4 156.5 
+L 69.84 156.5 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1"/>
+     <g id="text_1">
+      <text style="fill: #55667a; font: 9.5px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" transform="translate(86.145432 338.778516)">2021</text>
+      <text style="fill: #55667a; font: 9.5px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" transform="translate(71.943674 350.138289)">AY2021–22</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2"/>
+     <g id="text_2">
+      <text style="fill: #55667a; font: 9.5px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" transform="translate(180.792705 338.778516)">2022</text>
+      <text style="fill: #55667a; font: 9.5px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" transform="translate(166.590947 350.138289)">AY2022–23</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3"/>
+     <g id="text_3">
+      <text style="fill: #55667a; font: 9.5px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" transform="translate(275.439977 338.778516)">2023</text>
+      <text style="fill: #55667a; font: 9.5px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" transform="translate(261.238219 350.138289)">AY2023–24</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4"/>
+     <g id="text_4">
+      <text style="fill: #55667a; font: 9.5px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" transform="translate(370.08725 338.778516)">2024</text>
+      <text style="fill: #55667a; font: 9.5px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" transform="translate(355.885492 350.138289)">AY2024–25</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5"/>
+     <g id="text_5">
+      <text style="fill: #55667a; font: 9.5px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" transform="translate(464.734523 338.778516)">2025</text>
+      <text style="fill: #55667a; font: 9.5px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" transform="translate(450.532765 350.138289)">AY2025–26</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_6"/>
+     <g id="text_6">
+      <text style="fill: #55667a; font: 9.5px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" transform="translate(559.381795 338.778516)">2026</text>
+      <text style="fill: #55667a; font: 9.5px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" transform="translate(545.180038 350.138289)">AY2026–27</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_7">
+      <path d="M 69.84 288.094412 
+L 590.4 288.094412 
+" clip-path="url(#p81eb3f6f92)" style="fill: none; stroke: #e4e9ef; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8"/>
+     <g id="text_7">
+      <text style="fill: #55667a; font: 9.5px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: end" x="65.84" y="291.70367" transform="rotate(-0 65.84 291.70367)">$30K</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_9">
+      <path d="M 69.84 248.294505 
+L 590.4 248.294505 
+" clip-path="url(#p81eb3f6f92)" style="fill: none; stroke: #e4e9ef; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_10"/>
+     <g id="text_8">
+      <text style="fill: #55667a; font: 9.5px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: end" x="65.84" y="251.903763" transform="rotate(-0 65.84 251.903763)">$35K</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_11">
+      <path d="M 69.84 208.494598 
+L 590.4 208.494598 
+" clip-path="url(#p81eb3f6f92)" style="fill: none; stroke: #e4e9ef; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_12"/>
+     <g id="text_9">
+      <text style="fill: #55667a; font: 9.5px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: end" x="65.84" y="212.103856" transform="rotate(-0 65.84 212.103856)">$40K</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_13">
+      <path d="M 69.84 168.694691 
+L 590.4 168.694691 
+" clip-path="url(#p81eb3f6f92)" style="fill: none; stroke: #e4e9ef; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_14"/>
+     <g id="text_10">
+      <text style="fill: #55667a; font: 9.5px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: end" x="65.84" y="172.303949" transform="rotate(-0 65.84 172.303949)">$45K</text>
+     </g>
+    </g>
+   </g>
+   <g id="PolyCollection_1">
+    <defs>
+     <path id="mdcfcb4774a" d="M 98.234182 -166.265569 
+L 98.234182 -166.265569 
+L 192.881455 -186.165523 
+L 287.528727 -198.105495 
+L 330.444273 -205.324022 
+L 287.528727 -177.879182 
+L 192.881455 -178.50802 
+L 98.234182 -142.719944 
+z
+"/>
+    </defs>
+    <g clip-path="url(#p81eb3f6f92)">
+     <use xlink:href="#mdcfcb4774a" x="0" y="446.4" style="fill: #1e8e70; fill-opacity: 0.18"/>
+    </g>
+   </g>
+   <g id="PolyCollection_2">
+    <defs>
+     <path id="mfef6e039c4" d="M 330.444273 -205.324022 
+L 382.176 -214.025457 
+L 476.823273 -221.985439 
+L 571.470545 -229.94542 
+L 571.470545 -229.94542 
+L 571.470545 -266.020056 
+L 476.823273 -256.085999 
+L 382.176 -238.40688 
+z
+"/>
+    </defs>
+    <g clip-path="url(#p81eb3f6f92)">
+     <use xlink:href="#mfef6e039c4" x="0" y="446.4" style="fill: #ce5848; fill-opacity: 0.18"/>
+    </g>
+   </g>
+   <g id="line2d_15">
+    <path d="M 382.176 327.56 
+L 382.176 156.5 
+" clip-path="url(#p81eb3f6f92)" style="fill: none; stroke: #7d8a99; stroke-width: 0.9; stroke-linecap: square"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 69.84 327.56 
+L 69.84 156.5 
+" style="fill: none; stroke: #b4bfcb; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 69.84 327.56 
+L 590.4 327.56 
+" style="fill: none; stroke: #b4bfcb; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_11">
+    <text style="fill: #55667a; font: 8.2px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" transform="translate(188.398503 164.322715)">2024: MIT adds internet &amp; mobile category —</text>
+    <text style="fill: #55667a; font: 8.2px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" transform="translate(205.48141 173.816457)">published vintages, not an inflation index</text>
+   </g>
+   <g id="text_12">
+    <text style="fill: #243f5b; font: 700 10.5px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" transform="translate(586.614109 172.821906)">$43,532</text>
+    <text style="fill: #243f5b; font: 700 10.5px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" transform="translate(586.614109 184.180692)">MIT estimate</text>
+   </g>
+   <g id="text_13">
+    <text style="fill: #243f5b; font: 700 10.5px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" transform="translate(586.614109 215.157122)">$39,000</text>
+    <text style="fill: #243f5b; font: 700 10.5px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" transform="translate(586.614109 226.515907)">BSTP stipend</text>
+    <text style="fill: #243f5b; font: 700 10.5px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" transform="translate(586.614109 237.874692)">$4,532 below</text>
+   </g>
+   <g id="text_14">
+    <text style="fill: #55667a; font: 9.5px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: middle" x="98.234182" y="263.034763" transform="rotate(-0 98.234182 263.034763)">$31,000</text>
+   </g>
+   <g id="text_15">
+    <text style="fill: #55667a; font: 9.5px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: start" x="109.591855" y="319.654551" transform="rotate(-0 109.591855 319.654551)">$28,042</text>
+   </g>
+   <g id="text_16">
+    <text style="fill: #55667a; font: 8.5px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" transform="translate(210.055325 227.456653)">stipend above</text>
+    <text style="fill: #55667a; font: 8.5px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" transform="translate(216.215833 236.974793)">benchmark</text>
+   </g>
+   <g id="text_17">
+    <text style="fill: #55667a; font: 8.5px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: middle" x="476.823273" y="178.198291" transform="rotate(-0 476.823273 178.198291)">stipend below benchmark</text>
+   </g>
+   <g id="line2d_16">
+    <path d="M 98.234182 303.680056 
+L 192.881455 267.89198 
+L 287.528727 268.520818 
+L 382.176 207.99312 
+L 476.823273 190.314001 
+L 571.470545 180.379944 
+" clip-path="url(#p81eb3f6f92)" style="fill: none; stroke-dasharray: 7.8,3.9; stroke-dashoffset: 0; stroke: #d97706; stroke-width: 1.95"/>
+    <defs>
+     <path id="m7552c61ac0" d="M -3.25 3.25 
+L 3.25 3.25 
+L 3.25 -3.25 
+L -3.25 -3.25 
+z
+" style="stroke: #ffffff; stroke-width: 1.5; stroke-linejoin: miter"/>
+    </defs>
+    <g clip-path="url(#p81eb3f6f92)">
+     <use xlink:href="#m7552c61ac0" x="98.234182" y="303.680056" style="fill: #d97706; stroke: #ffffff; stroke-width: 1.5; stroke-linejoin: miter"/>
+     <use xlink:href="#m7552c61ac0" x="192.881455" y="267.89198" style="fill: #d97706; stroke: #ffffff; stroke-width: 1.5; stroke-linejoin: miter"/>
+     <use xlink:href="#m7552c61ac0" x="287.528727" y="268.520818" style="fill: #d97706; stroke: #ffffff; stroke-width: 1.5; stroke-linejoin: miter"/>
+     <use xlink:href="#m7552c61ac0" x="382.176" y="207.99312" style="fill: #d97706; stroke: #ffffff; stroke-width: 1.5; stroke-linejoin: miter"/>
+     <use xlink:href="#m7552c61ac0" x="476.823273" y="190.314001" style="fill: #d97706; stroke: #ffffff; stroke-width: 1.5; stroke-linejoin: miter"/>
+     <use xlink:href="#m7552c61ac0" x="571.470545" y="180.379944" style="fill: #d97706; stroke: #ffffff; stroke-width: 1.5; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="line2d_17">
+    <path d="M 98.234182 280.134431 
+L 192.881455 260.234477 
+L 287.528727 248.294505 
+L 382.176 232.374543 
+L 476.823273 224.414561 
+L 571.470545 216.45458 
+" clip-path="url(#p81eb3f6f92)" style="fill: none; stroke: #3679b5; stroke-width: 1.95; stroke-linecap: square"/>
+    <defs>
+     <path id="m3c0bd1bf25" d="M 0 3.5 
+C 0.928211 3.5 1.81853 3.131218 2.474874 2.474874 
+C 3.131218 1.81853 3.5 0.928211 3.5 0 
+C 3.5 -0.928211 3.131218 -1.81853 2.474874 -2.474874 
+C 1.81853 -3.131218 0.928211 -3.5 0 -3.5 
+C -0.928211 -3.5 -1.81853 -3.131218 -2.474874 -2.474874 
+C -3.131218 -1.81853 -3.5 -0.928211 -3.5 0 
+C -3.5 0.928211 -3.131218 1.81853 -2.474874 2.474874 
+C -1.81853 3.131218 -0.928211 3.5 0 3.5 
+z
+" style="stroke: #ffffff; stroke-width: 1.5"/>
+    </defs>
+    <g clip-path="url(#p81eb3f6f92)">
+     <use xlink:href="#m3c0bd1bf25" x="98.234182" y="280.134431" style="fill: #3679b5; stroke: #ffffff; stroke-width: 1.5"/>
+     <use xlink:href="#m3c0bd1bf25" x="192.881455" y="260.234477" style="fill: #3679b5; stroke: #ffffff; stroke-width: 1.5"/>
+     <use xlink:href="#m3c0bd1bf25" x="287.528727" y="248.294505" style="fill: #3679b5; stroke: #ffffff; stroke-width: 1.5"/>
+     <use xlink:href="#m3c0bd1bf25" x="382.176" y="232.374543" style="fill: #3679b5; stroke: #ffffff; stroke-width: 1.5"/>
+     <use xlink:href="#m3c0bd1bf25" x="476.823273" y="224.414561" style="fill: #3679b5; stroke: #ffffff; stroke-width: 1.5"/>
+     <use xlink:href="#m3c0bd1bf25" x="571.470545" y="216.45458" style="fill: #3679b5; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+  </g>
+  <g id="line2d_18">
+   <path d="M 25.2 137.78 
+L 43.92 137.78 
+" style="fill: none; stroke: #3679b5; stroke-width: 1.875; stroke-linecap: square"/>
+  </g>
+  <g id="line2d_19">
+   <path d="M 183.184 137.78 
+L 201.904 137.78 
+" style="fill: none; stroke-dasharray: 6.9375,3; stroke-dashoffset: 0; stroke: #d97706; stroke-width: 1.875"/>
+  </g>
+  <g id="text_18">
+   <text style="fill: #55667a; font: 700 8.5px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: start" x="25.2" y="28.058672" transform="rotate(-0 25.2 28.058672)">F01  ·  STIPEND VS LIVING WAGE</text>
+  </g>
+  <g id="text_19">
+   <text style="fill: #243f5b; font: 700 16px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" transform="translate(25.2 49.9075)">Graduate stipends fell below Cuyahoga County's published living-</text>
+   <text style="fill: #243f5b; font: 700 16px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" transform="translate(25.2 67.341125)">wage benchmark</text>
+  </g>
+  <g id="text_20">
+   <text style="fill: #55667a; font: 10.5px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" transform="translate(25.2 91.968359)">BSTP published annual stipend vs. MIT required pretax income, one adult, Cuyahoga County. Each year pairs that</text>
+   <text style="fill: #55667a; font: 10.5px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" transform="translate(25.2 104.12498)">year's MIT estimate with the academic year starting that year.</text>
+  </g>
+  <g id="text_21">
+   <text style="fill: #55667a; font: 700 7.6px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: start" x="25.2" y="428.979438" transform="rotate(-0 25.2 428.979438)">Data freeze 2026-12-01 · GLO-CWRU · Not an official CWRU publication</text>
+  </g>
+  <g id="text_22">
+   <text style="fill: #55667a; font: 7.6px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" transform="translate(25.2 387.275981)">Sources: Living Wage Institute (MIT Living Wage Calculator), Cuyahoga County OH, one adult/no children, published vintages 2021–2026; CWRU BSTP Stipend &amp;</text>
+   <text style="fill: #55667a; font: 7.6px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" transform="translate(25.2 396.3638)">Benefits page (archived 2021–2024; live 2026-12-01).</text>
+   <text style="fill: #55667a; font: 7.6px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" transform="translate(25.2 405.451619)">Published historical estimates; not a comparable inflation index. Category and tax-model changes in 2024 and 2026. Point-in-time comparison, not realized</text>
+   <text style="fill: #55667a; font: 7.6px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" transform="translate(25.2 414.539438)">income. Nominal dollars.</text>
+  </g>
+  <g id="text_23">
+   <text style="fill: #55667a; font: 9.2px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: start" x="49.68" y="140.318625" transform="rotate(-0 49.68 140.318625)">BSTP published stipend</text>
+  </g>
+  <g id="text_24">
+   <text style="fill: #55667a; font: 9.2px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: start" x="207.664" y="140.318625" transform="rotate(-0 207.664 140.318625)">MIT published living-wage estimate</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p81eb3f6f92">
+   <rect x="69.84" y="156.5" width="520.56" height="171.06"/>
+  </clipPath>
+ </defs>
+</svg>

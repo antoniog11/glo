@@ -1,0 +1,5 @@
+target,label,usd,claim
+current,Current stipend (AY2026–27),39000.0,bstp_stipend_ay2026
+benchmark,Meet 2026 MIT estimate,43532.0,target_benchmark_2026
+restore_absolute,Restore 2021 dollar margin,46490.0,target_restore_absolute_2026
+restore_relative,Restore 2021 coverage ratio,48123.95692176022,target_restore_relative_2026

@@ -1,0 +1,272 @@
+claim_id,value,unit,display,label,periods,source_ids,status,figures
+audited_net_operating_total_fy2021,133244000,usd,$133.2M,"Audited net operating activity (all funds), FY2021",FY2021,AR_FY2022,verified,F07
+audited_net_operating_total_fy2022,84220000,usd,$84.2M,"Audited net operating activity (all funds), FY2022",FY2022,AR_FY2022,verified,F07
+audited_net_operating_total_fy2023,75669000,usd,$75.7M,"Audited net operating activity (all funds), FY2023",FY2023,AR_FY2023,verified,F07
+audited_net_operating_total_fy2024,92304000,usd,$92.3M,"Audited net operating activity (all funds), FY2024",FY2024,AR_FY2024,verified,F07
+audited_net_operating_total_fy2025,41522000,usd,$41.5M,"Audited net operating activity (all funds), FY2025",FY2025,AR_FY2025,verified,F07
+audited_net_operating_total_fy2026,139534000,usd,$139.5M,"Audited net operating activity (all funds), FY2026",FY2026,AR_FY2026,verified,F07
+audited_net_operating_unrestricted_fy2022,64801000,usd,$64.8M,"Audited net operating activity without donor restrictions, FY2022",FY2022,AR_FY2022,verified,F07;F16
+audited_net_operating_unrestricted_fy2023,64862000,usd,$64.9M,"Audited net operating activity without donor restrictions, FY2023",FY2023,AR_FY2023,verified,F07;F16
+audited_net_operating_unrestricted_fy2024,38768000,usd,$38.8M,"Audited net operating activity without donor restrictions, FY2024",FY2024,AR_FY2024,verified,F07;F16
+audited_net_operating_unrestricted_fy2025,14928000,usd,$14.9M,"Audited net operating activity without donor restrictions, FY2025",FY2025,AR_FY2025,verified,F07;F16
+audited_net_operating_unrestricted_fy2026,11134000,usd,$11.1M,"Audited net operating activity without donor restrictions, FY2026",FY2026,AR_FY2026,verified,F07;F16
+bstp_2021_announced_superseded,30500,usd,"$30,500","Official BSTP page Oct 2020–May 2021: announced AY2021–22 stipend (raised to $31,000 by July 2021)",AY2021–22,BSTP20201027;BSTP20201127;BSTP20210518;BSTP2021,sensitivity,F01
+bstp_stipend_ay2020,30500,usd,"$30,500","BSTP published annual stipend, AY2020–21",AY2020–21,HANDBOOK2021;HB_GGS_2021,verified_secondary,F01
+bstp_stipend_ay2021,31000,usd,"$31,000","BSTP published annual stipend, AY2021–22",AY2021–22,BSTP2021;BSTP2022,verified,F01
+bstp_stipend_ay2022,33500,usd,"$33,500","BSTP published annual stipend, AY2022–23",AY2022–23,BSTP2022;BSTP2023,verified,F01
+bstp_stipend_ay2023,35000,usd,"$35,000","BSTP published annual stipend, AY2023–24",AY2023–24,BSTP2023;BSTP2024,verified,F01
+bstp_stipend_ay2024,37000,usd,"$37,000","BSTP published annual stipend, AY2024–25",AY2024–25,BSTP2024,verified,F01
+bstp_stipend_ay2025,38000,usd,"$38,000","BSTP published annual stipend, AY2025–26",AY2025–26,BSTP_CURRENT,verified,F01
+bstp_stipend_ay2026,39000,usd,"$39,000","BSTP published annual stipend, AY2026–27",AY2026–27,BSTP_CURRENT,verified,F01
+cat_civic_2021,1956,usd,"$1,956","MIT civic estimate, 2021 vintage (annual)",2021,MIT2021,verified,F12
+cat_civic_2026,3347,usd,"$3,347","MIT civic estimate, 2026 vintage (annual)",2026,MIT2026,verified,F12;F13
+cat_civic_2026_monthly,278.9166666666667,usd_per_month,$279,"MIT civic estimate, 2026, monthly",2026,MIT2026,verified,F13;F14
+cat_food_2021,3246,usd,"$3,246","MIT food estimate, 2021 vintage (annual)",2021,MIT2021,verified,F12
+cat_food_2026,4849,usd,"$4,849","MIT food estimate, 2026 vintage (annual)",2026,MIT2026,verified,F12;F13
+cat_food_2026_monthly,404.0833333333333,usd_per_month,$404,"MIT food estimate, 2026, monthly",2026,MIT2026,verified,F13;F14
+cat_growth_civic,0.7111451942740286,growth,+71.1%,"Change in MIT civic estimate, 2021 to 2026 vintages",2021;2026,MIT2021;MIT2026,verified,F12
+cat_growth_food,0.4938385705483672,growth,+49.4%,"Change in MIT food estimate, 2021 to 2026 vintages",2021;2026,MIT2021;MIT2026,verified,F12
+cat_growth_housing,0.6000000000000001,growth,+60.0%,"Change in MIT housing estimate, 2021 to 2026 vintages",2021;2026,MIT2021;MIT2026,verified,F12
+cat_growth_medical,0.33639705882352944,growth,+33.6%,"Change in MIT medical estimate, 2021 to 2026 vintages",2021;2026,MIT2021;MIT2026,verified,F12
+cat_growth_other,0.6045855379188712,growth,+60.5%,"Change in MIT other estimate, 2021 to 2026 vintages",2021;2026,MIT2021;MIT2026,verified,F12
+cat_growth_other_plus_internet,1.1156966490299824,growth,+111.6%,Sensitivity: 2026 'other' + 'internet & mobile' vs 2021 'other',2021;2026,MIT2021;MIT2026,sensitivity,F12
+cat_growth_taxes,0.31756888802032446,growth,+31.8%,"Change in MIT taxes estimate, 2021 to 2026 vintages",2021;2026,MIT2021;MIT2026,verified,F12
+cat_growth_transportation,0.5008739561079822,growth,+50.1%,"Change in MIT transportation estimate, 2021 to 2026 vintages",2021;2026,MIT2021;MIT2026,verified,F12
+cat_housing_2021,7020,usd,"$7,020","MIT housing estimate, 2021 vintage (annual)",2021,MIT2021,verified,F12
+cat_housing_2026,11232,usd,"$11,232","MIT housing estimate, 2026 vintage (annual)",2026,MIT2026,verified,F12;F13
+cat_housing_2026_monthly,936.0,usd_per_month,$936,"MIT housing estimate, 2026, monthly",2026,MIT2026,verified,F13;F14
+cat_internet_mobile_2026,1449,usd,"$1,449","MIT internet mobile estimate, 2026 vintage (annual)",2026,MIT2026,verified,F12;F13
+cat_internet_mobile_2026_monthly,120.75,usd_per_month,$121,"MIT internet mobile estimate, 2026, monthly",2026,MIT2026,verified,F13;F14
+cat_medical_2021,2720,usd,"$2,720","MIT medical estimate, 2021 vintage (annual)",2021,MIT2021,verified,F12
+cat_medical_2026,3635,usd,"$3,635","MIT medical estimate, 2026 vintage (annual)",2026,MIT2026,verified,F12;F13
+cat_medical_2026_monthly,302.9166666666667,usd_per_month,$303,"MIT medical estimate, 2026, monthly",2026,MIT2026,verified,F13;F14
+cat_other_2021,2835,usd,"$2,835","MIT other estimate, 2021 vintage (annual)",2021,MIT2021,verified,F12
+cat_other_2026,4549,usd,"$4,549","MIT other estimate, 2026 vintage (annual)",2026,MIT2026,verified,F12;F13
+cat_other_2026_monthly,379.0833333333333,usd_per_month,$379,"MIT other estimate, 2026, monthly",2026,MIT2026,verified,F13;F14
+cat_taxes_2021,5117,usd,"$5,117","MIT taxes estimate, 2021 vintage (annual)",2021,MIT2021,verified,F12
+cat_taxes_2026,6742,usd,"$6,742","MIT taxes estimate, 2026 vintage (annual)",2026,MIT2026,verified,F12;F13
+cat_taxes_2026_monthly,561.8333333333334,usd_per_month,$562,"MIT taxes estimate, 2026, monthly",2026,MIT2026,verified,F13;F14
+cat_transportation_2021,5149,usd,"$5,149","MIT transportation estimate, 2021 vintage (annual)",2021,MIT2021,verified,F12
+cat_transportation_2026,7728,usd,"$7,728","MIT transportation estimate, 2026 vintage (annual)",2026,MIT2026,verified,F12;F13
+cat_transportation_2026_monthly,644.0,usd_per_month,$644,"MIT transportation estimate, 2026, monthly",2026,MIT2026,verified,F13;F14
+cost_default_benchmark,2266000.0,usd,"$2,266,000","Illustrative annual cost: 500 students raised from $39,000 to the 2026 MIT estimate",AY2026–27,MIT2026;BSTP_CURRENT,scenario,F16
+cost_default_cohort,500,count,500,Illustrative cohort size used in default F16 view (not an actual headcount),,,scenario,F16
+cost_default_share_net_income,0.02713154408263478,fraction,2.7%,Illustrative cost as share of FY2025 Form 990 revenue less expenses,FY2025,F990_FY2025,scenario,F16
+cost_default_share_revenue,0.0013057861626485747,fraction,0.13%,Illustrative cost as share of FY2025 Form 990 revenue,FY2025,F990_FY2025,scenario,F16
+cost_default_share_unrestricted_operating,0.15179528403001072,fraction,15.2%,Illustrative cost as share of FY2025 audited net operating activity without donor restrictions,FY2025,AR_FY2025,scenario,F16
+coverage_end_2021,1.08765423293631,fraction,108.8%,"Share of MIT estimate covered by stipend, 2021 MIT estimate / AY2020–21 stipend",2021;AY2020–21,MIT2021;HANDBOOK2021;HB_GGS_2021,sensitivity,F04
+coverage_end_2022,0.9527321900547052,fraction,95.3%,"Share of MIT estimate covered by stipend, 2022 MIT estimate / AY2021–22 stipend",2022;AY2021–22,MIT2022;BSTP2021;BSTP2022,sensitivity,F04
+coverage_end_2023,1.0320712283188023,fraction,103.2%,"Share of MIT estimate covered by stipend, 2023 MIT estimate / AY2022–23 stipend",2023;AY2022–23,MIT2023;BSTP2022;BSTP2023,sensitivity,F04
+coverage_end_2024,0.8736240421336395,fraction,87.4%,"Share of MIT estimate covered by stipend, 2024 MIT estimate / AY2023–24 stipend",2024;AY2023–24,MIT2024;BSTP2023;BSTP2024,sensitivity,F04
+coverage_end_2025,0.8750354744111247,fraction,87.5%,"Share of MIT estimate covered by stipend, 2025 MIT estimate / AY2024–25 stipend",2025;AY2024–25,MIT2025;BSTP2024,sensitivity,F04
+coverage_end_2026,0.8729210695580263,fraction,87.3%,"Share of MIT estimate covered by stipend, 2026 MIT estimate / AY2025–26 stipend",2026;AY2025–26,MIT2026;BSTP_CURRENT,sensitivity,F04
+coverage_start_2021,1.1054846301975607,fraction,110.5%,"Share of MIT estimate covered by stipend, 2021 MIT estimate / AY2021–22 stipend",2021;AY2021–22,MIT2021;BSTP2021;BSTP2022,verified,F04
+coverage_start_2022,1.0295654311881492,fraction,103.0%,"Share of MIT estimate covered by stipend, 2022 MIT estimate / AY2022–23 stipend",2022;AY2022–23,MIT2022;BSTP2022;BSTP2023,verified,F04
+coverage_start_2023,1.0782833728703904,fraction,107.8%,"Share of MIT estimate covered by stipend, 2023 MIT estimate / AY2023–24 stipend",2023;AY2023–24,MIT2023;BSTP2023;BSTP2024,verified,F04
+coverage_start_2024,0.9235454159698475,fraction,92.4%,"Share of MIT estimate covered by stipend, 2024 MIT estimate / AY2024–25 stipend",2024;AY2024–25,MIT2024;BSTP2024,verified,F04
+coverage_start_2025,0.8986850818276416,fraction,89.9%,"Share of MIT estimate covered by stipend, 2025 MIT estimate / AY2025–26 stipend",2025;AY2025–26,MIT2025;BSTP_CURRENT,verified,F04
+coverage_start_2026,0.8958926766516585,fraction,89.6%,"Share of MIT estimate covered by stipend, 2026 MIT estimate / AY2026–27 stipend",2026;AY2026–27,MIT2026;BSTP_CURRENT,verified,F04
+dept_bme_2022_coverage,1.1063986723215933,fraction,110.6%,BME tier-1 stipend (Fall 2022) ÷ 2022 MIT estimate,2022 MIT;AY2022–23,HB_BME_2022;MIT2022,verified,F09
+dept_bme_2022_tier1,36000,usd,"$36,000",Biomedical Engineering tier-1 stipend from Fall 2022 (latest documented BME rate),AY2022–23,HB_BME_2022,verified,F09
+dept_clinpsy_coverage,0.5091980131293213,fraction,50.9%,Clinical Psychology years 1–4 stipend ÷ 2024 MIT estimate (AY2024–25 start-year pairing),2024 MIT;AY2024–25,WEB_PSYCH_FAQ_20261202;MIT2024,verified,F09
+dept_clinpsy_coverage_y5,0.25459900656466067,fraction,25.5%,Clinical Psychology year-5 stipend ÷ 2024 MIT estimate,2024 MIT;AY2024–25,WEB_PSYCH_FAQ_20261202;MIT2024,verified,F09
+dept_clinpsy_gap_vs_som,16600,usd,"$16,600",AY2024–25 School of Medicine standard (BSTP) stipend minus Clinical Psychology years 1–4 stipend,AY2024–25,BSTP2024;WEB_PSYCH_FAQ_20261202,verified,F09
+dept_clinpsy_rate,20400,usd,"$20,400","Clinical Psychology standard stipend, years 1–4, students entering Fall 2024",Fall 2024 entrants,WEB_PSYCH_FAQ_20261202,verified,F09
+dept_clinpsy_rate_y5,10200,usd,"$10,200","Clinical Psychology year-5 stipend, students entering Fall 2024",Fall 2024 entrants,WEB_PSYCH_FAQ_20261202,verified,F09
+dept_docs_n,21,count,21,"Departmental/program documents reviewed (owner-supplied, Dec 2026)",,AIP_PHYS_2012;DEPT_BIOETHICS_20261203;DEPT_BME_FAQ_20261203;DEPT_ENGLISH_20261203;DEPT_MATH_20261203;DEPT_PSYCH_FUNDING_20261203;FLYER_EPBI_2024;HB_BHI_2025;HB_BIOC_2025;HB_BME_2022;HB_CHEM_2025;HB_CHEM_2026;HB_CLINPSY_2022;HB_GGS_2021;HB_MBIO_2021;HB_PATH_2025;HB_PHRM_2025;HB_PQHS_2018;HB_SGS_2012;HB_SYBB_2023v3;WEB_PSYCH_FAQ_20261202,verified,F09
+dept_docs_no_rate_n,10,count,10,Documents that state no stipend amount,,DEPT_BME_FAQ_20261203;DEPT_MATH_20261203;DEPT_PSYCH_FUNDING_20261203;HB_BHI_2025;HB_CHEM_2025;HB_CHEM_2026;HB_CLINPSY_2022;HB_PATH_2025;HB_PQHS_2018;HB_SGS_2012,verified,F09
+dept_docs_stale_n,5,count,5,Documents with a stale or mislabeled stipend statement,,DEPT_BIOETHICS_20261203;HB_BIOC_2025;HB_MBIO_2021;HB_PATH_2025;HB_SYBB_2023v3,verified,F09
+dept_docs_stating_rate_n,11,count,11,Documents that state a stipend amount,,AIP_PHYS_2012;DEPT_BIOETHICS_20261203;DEPT_ENGLISH_20261203;FLYER_EPBI_2024;HB_BIOC_2025;HB_BME_2022;HB_GGS_2021;HB_MBIO_2021;HB_PHRM_2025;HB_SYBB_2023v3;WEB_PSYCH_FAQ_20261202,verified,F09
+dept_english_phd_cont,26000,usd,"$26,000",English PhD continuing stipend (12 months; current page),,DEPT_ENGLISH_20261203,verified,F19
+dept_english_phd_y1,24000,usd,"$24,000",English PhD first-year stipend (paid over 10.5 months; current page),,DEPT_ENGLISH_20261203,verified,F19
+exec_comp_expense_growth_fy2023_fy2025,0.08326293940844587,growth,+8.3%,"Form 990 exec comp expense growth, FY2023 to FY2025",FY2023;FY2025,F990_FY2023;F990_FY2025;FIN990,verified,F05
+expenses_fy2021,1178356957,usd,$1.18B,"Form 990 total expenses, FY2021",FY2021,FIN990,verified_secondary,F07
+expenses_fy2022,1292354516,usd,$1.29B,"Form 990 total expenses, FY2022",FY2022,FIN990;F990_FY2022,verified,F07
+expenses_fy2023,1454249380,usd,$1.45B,"Form 990 total expenses, FY2023",FY2023,FIN990;F990_FY2023,verified,F07
+expenses_fy2024,1539882301,usd,$1.54B,"Form 990 total expenses, FY2024",FY2024,FIN990;F990_FY2024,verified,F07
+expenses_fy2025,1651834029,usd,$1.65B,"Form 990 total expenses, FY2025",FY2025,FIN990;F990_FY2025,verified,F07
+expenses_growth_fy2023_fy2025,0.13586710210596764,growth,+13.6%,"Form 990 expenses growth, FY2023 to FY2025",FY2023;FY2025,F990_FY2023;F990_FY2025;FIN990,verified,F05
+floor_gap_clinpsy_vs_lowest_peer,27341,usd,"$27,341",Lowest peer contract floor minus CWRU Clinical Psychology years 1–4 stipend,,PEER_UC_GSU_HIGHLIGHTS;WEB_PSYCH_FAQ_20261202,verified_secondary,F19
+gap_2026_abs,4532,usd,"$4,532",Amount by which the AY2026–27 stipend falls short of the 2026 MIT estimate,2026 MIT / AY2026–27,MIT2026;BSTP_CURRENT,verified,F01;F03;F15
+gap_2026_vs_38k_abs,5532,usd,"$5,532","Shortfall of $38,000 (AY2025–26 rate) vs. 2026 MIT estimate (scenario)",2026 MIT;AY2025–26,MIT2026;BSTP_CURRENT,sensitivity,F08;F15
+growth_2021_2025_mit,0.507881035589473,growth,+50.8%,MIT living-wage estimate: cumulative change FY/AY-label 2021→2025,2021;2025,MIT2021;MIT2025,verified,F06
+growth_2021_2025_other_salaries,0.2911497920010375,growth,+29.1%,Other salaries & wages: cumulative change FY/AY-label 2021→2025,2021;2025,FIN990;F990_FY2025,verified_secondary,F06
+growth_2021_2025_revenue,0.34016663355583976,growth,+34.0%,University revenue: cumulative change FY/AY-label 2021→2025,2021;2025,FIN990;F990_FY2025,verified_secondary,F06
+growth_2021_2025_stipend_end,0.21311475409836067,growth,+21.3%,BSTP stipend (AY ending in year): cumulative change FY/AY-label 2021→2025,2021;2025,HANDBOOK2021;HB_MBIO_2021;HB_GGS_2021;BSTP2024,verified_secondary,F06
+growth_2021_2025_stipend_start,0.22580645161290325,growth,+22.6%,BSTP stipend (AY starting in year): cumulative change FY/AY-label 2021→2025,2021;2025,BSTP2021;BSTP_CURRENT,sensitivity,F06
+growth_ratio_mit_vs_stipend_2021_2026,2.1404946152200273,ratio,2.1×,"MIT estimate growth relative to stipend growth, 2021–2026 (primary alignment)",2021 MIT / AY2021–22;2026 MIT / AY2026–27,MIT2021;MIT2026;BSTP2021;BSTP2022;BSTP_CURRENT;BSTP_SNAPSHOT_20261201,verified,F02
+historical_avg_increment,1600.0,usd,"$1,600","Average annual BSTP increase, AY2021–22 to AY2026–27",2021 MIT / AY2021–22;2026 MIT / AY2026–27,BSTP2021;BSTP_CURRENT,verified,F17
+kaler_base_fy2023,1091302,usd,"$1,091,302","Kaler base (Schedule J), FY2023 filing",FY2023;CY2022,F990_FY2023,verified,F05b
+kaler_base_fy2024,1365978,usd,"$1,365,978","Kaler base (Schedule J), FY2024 filing",FY2024;CY2023,F990_FY2024,verified,F05b
+kaler_base_fy2025,1590558,usd,"$1,590,558","Kaler base (Schedule J), FY2025 filing",FY2025;CY2024,F990_FY2025,verified,F05b
+kaler_base_growth_fy2023_fy2025,0.45748656192328063,growth,+45.7%,"Growth in Kaler base compensation (Schedule J), FY2023 to FY2025",FY2023 (CY2022 pay);FY2025 (CY2024 pay),F990_FY2023;F990_FY2025,verified,F05;F05b
+kaler_bonus_fy2023,290000,usd,"$290,000","Kaler bonus (Schedule J), FY2023 filing",FY2023;CY2022,F990_FY2023,verified,F05b
+kaler_bonus_fy2024,390000,usd,"$390,000","Kaler bonus (Schedule J), FY2024 filing",FY2024;CY2023,F990_FY2024,verified,F05b
+kaler_bonus_fy2025,415000,usd,"$415,000","Kaler bonus (Schedule J), FY2025 filing",FY2025;CY2024,F990_FY2025,verified,F05b
+kaler_fy2025_vs_current_stipend,55.09538461538462,ratio,55.1,Kaler FY2025 total compensation ÷ AY2026–27 stipend (different periods),FY2025 (CY2024 pay);AY2026–27,F990_FY2025;BSTP_CURRENT,sensitivity,F08
+kaler_growth_fy2023_fy2025,0.42946573325713855,growth,+42.9%,"Growth in Kaler total compensation, FY2023 to FY2025",FY2023 (CY2022 pay);FY2025 (CY2024 pay),F990_FY2023;F990_FY2025;FIN990,verified,F05
+kaler_increase_fy2023_fy2025,645557,usd,"$645,557","Increase in Kaler total compensation, FY2023 to FY2025 filings",FY2023 (CY2022 pay);FY2025 (CY2024 pay),F990_FY2023;F990_FY2025;FIN990,verified,F05;F08
+kaler_nontaxable_benefits_fy2023,13731,usd,"$13,731","Kaler nontaxable benefits (Schedule J), FY2023 filing",FY2023;CY2022,F990_FY2023,verified,F05b
+kaler_nontaxable_benefits_fy2024,13731,usd,"$13,731","Kaler nontaxable benefits (Schedule J), FY2024 filing",FY2024;CY2023,F990_FY2024,verified,F05b
+kaler_nontaxable_benefits_fy2025,14943,usd,"$14,943","Kaler nontaxable benefits (Schedule J), FY2025 filing",FY2025;CY2024,F990_FY2025,verified,F05b
+kaler_other_reportable_fy2023,75328,usd,"$75,328","Kaler other reportable (Schedule J), FY2023 filing",FY2023;CY2022,F990_FY2023,verified,F05b
+kaler_other_reportable_fy2024,90338,usd,"$90,338","Kaler other reportable (Schedule J), FY2024 filing",FY2024;CY2023,F990_FY2024,verified,F05b
+kaler_other_reportable_fy2025,91007,usd,"$91,007","Kaler other reportable (Schedule J), FY2025 filing",FY2025;CY2024,F990_FY2025,verified,F05b
+kaler_retirement_deferred_fy2023,32802,usd,"$32,802","Kaler retirement deferred (Schedule J), FY2023 filing",FY2023;CY2022,F990_FY2023,verified,F05b
+kaler_retirement_deferred_fy2024,35028,usd,"$35,028","Kaler retirement deferred (Schedule J), FY2024 filing",FY2024;CY2023,F990_FY2024,verified,F05b
+kaler_retirement_deferred_fy2025,37212,usd,"$37,212","Kaler retirement deferred (Schedule J), FY2025 filing",FY2025;CY2024,F990_FY2025,verified,F05b
+kaler_stipend_equiv_fy2023,44.870537313432834,ratio,44.9,Kaler FY2023 total compensation ÷ AY2022–23 BSTP stipend,FY2023;AY2022–23,F990_FY2023;BSTP2022;BSTP2023,verified,F08
+kaler_stipend_equiv_fy2024,54.145,ratio,54.1,Kaler FY2024 total compensation ÷ AY2023–24 BSTP stipend,FY2024;AY2023–24,F990_FY2024;BSTP2023;BSTP2024,verified,F08
+kaler_stipend_equiv_fy2025,58.07351351351351,ratio,58.1,Kaler FY2025 total compensation ÷ AY2024–25 BSTP stipend,FY2025;AY2024–25,F990_FY2025;BSTP2024,verified,F08
+kaler_total_fy2022,1005796,usd,"$1,005,796",Kaler total compensation reported on FY2022 Form 990 (CY2021; partial),FY2022;CY2021,F990_FY2022;FIN990,verified,F05;F08
+kaler_total_fy2023,1503163,usd,"$1,503,163",Kaler total compensation reported on FY2023 Form 990 (CY2022; full),FY2023;CY2022,F990_FY2023;FIN990,verified,F05;F08
+kaler_total_fy2024,1895075,usd,"$1,895,075",Kaler total compensation reported on FY2024 Form 990 (CY2023; full),FY2024;CY2023,F990_FY2024;FIN990,verified,F05;F08
+kaler_total_fy2025,2148720,usd,"$2,148,720",Kaler total compensation reported on FY2025 Form 990 (CY2024; full),FY2025;CY2024,F990_FY2025;FIN990,verified,F05;F08
+lost_margin_food_months,18.535780573314085,months,18.5,Annual margin decline expressed as months of the 2026 MIT food estimate (alternative description),2021 MIT / AY2021–22;2026 MIT / AY2026–27,MIT2026;MIT2021;MIT2026;BSTP2021;BSTP2022;BSTP_CURRENT;BSTP_SNAPSHOT_20261201,verified,F14
+lost_margin_housing_months,8.002136752136753,months,8.0,Annual margin decline expressed as months of the 2026 MIT housing estimate (alternative description),2021 MIT / AY2021–22;2026 MIT / AY2026–27,MIT2026;MIT2021;MIT2026;BSTP2021;BSTP2022;BSTP_CURRENT;BSTP_SNAPSHOT_20261201,verified,F14
+margin_2021_abs,2958,usd,"$2,958",Amount by which the AY2021–22 stipend exceeded the 2021 MIT estimate,2021 MIT / AY2021–22,MIT2021;BSTP2021;BSTP2022,verified,F01;F03
+margin_change_abs,7490,usd,"$7,490",Size of annual margin decline (absolute),2021 MIT / AY2021–22;2026 MIT / AY2026–27,MIT2021;MIT2026;BSTP2021;BSTP2022;BSTP_CURRENT;BSTP_SNAPSHOT_20261201,verified,F14
+margin_change_monthly_abs,624.1666666666666,usd_per_month,$624,Size of monthly margin decline (absolute),2021 MIT / AY2021–22;2026 MIT / AY2026–27,MIT2021;MIT2026;BSTP2021;BSTP2022;BSTP_CURRENT;BSTP_SNAPSHOT_20261201,verified,F14
+margin_change_monthly_start,-624.1666666666666,usd_per_month,−$624,"Change in margin, monthly equivalent",2021 MIT / AY2021–22;2026 MIT / AY2026–27,MIT2021;MIT2026;BSTP2021;BSTP2022;BSTP_CURRENT;BSTP_SNAPSHOT_20261201,verified,F03;F14
+margin_change_start_2021_2026,-7490,usd_signed,"−$7,490","Change in annual margin vs. MIT estimate, 2021 to 2026 (primary)",2021 MIT / AY2021–22;2026 MIT / AY2026–27,MIT2021;MIT2026;BSTP2021;BSTP2022;BSTP_CURRENT;BSTP_SNAPSHOT_20261201,verified,F03;F14
+margin_end_2021,2458,usd_signed,"+$2,458","Stipend minus MIT estimate, 2021 MIT estimate / AY2020–21 stipend",2021;AY2020–21,MIT2021;HANDBOOK2021;HB_GGS_2021,sensitivity,F03
+margin_end_2022,-1538,usd_signed,"−$1,538","Stipend minus MIT estimate, 2022 MIT estimate / AY2021–22 stipend",2022;AY2021–22,MIT2022;BSTP2021;BSTP2022,sensitivity,F03
+margin_end_2023,1041,usd_signed,"+$1,041","Stipend minus MIT estimate, 2023 MIT estimate / AY2022–23 stipend",2023;AY2022–23,MIT2023;BSTP2022;BSTP2023,sensitivity,F03
+margin_end_2024,-5063,usd_signed,"−$5,063","Stipend minus MIT estimate, 2024 MIT estimate / AY2023–24 stipend",2024;AY2023–24,MIT2024;BSTP2023;BSTP2024,sensitivity,F03
+margin_end_2025,-5284,usd_signed,"−$5,284","Stipend minus MIT estimate, 2025 MIT estimate / AY2024–25 stipend",2025;AY2024–25,MIT2025;BSTP2024,sensitivity,F03
+margin_end_2026,-5532,usd_signed,"−$5,532","Stipend minus MIT estimate, 2026 MIT estimate / AY2025–26 stipend",2026;AY2025–26,MIT2026;BSTP_CURRENT,sensitivity,F03
+margin_start_2021,2958,usd_signed,"+$2,958","Stipend minus MIT estimate, 2021 MIT estimate / AY2021–22 stipend",2021;AY2021–22,MIT2021;BSTP2021;BSTP2022,verified,F03
+margin_start_2022,962,usd_signed,+$962,"Stipend minus MIT estimate, 2022 MIT estimate / AY2022–23 stipend",2022;AY2022–23,MIT2022;BSTP2022;BSTP2023,verified,F03
+margin_start_2023,2541,usd_signed,"+$2,541","Stipend minus MIT estimate, 2023 MIT estimate / AY2023–24 stipend",2023;AY2023–24,MIT2023;BSTP2023;BSTP2024,verified,F03
+margin_start_2024,-3063,usd_signed,"−$3,063","Stipend minus MIT estimate, 2024 MIT estimate / AY2024–25 stipend",2024;AY2024–25,MIT2024;BSTP2024,verified,F03
+margin_start_2025,-4284,usd_signed,"−$4,284","Stipend minus MIT estimate, 2025 MIT estimate / AY2025–26 stipend",2025;AY2025–26,MIT2025;BSTP_CURRENT,verified,F03
+margin_start_2026,-4532,usd_signed,"−$4,532","Stipend minus MIT estimate, 2026 MIT estimate / AY2026–27 stipend",2026;AY2026–27,MIT2026;BSTP_CURRENT,verified,F03
+mit_2026_monthly,3627.6666666666665,usd_per_month,"$3,628","2026 MIT required pretax income, monthly equivalent",2026,MIT2026,verified,F13
+mit_cagr_2021_2026,0.09194289577274861,fraction,9.2%,"Compound annual change, MIT estimate 2021–2026",2021;2026,MIT2021;MIT2026,verified,F02
+mit_growth_2021_2023,0.15751372940589126,growth,+15.8%,"Change in MIT estimate, 2021 to 2023 vintages (pre-category-change)",2021;2023,MIT2021;MIT2023,sensitivity,F02
+mit_growth_2021_2026,0.5523857071535554,growth,+55.2%,"Change in MIT published estimate, 2021 to 2026 vintages",2021;2026,MIT2021;MIT2026,verified,F01;F02
+mit_growth_2023_2025,0.3026895468129025,growth,+30.3%,"Change in MIT estimate, 2023 to 2025 vintages",2023;2025,MIT2023;MIT2025,verified,F05
+mit_growth_2024_2026,0.08658862291890279,growth,+8.7%,"Change in MIT estimate, 2024 to 2026 vintages (post-category-change sensitivity)",2024;2026,MIT2024;MIT2026,sensitivity,F02
+mit_jump_2023_2024,0.23426476478018432,growth,+23.4%,Change in MIT estimate between 2023 and 2024 vintages (coincides with category change),2023;2024,MIT2023;MIT2024,sensitivity,F01;F02
+mit_pretax_2021,28042,usd,"$28,042","MIT published living-wage estimate, one adult, Cuyahoga County (2021 vintage)",2021,MIT2021,verified,F01;F02;F15
+mit_pretax_2022,32538,usd,"$32,538","MIT published living-wage estimate, one adult, Cuyahoga County (2022 vintage)",2022,MIT2022,verified,F01;F02;F15
+mit_pretax_2023,32459,usd,"$32,459","MIT published living-wage estimate, one adult, Cuyahoga County (2023 vintage)",2023,MIT2023,verified,F01;F02;F15
+mit_pretax_2024,40063,usd,"$40,063","MIT published living-wage estimate, one adult, Cuyahoga County (2024 vintage)",2024,MIT2024,verified,F01;F02;F15
+mit_pretax_2025,42284,usd,"$42,284","MIT published living-wage estimate, one adult, Cuyahoga County (2025 vintage)",2025,MIT2025,verified,F01;F02;F15
+mit_pretax_2026,43532,usd,"$43,532","MIT published living-wage estimate, one adult, Cuyahoga County (2026 vintage)",2026,MIT2026,verified,F01;F02;F15
+monthly_shortfall_2026,377.6666666666667,usd_per_month,$378,"Monthly gap between gross stipend and MIT pretax estimate, 2026",2026 MIT / AY2026–27,MIT2026;BSTP_CURRENT,verified,F13
+mult_kaler_vs_payroll,2.4466039219532507,ratio,2.4×,Kaler compensation growth ÷ other salaries & wages growth,FY2023 (CY2022 pay);FY2025 (CY2024 pay),F990_FY2023;F990_FY2025;FIN990,verified,F05
+mult_kaler_vs_revenue,3.1194610643197196,ratio,3.1×,Kaler compensation growth ÷ university revenue growth,FY2023 (CY2022 pay);FY2025 (CY2024 pay),F990_FY2023;F990_FY2025;FIN990,verified,F05
+mult_kaler_vs_stipend,4.110600589746895,ratio,4.1×,"Kaler compensation growth ÷ BSTP stipend growth (FY2023–FY2025, ending-year alignment)",FY2023 (CY2022 pay);FY2025 (CY2024 pay),F990_FY2023;F990_FY2025;FIN990;BSTP2022;BSTP2023;BSTP2024,verified,F05
+mult_kaler_vs_stipend_if_handbook,7.515650331999922,ratio,7.5×,"Sensitivity: multiplier if AY2022–23 were the handbook's $35,000",FY2023 (CY2022 pay);FY2025 (CY2024 pay),SYBB2023_PDF;F990_FY2023;F990_FY2025;FIN990,sensitivity,F05
+mult_kaler_vs_stipend_start,5.010433554666621,ratio,5.0×,Sensitivity: multiplier using start-year stipend alignment,FY2023 (CY2022 pay);FY2025 (CY2024 pay),F990_FY2023;F990_FY2025;FIN990,sensitivity,F05
+net_assets_growth_fy2023_fy2025,0.1366759197974594,growth,+13.7%,"Form 990 net assets growth, FY2023 to FY2025",FY2023;FY2025,F990_FY2023;F990_FY2025;FIN990,verified,F05
+net_income_fy2021,116521610,usd,$116.5M,"Form 990 revenue less expenses, FY2021",FY2021,FIN990,verified_secondary,F07
+net_income_fy2022,239098606,usd,$239.1M,"Form 990 revenue less expenses, FY2022",FY2022,FIN990;F990_FY2022,verified,F07
+net_income_fy2023,71103658,usd,$71.1M,"Form 990 revenue less expenses, FY2023",FY2023,FIN990;F990_FY2023,verified,F07
+net_income_fy2024,67135659,usd,$67.1M,"Form 990 revenue less expenses, FY2024",FY2024,FIN990;F990_FY2024,verified,F07
+net_income_fy2025,83519021,usd,$83.5M,"Form 990 revenue less expenses, FY2025",FY2025,FIN990;F990_FY2025,verified,F07
+net_income_fy2025_exact,83519021,usd,"$83,519,021","Form 990 revenue less expenses, FY2025 (exact)",FY2025,F990_FY2025;FIN990,verified,F07
+other_salaries_growth_fy2023_fy2025,0.17553545525026126,growth,+17.6%,"Form 990 other salaries growth, FY2023 to FY2025",FY2023;FY2025,F990_FY2023;F990_FY2025;FIN990,verified,F05
+peer_coverage_cwru_2026,0.8958926766516585,fraction,89.6%,CWRU (BSTP) AY2026–27 stipend ÷ 2026 MIT estimate for Cuyahoga County,AY2026–27;2026 MIT,BSTP_CURRENT,verified,F20
+peer_coverage_jhu_2026,1.1890334529988795,fraction,118.9%,Johns Hopkins AY2026–27 stipend ÷ 2026 MIT estimate for Baltimore city,AY2026–27;2026 MIT,PEER_JHU_TRU_CBA_2024;MITPEER_24510_2026,verified,F20
+peer_coverage_penn_2026,1.0091856489681592,fraction,100.9%,Penn AY2026–27 stipend ÷ 2026 MIT estimate for Philadelphia County,AY2026–27;2026 MIT,PEER_PENN_BGS_FACTS;MITPEER_42101_2026,verified,F20
+peer_coverage_uchicago_2026,0.9023228562248389,fraction,90.2%,UChicago AY2026–27 stipend ÷ 2026 MIT estimate for Cook County,AY2026–27;2026 MIT,PEER_UC_GSU_HIGHLIGHTS;MITPEER_17031_2026,verified_secondary,F20
+peer_cwru_ay2021,31000,usd,"$31,000","CWRU (BSTP) stipend, AY2021–22 (bstp official)",AY2021–22,BSTP2021;BSTP2022,verified,F21
+peer_cwru_ay2022,33500,usd,"$33,500","CWRU (BSTP) stipend, AY2022–23 (bstp official)",AY2022–23,BSTP2022;BSTP2023,verified,F21
+peer_cwru_ay2023,35000,usd,"$35,000","CWRU (BSTP) stipend, AY2023–24 (bstp official)",AY2023–24,BSTP2023;BSTP2024,verified,F21
+peer_cwru_ay2024,37000,usd,"$37,000","CWRU (BSTP) stipend, AY2024–25 (bstp official)",AY2024–25,BSTP2024,verified,F21
+peer_cwru_ay2025,38000,usd,"$38,000","CWRU (BSTP) stipend, AY2025–26 (bstp official)",AY2025–26,BSTP_CURRENT,verified,F21
+peer_cwru_ay2026,39000,usd,"$39,000","CWRU (BSTP) stipend, AY2026–27 (bstp official)",AY2026–27,BSTP_CURRENT,verified,F21
+peer_cwru_mit2021,28042,usd,"$28,042","MIT estimate, Cuyahoga County, 2021 vintage",2021,MIT2021,verified,F20;F21
+peer_cwru_mit2022,32538,usd,"$32,538","MIT estimate, Cuyahoga County, 2022 vintage",2022,MIT2022,verified,F20;F21
+peer_cwru_mit2023,32459,usd,"$32,459","MIT estimate, Cuyahoga County, 2023 vintage",2023,MIT2023,verified,F20;F21
+peer_cwru_mit2024,40063,usd,"$40,063","MIT estimate, Cuyahoga County, 2024 vintage",2024,MIT2024,verified,F20;F21
+peer_cwru_mit2025,42284,usd,"$42,284","MIT estimate, Cuyahoga County, 2025 vintage",2025,MIT2025,verified,F20;F21
+peer_cwru_mit2026,43532,usd,"$43,532","MIT estimate, Cuyahoga County, 2026 vintage",2026,MIT2026,verified,F20;F21
+peer_gap_cwru_2026,-4532,usd_signed,"−$4,532",CWRU (BSTP) AY2026–27 stipend minus local 2026 MIT estimate,AY2026–27,BSTP_CURRENT,verified,F20
+peer_gap_jhu_2026,8267,usd_signed,"+$8,267",Johns Hopkins AY2026–27 stipend minus local 2026 MIT estimate,AY2026–27,PEER_JHU_TRU_CBA_2024;MITPEER_24510_2026,verified,F20
+peer_gap_penn_2026,446,usd_signed,+$446,Penn AY2026–27 stipend minus local 2026 MIT estimate,AY2026–27,PEER_PENN_BGS_FACTS;MITPEER_42101_2026,verified,F20
+peer_gap_uchicago_2026,-5168,usd_signed,"−$5,168",UChicago AY2026–27 stipend minus local 2026 MIT estimate,AY2026–27,PEER_UC_GSU_HIGHLIGHTS;MITPEER_17031_2026,verified_secondary,F20
+peer_growth_cwru_2023_2026,0.11428571428571432,growth,+11.4%,"CWRU (BSTP) stipend growth, AY2023–24 to AY2026–27",AY2023–24;AY2026–27,BSTP2023;BSTP2024;BSTP_CURRENT,verified,F18
+peer_growth_jhu_2023_2026,0.38297872340425543,growth,+38.3%,"Johns Hopkins stipend growth, AY2023–24 to AY2026–27",AY2023–24;AY2026–27,PEER_JHU_SOM_BCMB_2023_PDF;MITPEER_24510_2023;PEER_JHU_TRU_CBA_2024;MITPEER_24510_2026,verified,F18
+peer_growth_mean_2023_2026,0.2994253402338509,growth,+29.9%,"Unweighted mean stipend growth of the three unionized peers, AY2023–24 to AY2026–27",AY2023–24;AY2026–27,BSTP2023;BSTP2024;BSTP_CURRENT;MITPEER_17031_2023;MITPEER_17031_2026;MITPEER_24510_2023;MITPEER_24510_2026;MITPEER_42101_2023;MITPEER_42101_2026;PEER_JHU_SOM_BCMB_2023_PDF;PEER_JHU_TRU_CBA_2024;PEER_PENN_BGS_FACTS;PEER_PENN_BGS_LETTER_2023;PEER_UC_GSU_HIGHLIGHTS;PEER_UC_MAROON_2023,verified_secondary,F18
+peer_growth_penn_2023_2026,0.2250000000000001,growth,+22.5%,"Penn stipend growth, AY2023–24 to AY2026–27",AY2023–24;AY2026–27,PEER_PENN_BGS_LETTER_2023;MITPEER_42101_2023;PEER_PENN_BGS_FACTS;MITPEER_42101_2026,verified,F18
+peer_growth_ratio_vs_cwru,2.619971727046195,ratio,2.6×,"Mean peer stipend growth ÷ CWRU stipend growth, AY2023–24 to AY2026–27",AY2023–24;AY2026–27,BSTP2023;BSTP2024;BSTP_CURRENT;MITPEER_17031_2023;MITPEER_17031_2026;MITPEER_24510_2023;MITPEER_24510_2026;MITPEER_42101_2023;MITPEER_42101_2026;PEER_JHU_SOM_BCMB_2023_PDF;PEER_JHU_TRU_CBA_2024;PEER_PENN_BGS_FACTS;PEER_PENN_BGS_LETTER_2023;PEER_UC_GSU_HIGHLIGHTS;PEER_UC_MAROON_2023,verified_secondary,F18
+peer_growth_uchicago_2023_2026,0.29029729729729725,growth,+29.0%,"UChicago stipend growth, AY2023–24 to AY2026–27",AY2023–24;AY2026–27,PEER_UC_MAROON_2023;MITPEER_17031_2023;PEER_UC_GSU_HIGHLIGHTS;MITPEER_17031_2026,verified_secondary,F18
+peer_jhu_ay2022,35608,usd,"$35,608","Johns Hopkins stipend, AY2022–23 (som biomedical program)",AY2022–23,PEER_JHU_SOM_HGMB_PDF;MITPEER_24510_2022,verified,F21
+peer_jhu_ay2023,37600,usd,"$37,600","Johns Hopkins stipend, AY2023–24 (som biomedical program)",AY2023–24,PEER_JHU_SOM_BCMB_2023_PDF;MITPEER_24510_2023,verified,F21
+peer_jhu_ay2024,47000,usd,"$47,000","Johns Hopkins stipend, AY2024–25 (contract minimum all phd)",AY2024–25,PEER_JHU_TRU_CBA_2024;MITPEER_24510_2024,verified,F21
+peer_jhu_ay2025,50000,usd,"$50,000","Johns Hopkins stipend, AY2025–26 (contract minimum all phd)",AY2025–26,PEER_JHU_TRU_CBA_2024;MITPEER_24510_2025,verified,F21
+peer_jhu_ay2026,52000,usd,"$52,000","Johns Hopkins stipend, AY2026–27 (contract minimum all phd)",AY2026–27,PEER_JHU_TRU_CBA_2024;MITPEER_24510_2026,verified,F21
+peer_jhu_mit2021,32956,usd,"$32,956","MIT estimate, Baltimore city, 2021 vintage",2021,MITPEER_24510_2021,verified,F20;F21
+peer_jhu_mit2022,34319,usd,"$34,319","MIT estimate, Baltimore city, 2022 vintage",2022,MITPEER_24510_2022,verified,F20;F21
+peer_jhu_mit2023,37422,usd,"$37,422","MIT estimate, Baltimore city, 2023 vintage",2023,MITPEER_24510_2023,verified,F20;F21
+peer_jhu_mit2024,42485,usd,"$42,485","MIT estimate, Baltimore city, 2024 vintage",2024,MITPEER_24510_2024,verified,F20;F21
+peer_jhu_mit2025,43997,usd,"$43,997","MIT estimate, Baltimore city, 2025 vintage",2025,MITPEER_24510_2025,verified,F20;F21
+peer_jhu_mit2026,43733,usd,"$43,733","MIT estimate, Baltimore city, 2026 vintage",2026,MITPEER_24510_2026,verified,F20;F21
+peer_lowest_floor_2026,47741,usd,"$47,741","Lowest of the three peer contract floors, AY2026–27 (UChicago)",,PEER_UC_GSU_HIGHLIGHTS,verified_secondary,F19
+peer_mitgrowth_cwru_2023_2026,0.34113805107982387,growth,+34.1%,"MIT estimate change, Cuyahoga County, 2023 to 2026 vintages",2023;2026,MIT2023;MIT2026,verified,F18
+peer_mitgrowth_jhu_2023_2026,0.16864411308855742,growth,+16.9%,"MIT estimate change, Baltimore city, 2023 to 2026 vintages",2023;2026,MITPEER_24510_2023;MITPEER_24510_2026,verified,F18
+peer_mitgrowth_penn_2023_2026,0.3318886298175834,growth,+33.2%,"MIT estimate change, Philadelphia County, 2023 to 2026 vintages",2023;2026,MITPEER_42101_2023;MITPEER_42101_2026,verified,F18
+peer_mitgrowth_uchicago_2023_2026,0.32305576394098523,growth,+32.3%,"MIT estimate change, Cook County, 2023 to 2026 vintages",2023;2026,MITPEER_17031_2023;MITPEER_17031_2026,verified,F18
+peer_penn_ay2022,37000,usd,"$37,000","Penn stipend, AY2022–23 (bgs biomedical program)",AY2022–23,PEER_PENN_BGS_LETTER_2023;MITPEER_42101_2022,verified,F21
+peer_penn_ay2023,40000,usd,"$40,000","Penn stipend, AY2023–24 (bgs biomedical program)",AY2023–24,PEER_PENN_BGS_LETTER_2023;MITPEER_42101_2023,verified,F21
+peer_penn_ay2024,41500,usd,"$41,500","Penn stipend, AY2024–25 (bgs biomedical program)",AY2024–25,PEER_PENN_BGS_MEMO_FY2025;MITPEER_42101_2024,verified,F21
+peer_penn_ay2025,42745,usd,"$42,745","Penn stipend, AY2025–26 (bgs biomedical program)",AY2025–26,PEER_PENN_BGS_LETTER_2025;MITPEER_42101_2025,verified,F21
+peer_penn_ay2026,49000,usd,"$49,000","Penn stipend, AY2026–27 (bgs biomedical program)",AY2026–27,PEER_PENN_BGS_FACTS;MITPEER_42101_2026,verified,F21
+peer_penn_mit2021,30098,usd,"$30,098","MIT estimate, Philadelphia County, 2021 vintage",2021,MITPEER_42101_2021,verified,F20;F21
+peer_penn_mit2022,37169,usd,"$37,169","MIT estimate, Philadelphia County, 2022 vintage",2022,MITPEER_42101_2022,verified,F20;F21
+peer_penn_mit2023,36455,usd,"$36,455","MIT estimate, Philadelphia County, 2023 vintage",2023,MITPEER_42101_2023,verified,F20;F21
+peer_penn_mit2024,46355,usd,"$46,355","MIT estimate, Philadelphia County, 2024 vintage",2024,MITPEER_42101_2024,verified,F20;F21
+peer_penn_mit2025,48387,usd,"$48,387","MIT estimate, Philadelphia County, 2025 vintage",2025,MITPEER_42101_2025,verified,F20;F21
+peer_penn_mit2026,48554,usd,"$48,554","MIT estimate, Philadelphia County, 2026 vintage",2026,MITPEER_42101_2026,verified,F20;F21
+peer_uchicago_ay2021,32000,usd,"$32,000","UChicago stipend, AY2021–22 (university minimum)",AY2021–22,PEER_UC_PROVOST_2021;MITPEER_17031_2021,verified,F21
+peer_uchicago_ay2022,33000,usd,"$33,000","UChicago stipend, AY2022–23 (university minimum)",AY2022–23,PEER_UC_MAROON_2023;MITPEER_17031_2022,verified_secondary,F21
+peer_uchicago_ay2023,37000,usd,"$37,000","UChicago stipend, AY2023–24 (university minimum)",AY2023–24,PEER_UC_MAROON_2023;MITPEER_17031_2023,verified_secondary,F21
+peer_uchicago_ay2024,45000,usd,"$45,000","UChicago stipend, AY2024–25 (contract minimum phd primary funding)",AY2024–25,PEER_UC_GSU_HIGHLIGHTS;MITPEER_17031_2024,verified_secondary,F21
+peer_uchicago_ay2025,46350,usd,"$46,350","UChicago stipend, AY2025–26 (contract minimum phd primary funding)",AY2025–26,PEER_UC_GSU_HIGHLIGHTS;MITPEER_17031_2025,verified_secondary,F21
+peer_uchicago_ay2026,47741,usd,"$47,741","UChicago stipend, AY2026–27 (contract minimum phd primary funding)",AY2026–27,PEER_UC_GSU_HIGHLIGHTS;MITPEER_17031_2026,verified_secondary,F21
+peer_uchicago_mit2021,33953,usd,"$33,953","MIT estimate, Cook County, 2021 vintage",2021,MITPEER_17031_2021,verified,F20;F21
+peer_uchicago_mit2022,36470,usd,"$36,470","MIT estimate, Cook County, 2022 vintage",2022,MITPEER_17031_2022,verified,F20;F21
+peer_uchicago_mit2023,39990,usd,"$39,990","MIT estimate, Cook County, 2023 vintage",2023,MITPEER_17031_2023,verified,F20;F21
+peer_uchicago_mit2024,49273,usd,"$49,273","MIT estimate, Cook County, 2024 vintage",2024,MITPEER_17031_2024,verified,F20;F21
+peer_uchicago_mit2025,50790,usd,"$50,790","MIT estimate, Cook County, 2025 vintage",2025,MITPEER_17031_2025,verified,F20;F21
+peer_uchicago_mit2026,52909,usd,"$52,909","MIT estimate, Cook County, 2026 vintage",2026,MITPEER_17031_2026,verified,F20;F21
+penn_min_2027,50470,usd,"$50,470","Penn contract minimum from 2027-07-01 (49,000 × 1.03)",,PEER_PENN_UAW_CBA_2026,verified,F19
+policy_benchmark_end,50465.5190024276,usd,"$50,466",Benchmark after 5 years at assumed growth (scenario),2031,MIT2026,scenario,F17
+policy_default_growth,0.03,fraction,3%,"Assumed annual benchmark growth in default F17 scenario (assumption, not forecast)",,,scenario,F17
+policy_fixed_coverage_end,0.9313289733082722,fraction,93.1%,Coverage under fixed increments after 5 years (scenario),2031,MIT2026;BSTP_CURRENT,scenario,F17
+policy_fixed_stipend_end,47000.0,usd,"$47,000",Fixed-increment stipend after 5 years (scenario),2031,BSTP_CURRENT,scenario,F17
+policy_horizon_end_year,2031,count,2031,Final year of policy scenario,,,scenario,F17
+raises_38k_cost,641712,usd,"$641,712","Cost of the whole raises ($38,000 scenario)",AY2025–26,F990_FY2023;F990_FY2025;FIN990;MIT2026,scenario,F08
+raises_38k_gap,5532,usd,"$5,532","Per-student raise from $38,000 to 2026 MIT estimate",AY2025–26,MIT2026;BSTP_CURRENT,scenario,F08
+raises_38k_people,116,count,116,"Whole raises from $38,000 to the 2026 MIT estimate fundable by the FY2023→FY2025 compensation increase",AY2025–26;2026 MIT;FY2023 (CY2022 pay);FY2025 (CY2024 pay),F990_FY2023;F990_FY2025;FIN990;MIT2026;BSTP_CURRENT,scenario,F08
+raises_38k_remainder,3845,usd,"$3,845","Remainder after whole raises ($38,000 scenario)",AY2025–26,F990_FY2023;F990_FY2025;FIN990;MIT2026,scenario,F08
+raises_39k_cost,643544,usd,"$643,544","Cost of the whole raises ($39,000 scenario)",AY2026–27,F990_FY2023;F990_FY2025;FIN990;MIT2026,scenario,F08
+raises_39k_gap,4532,usd,"$4,532","Per-student raise from $39,000 to 2026 MIT estimate",AY2026–27,MIT2026;BSTP_CURRENT,scenario,F08
+raises_39k_people,142,count,142,"Whole raises from $39,000 to the 2026 MIT estimate fundable by the FY2023→FY2025 compensation increase",AY2026–27;2026 MIT;FY2023 (CY2022 pay);FY2025 (CY2024 pay),F990_FY2023;F990_FY2025;FIN990;MIT2026;BSTP_CURRENT,scenario,F08
+raises_39k_remainder,2013,usd,"$2,013","Remainder after whole raises ($39,000 scenario)",AY2026–27,F990_FY2023;F990_FY2025;FIN990;MIT2026,scenario,F08
+revenue_fy2021,1294878567,usd,$1.29B,"Form 990 total revenue, FY2021",FY2021,FIN990,verified_secondary,F07;F16
+revenue_fy2022,1531453122,usd,$1.53B,"Form 990 total revenue, FY2022",FY2022,FIN990;F990_FY2022,verified,F07;F16
+revenue_fy2023,1525353038,usd,$1.53B,"Form 990 total revenue, FY2023",FY2023,FIN990;F990_FY2023,verified,F07;F16
+revenue_fy2024,1607017960,usd,$1.61B,"Form 990 total revenue, FY2024",FY2024,FIN990;F990_FY2024,verified,F07;F16
+revenue_fy2025,1735353050,usd,$1.74B,"Form 990 total revenue, FY2025",FY2025,FIN990;F990_FY2025,verified,F07;F16
+revenue_growth_fy2023_fy2025,0.13767305454437362,growth,+13.8%,"Form 990 revenue growth, FY2023 to FY2025",FY2023;FY2025,F990_FY2023;F990_FY2025;FIN990,verified,F05
+sales_of_assets_fy2025,135227157,usd,$135.2M,"ProPublica 'Sales of Assets' revenue category, FY2025 (secondary extract)",FY2025,PROPUBLICA_SNAPSHOT,verified_secondary,F07
+stipend_2026_monthly,3250.0,usd_per_month,"$3,250","AY2026–27 BSTP stipend, gross monthly equivalent",AY2026–27,BSTP_CURRENT,verified,F13
+stipend_cagr_2021_2026,0.04698529649644878,fraction,4.7%,"Compound annual change, BSTP stipend AY2021–22 to AY2026–27",2021 MIT / AY2021–22;2026 MIT / AY2026–27,BSTP2021;BSTP_CURRENT,verified,F02
+stipend_growth_end_fy2023_fy2025,0.10447761194029859,growth,+10.4%,"BSTP stipend growth, AY2022–23 to AY2024–25 (FY-label alignment)",AY2022–23;AY2024–25,BSTP2022;BSTP2023;BSTP2024,verified,F05;F06
+stipend_growth_if_handbook,0.05714285714285716,growth,+5.7%,"Sensitivity: stipend growth AY2022–23→AY2024–25 if AY2022–23 = $35,000",AY2022–23;AY2024–25,SYBB2023_PDF;BSTP2024,sensitivity,F05
+stipend_growth_start_2021_2026,0.25806451612903225,growth,+25.8%,"Change in BSTP stipend, AY2021–22 to AY2026–27",AY2021–22;AY2026–27,BSTP2021;BSTP2022;BSTP_CURRENT,verified,F01;F02
+stipend_growth_start_2024_2026,0.054054054054053946,growth,+5.4%,"Change in BSTP stipend, AY2024–25 to AY2026–27",AY2024–25;AY2026–27,BSTP2024;BSTP_CURRENT,sensitivity,F02
+stipend_growth_start_fy2023_fy2025,0.08571428571428563,growth,+8.6%,Sensitivity: stipend growth AY2023–24→AY2025–26 (start-year alignment),AY2023–24;AY2025–26,BSTP2023;BSTP2024;BSTP_CURRENT,sensitivity,F05
+target_benchmark_2026,43532,usd,"$43,532",Target: meet 2026 MIT estimate,2026,MIT2026,scenario,F15;F16
+target_benchmark_gap_pct,0.11620512820512818,growth,+11.6%,Percentage increase over current stipend for target (benchmark),AY2026–27,MIT2021;MIT2026;BSTP2021;BSTP2022;BSTP_CURRENT;BSTP_SNAPSHOT_20261201,scenario,F15
+target_benchmark_gap_usd,4532,usd,"+$4,532","Increase over current $39,000 needed for target (benchmark)",AY2026–27,MIT2021;MIT2026;BSTP2021;BSTP2022;BSTP_CURRENT;BSTP_SNAPSHOT_20261201,scenario,F15
+target_restore_absolute_2026,46490,usd,"$46,490",Target: restore 2021 dollar margin above the benchmark,2021 MIT / AY2021–22;2026 MIT / AY2026–27,MIT2021;MIT2026;BSTP2021;BSTP2022;BSTP_CURRENT;BSTP_SNAPSHOT_20261201,scenario,F15;F16
+target_restore_absolute_gap_pct,0.19205128205128208,growth,+19.2%,Percentage increase over current stipend for target (restore_absolute),AY2026–27,MIT2021;MIT2026;BSTP2021;BSTP2022;BSTP_CURRENT;BSTP_SNAPSHOT_20261201,scenario,F15
+target_restore_absolute_gap_usd,7490,usd,"+$7,490","Increase over current $39,000 needed for target (restore_absolute)",AY2026–27,MIT2021;MIT2026;BSTP2021;BSTP2022;BSTP_CURRENT;BSTP_SNAPSHOT_20261201,scenario,F15
+target_restore_relative_2026,48123.95692176022,usd,"$48,124",Target: restore 2021 stipend-to-benchmark ratio,2021 MIT / AY2021–22;2026 MIT / AY2026–27,MIT2021;MIT2026;BSTP2021;BSTP2022;BSTP_CURRENT;BSTP_SNAPSHOT_20261201,scenario,F15;F16
+target_restore_relative_gap_pct,0.23394761337846703,growth,+23.4%,Percentage increase over current stipend for target (restore_relative),AY2026–27,MIT2021;MIT2026;BSTP2021;BSTP2022;BSTP_CURRENT;BSTP_SNAPSHOT_20261201,scenario,F15
+target_restore_relative_gap_usd,9123.956921760218,usd,"+$9,124","Increase over current $39,000 needed for target (restore_relative)",AY2026–27,MIT2021;MIT2026;BSTP2021;BSTP2022;BSTP_CURRENT;BSTP_SNAPSHOT_20261201,scenario,F15

@@ -1,0 +1,9 @@
+series,key,growth,start,end,group,claim,period,status
+Kaler base compensation (Schedule J),kaler_base,0.45748656192328063,1091302,1590558,executive,kaler_base_growth_fy2023_fy2025,FY2023→FY2025 filings,verified
+Kaler total compensation,kaler,0.42946573325713855,1503163,2148720,executive,kaler_growth_fy2023_fy2025,FY2023→FY2025 filings (CY2022→CY2024 pay),verified
+MIT living-wage estimate,mit,0.3026895468129025,32459,42284,living_wage,mit_growth_2023_2025,2023→2025 vintages,verified
+Other salaries & wages (aggregate),other_salaries,0.17553545525026126,408676822,480414094,finances,other_salaries_growth_fy2023_fy2025,FY2023→FY2025,verified
+University revenue,revenue,0.13767305454437362,1525353038,1735353050,finances,revenue_growth_fy2023_fy2025,FY2023→FY2025,verified
+Net assets,net_assets,0.1366759197974594,3053213804,3470514609,finances,net_assets_growth_fy2023_fy2025,FY2023→FY2025,verified
+Total expenses,expenses,0.13586710210596764,1454249380,1651834029,finances,expenses_growth_fy2023_fy2025,FY2023→FY2025,verified
+BSTP stipend,stipend,0.10447761194029859,33500,37000,stipend,stipend_growth_end_fy2023_fy2025,AY2022–23→AY2024–25,verified

@@ -1,0 +1,5 @@
+key,label,region,start,end,growth,mit_growth,union_from,status
+cwru,CWRU (BSTP),Cuyahoga County,35000,39000,0.11428571428571432,0.34113805107982387,,verified
+jhu,Johns Hopkins,Baltimore city,37600,52000,0.38297872340425543,0.16864411308855742,2024.0,verified
+penn,Penn,Philadelphia County,40000,49000,0.2250000000000001,0.3318886298175834,2026.0,verified
+uchicago,UChicago,Cook County,37000,47741,0.29029729729729725,0.32305576394098523,2024.0,verified_secondary

@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg role="img" aria-labelledby="F06-title F06-desc" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.4pt" height="432pt" viewBox="0 0 302.4 432" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <title id="F06-title">Since 2021, revenue and payroll outpaced the stipend; the benchmark outpaced both</title>
+ <desc id="F06-desc">Horizontal bars of cumulative change 2021 to 2025: MIT estimate +50.8%, university revenue +34.0%, other salaries and wages +29.1%, BSTP stipend starting-year alignment +22.6%, ending-year alignment +21.3%.</desc>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>cwru-compensation-research</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 432 
+L 302.4 432 
+L 302.4 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 28.296 292.7932 
+L 227.664 292.7932 
+L 227.664 151.0361 
+L 28.296 151.0361 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <path d="M 28.296 292.7932 
+L 28.296 151.0361 
+" clip-path="url(#pfdef7150bf)" style="fill: none; stroke: #e4e9ef; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_2"/>
+     <g id="text_1">
+      <text style="fill: #55667a; font: 8.17px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: middle" x="28.296" y="302.441123" transform="rotate(-0 28.296 302.441123)">0%</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_3">
+      <path d="M 93.72077 292.7932 
+L 93.72077 151.0361 
+" clip-path="url(#pfdef7150bf)" style="fill: none; stroke: #e4e9ef; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_4"/>
+     <g id="text_2">
+      <text style="fill: #55667a; font: 8.17px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: middle" x="93.72077" y="302.441123" transform="rotate(-0 93.72077 302.441123)">20%</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_5">
+      <path d="M 159.14554 292.7932 
+L 159.14554 151.0361 
+" clip-path="url(#pfdef7150bf)" style="fill: none; stroke: #e4e9ef; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_6"/>
+     <g id="text_3">
+      <text style="fill: #55667a; font: 8.17px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: middle" x="159.14554" y="302.441123" transform="rotate(-0 159.14554 302.441123)">40%</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_7">
+      <path d="M 224.57031 292.7932 
+L 224.57031 151.0361 
+" clip-path="url(#pfdef7150bf)" style="fill: none; stroke: #e4e9ef; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8"/>
+     <g id="text_4">
+      <text style="fill: #55667a; font: 8.17px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: middle" x="224.57031" y="302.441123" transform="rotate(-0 224.57031 302.441123)">60%</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2"/>
+   <g id="patch_3">
+    <path d="M 28.296 292.7932 
+L 227.664 292.7932 
+" style="fill: none; stroke: #b4bfcb; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 28.296 285.849995 
+L 98.010919 285.849995 
+L 98.010919 276.592389 
+L 28.296 276.592389 
+z
+" clip-path="url(#pfdef7150bf)" style="fill: #3679b5"/>
+   </g>
+   <g id="text_5">
+    <text style="fill: #243f5b; font: 700 9.03px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: start" x="101.282157" y="283.712907" transform="rotate(-0 101.282157 283.712907)">+21.3%</text>
+   </g>
+   <g id="text_6">
+    <text style="fill: #55667a; font: 7.74px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: start" x="28.296" y="273.439776" transform="rotate(-0 28.296 273.439776)">BSTP stipend (AY ending; handbook-based 2021)</text>
+   </g>
+   <g id="patch_5">
+    <path d="M 28.296 257.884309 
+L 102.162676 257.884309 
+L 102.162676 248.626702 
+L 28.296 248.626702 
+z
+" clip-path="url(#pfdef7150bf)" style="fill: #3679b5"/>
+   </g>
+   <g id="text_7">
+    <text style="fill: #243f5b; font: 700 9.03px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: start" x="105.433914" y="255.747221" transform="rotate(-0 105.433914 255.747221)">+22.6%</text>
+   </g>
+   <g id="text_8">
+    <text style="fill: #55667a; font: 7.74px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: start" x="28.296" y="245.47409" transform="rotate(-0 28.296 245.47409)">BSTP stipend (AY starting)</text>
+   </g>
+   <g id="patch_6">
+    <path d="M 28.296 229.918622 
+L 123.538041 229.918622 
+L 123.538041 220.661016 
+L 28.296 220.661016 
+z
+" clip-path="url(#pfdef7150bf)" style="fill: #8493a4"/>
+   </g>
+   <g id="text_9">
+    <text style="fill: #243f5b; font: 700 9.03px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: start" x="126.80928" y="227.781535" transform="rotate(-0 126.80928 227.781535)">+29.1%</text>
+   </g>
+   <g id="text_10">
+    <text style="fill: #55667a; font: 7.74px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: start" x="28.296" y="217.508403" transform="rotate(-0 28.296 217.508403)">Other salaries &amp; wages</text>
+   </g>
+   <g id="patch_7">
+    <path d="M 28.296 201.952936 
+L 139.572619 201.952936 
+L 139.572619 192.695329 
+L 28.296 192.695329 
+z
+" clip-path="url(#pfdef7150bf)" style="fill: #8493a4"/>
+   </g>
+   <g id="text_11">
+    <text style="fill: #243f5b; font: 700 9.03px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: start" x="142.843858" y="199.815848" transform="rotate(-0 142.843858 199.815848)">+34.0%</text>
+   </g>
+   <g id="text_12">
+    <text style="fill: #55667a; font: 7.74px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: start" x="28.296" y="189.542717" transform="rotate(-0 28.296 189.542717)">University revenue</text>
+   </g>
+   <g id="patch_8">
+    <path d="M 28.296 173.98725 
+L 194.436 173.98725 
+L 194.436 164.729643 
+L 28.296 164.729643 
+z
+" clip-path="url(#pfdef7150bf)" style="fill: #d97706"/>
+   </g>
+   <g id="text_13">
+    <text style="fill: #243f5b; font: 700 9.03px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: start" x="197.707239" y="171.850162" transform="rotate(-0 197.707239 171.850162)">+50.8%</text>
+   </g>
+   <g id="text_14">
+    <text style="fill: #55667a; font: 7.74px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: start" x="28.296" y="161.57703" transform="rotate(-0 28.296 161.57703)">MIT estimate</text>
+   </g>
+  </g>
+  <g id="text_15">
+   <text style="fill: #55667a; font: 700 7.31px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: start" x="25.2" y="27.154458" transform="rotate(-0 25.2 27.154458)">F06  ·  INSTITUTIONAL GROWTH SINCE 2021</text>
+  </g>
+  <g id="text_16">
+   <text style="fill: #243f5b; font: 700 12.47px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" transform="translate(25.2 44.964252)">Since 2021, revenue and payroll</text>
+   <text style="fill: #243f5b; font: 700 12.47px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" transform="translate(25.2 58.551583)">outpaced the stipend; the</text>
+   <text style="fill: #243f5b; font: 700 12.47px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" transform="translate(25.2 72.041493)">benchmark outpaced both</text>
+  </g>
+  <g id="text_17">
+   <text style="fill: #55667a; font: 9.03px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" transform="translate(25.2 93.602089)">Cumulative change, FY2021 → FY2025 labels.</text>
+   <text style="fill: #55667a; font: 9.03px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" transform="translate(25.2 104.056783)">Stipend shown under both academic-year</text>
+   <text style="fill: #55667a; font: 9.03px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" transform="translate(25.2 114.511477)">alignments; the 2021 ending-year baseline comes</text>
+   <text style="fill: #55667a; font: 9.03px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" transform="translate(25.2 124.966171)">from a departmental handbook, not the BSTP page.</text>
+  </g>
+  <g id="text_18">
+   <text style="fill: #55667a; font: 700 6.536px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: start" x="25.2" y="414.800716" transform="rotate(-0 25.2 414.800716)">Data freeze 2026-12-01 · GLO-CWRU · Not an official CWRU publication</text>
+  </g>
+  <g id="text_19">
+   <text style="fill: #55667a; font: 6.536px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" transform="translate(25.2 339.858123)">Sources: CWRU IRS Form 990 (FY2022–FY2025 originals; FY2021 via</text>
+   <text style="fill: #55667a; font: 6.536px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" transform="translate(25.2 347.673647)">ProPublica); Living Wage Institute (MIT Living Wage Calculator),</text>
+   <text style="fill: #55667a; font: 6.536px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" transform="translate(25.2 355.489171)">Cuyahoga County OH, one adult/no children, published vintages</text>
+   <text style="fill: #55667a; font: 6.536px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" transform="translate(25.2 363.304696)">2021–2026; CWRU BSTP Stipend &amp; Benefits page (archived 2021–2024;</text>
+   <text style="fill: #55667a; font: 6.536px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" transform="translate(25.2 371.12022)">live 2026-12-01); Genetics PhD handbook (Sept 2021) for AY2020–21.</text>
+   <text style="fill: #55667a; font: 6.536px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" transform="translate(25.2 378.935744)">FY2021 finance values are from ProPublica's extract (original not</text>
+   <text style="fill: #55667a; font: 6.536px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" transform="translate(25.2 386.751268)">acquired). Published historical estimates; not a comparable</text>
+   <text style="fill: #55667a; font: 6.536px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" transform="translate(25.2 394.566792)">inflation index. Category and tax-model changes in 2024 and 2026.</text>
+   <text style="fill: #55667a; font: 6.536px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" transform="translate(25.2 402.382316)">Presidential compensation omitted: FY2022 is a partial first year.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pfdef7150bf">
+   <rect x="28.296" y="151.0361" width="199.368" height="141.7571"/>
+  </clipPath>
+ </defs>
+</svg>

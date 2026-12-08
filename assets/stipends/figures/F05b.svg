@@ -1,0 +1,352 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg role="img" aria-labelledby="F05b-title F05b-desc" xmlns:xlink="http://www.w3.org/1999/xlink" width="720pt" height="446.4pt" viewBox="0 0 720 446.4" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <title id="F05b-title">Presidential compensation components, Schedule J</title>
+ <desc id="F05b-desc">Stacked horizontal bars for FY2023, FY2024 and FY2025 filings showing base, bonus and incentive, other reportable, retirement/deferred, and nontaxable benefits. FY2025 base $1,590,558, bonus $415,000.</desc>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>cwru-compensation-research</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 446.4 
+L 720 446.4 
+L 720 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 136.8 350.78 
+L 615.6 350.78 
+L 615.6 128.88 
+L 136.8 128.88 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <path d="M 136.8 350.78 
+L 136.8 128.88 
+" clip-path="url(#p842118bf60)" style="fill: none; stroke: #e4e9ef; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_2"/>
+     <g id="text_1">
+      <text style="fill: #55667a; font: 9.5px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: middle" x="136.8" y="361.998516" transform="rotate(-0 136.8 361.998516)">$0.0M</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_3">
+      <path d="M 246.030557 350.78 
+L 246.030557 128.88 
+" clip-path="url(#p842118bf60)" style="fill: none; stroke: #e4e9ef; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_4"/>
+     <g id="text_2">
+      <text style="fill: #55667a; font: 9.5px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: middle" x="246.030557" y="361.998516" transform="rotate(-0 246.030557 361.998516)">$0.5M</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_5">
+      <path d="M 355.261114 350.78 
+L 355.261114 128.88 
+" clip-path="url(#p842118bf60)" style="fill: none; stroke: #e4e9ef; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_6"/>
+     <g id="text_3">
+      <text style="fill: #55667a; font: 9.5px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: middle" x="355.261114" y="361.998516" transform="rotate(-0 355.261114 361.998516)">$1.0M</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_7">
+      <path d="M 464.491671 350.78 
+L 464.491671 128.88 
+" clip-path="url(#p842118bf60)" style="fill: none; stroke: #e4e9ef; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8"/>
+     <g id="text_4">
+      <text style="fill: #55667a; font: 9.5px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: middle" x="464.491671" y="361.998516" transform="rotate(-0 464.491671 361.998516)">$1.5M</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_9">
+      <path d="M 573.722228 350.78 
+L 573.722228 128.88 
+" clip-path="url(#p842118bf60)" style="fill: none; stroke: #e4e9ef; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_10"/>
+     <g id="text_5">
+      <text style="fill: #55667a; font: 9.5px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: middle" x="573.722228" y="361.998516" transform="rotate(-0 573.722228 361.998516)">$2.0M</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_11"/>
+     <g id="text_6">
+      <text style="fill: #55667a; font: 9.2px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" transform="translate(72.974125 317.982078)">FY2025 filing</text>
+      <text style="fill: #55667a; font: 9.2px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" transform="translate(70.477188 328.284066)">(CY2024 pay)</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_12"/>
+     <g id="text_7">
+      <text style="fill: #55667a; font: 9.2px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" transform="translate(72.974125 238.873344)">FY2024 filing</text>
+      <text style="fill: #55667a; font: 9.2px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" transform="translate(70.477188 249.175331)">(CY2023 pay)</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_13"/>
+     <g id="text_8">
+      <text style="fill: #55667a; font: 9.2px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" transform="translate(72.974125 159.764609)">FY2023 filing</text>
+      <text style="fill: #55667a; font: 9.2px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" transform="translate(70.477188 170.066597)">(CY2022 pay)</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 136.8 350.78 
+L 615.6 350.78 
+" style="fill: none; stroke: #b4bfcb; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 136.8 340.693636 
+L 484.275072 340.693636 
+L 484.275072 297.183832 
+L 136.8 297.183832 
+z
+" clip-path="url(#p842118bf60)" style="fill: #4e2a57; stroke: #ffffff; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 484.275072 340.693636 
+L 574.936435 340.693636 
+L 574.936435 297.183832 
+L 484.275072 297.183832 
+z
+" clip-path="url(#p842118bf60)" style="fill: #794583; stroke: #ffffff; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 574.936435 340.693636 
+L 594.817925 340.693636 
+L 594.817925 297.183832 
+L 574.936435 297.183832 
+z
+" clip-path="url(#p842118bf60)" style="fill: #a06fa9; stroke: #ffffff; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 594.817925 340.693636 
+L 602.9473 340.693636 
+L 602.9473 297.183832 
+L 594.817925 297.183832 
+z
+" clip-path="url(#p842118bf60)" style="fill: #c49dcb; stroke: #ffffff; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 602.9473 340.693636 
+L 606.211765 340.693636 
+L 606.211765 297.183832 
+L 602.9473 297.183832 
+z
+" clip-path="url(#p842118bf60)" style="fill: #e2cce5; stroke: #ffffff; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_9">
+    <text style="fill: #243f5b; font: 700 10.5px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: start" x="612.765598" y="321.836078" transform="rotate(-0 612.765598 321.836078)">$2,148,720</text>
+   </g>
+   <g id="patch_9">
+    <path d="M 136.8 261.584902 
+L 435.213075 261.584902 
+L 435.213075 218.075098 
+L 136.8 218.075098 
+z
+" clip-path="url(#p842118bf60)" style="fill: #4e2a57; stroke: #ffffff; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 435.213075 261.584902 
+L 520.41291 261.584902 
+L 520.41291 218.075098 
+L 435.213075 218.075098 
+z
+" clip-path="url(#p842118bf60)" style="fill: #794583; stroke: #ffffff; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 520.41291 261.584902 
+L 540.14825 261.584902 
+L 540.14825 218.075098 
+L 520.41291 218.075098 
+z
+" clip-path="url(#p842118bf60)" style="fill: #a06fa9; stroke: #ffffff; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 540.14825 261.584902 
+L 547.800506 261.584902 
+L 547.800506 218.075098 
+L 540.14825 218.075098 
+z
+" clip-path="url(#p842118bf60)" style="fill: #c49dcb; stroke: #ffffff; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 547.800506 261.584902 
+L 550.800195 261.584902 
+L 550.800195 218.075098 
+L 547.800506 218.075098 
+z
+" clip-path="url(#p842118bf60)" style="fill: #e2cce5; stroke: #ffffff; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_10">
+    <text style="fill: #243f5b; font: 700 10.5px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: start" x="557.354029" y="242.727344" transform="rotate(-0 557.354029 242.727344)">$1,895,075</text>
+   </g>
+   <g id="patch_14">
+    <path d="M 136.8 182.476168 
+L 375.207051 182.476168 
+L 375.207051 138.966364 
+L 136.8 138.966364 
+z
+" clip-path="url(#p842118bf60)" style="fill: #4e2a57; stroke: #ffffff; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 375.207051 182.476168 
+L 438.560774 182.476168 
+L 438.560774 138.966364 
+L 375.207051 138.966364 
+z
+" clip-path="url(#p842118bf60)" style="fill: #794583; stroke: #ffffff; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 438.560774 182.476168 
+L 455.017012 182.476168 
+L 455.017012 138.966364 
+L 438.560774 138.966364 
+z
+" clip-path="url(#p842118bf60)" style="fill: #a06fa9; stroke: #ffffff; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 455.017012 182.476168 
+L 462.182974 182.476168 
+L 462.182974 138.966364 
+L 455.017012 138.966364 
+z
+" clip-path="url(#p842118bf60)" style="fill: #c49dcb; stroke: #ffffff; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 462.182974 182.476168 
+L 465.182663 182.476168 
+L 465.182663 138.966364 
+L 462.182974 138.966364 
+z
+" clip-path="url(#p842118bf60)" style="fill: #e2cce5; stroke: #ffffff; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_11">
+    <text style="fill: #243f5b; font: 700 10.5px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: start" x="471.736497" y="163.618609" transform="rotate(-0 471.736497 163.618609)">$1,503,163</text>
+   </g>
+   <g id="text_12">
+    <text style="fill: #ffffff; font: 8.8px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: middle" x="310.537536" y="321.366984" transform="rotate(-0 310.537536 321.366984)">$1.59M</text>
+   </g>
+   <g id="text_13">
+    <text style="fill: #ffffff; font: 8.8px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: middle" x="529.605754" y="321.366984" transform="rotate(-0 529.605754 321.366984)">$0.41M</text>
+   </g>
+   <g id="text_14">
+    <text style="fill: #ffffff; font: 8.8px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: middle" x="286.006538" y="242.25825" transform="rotate(-0 286.006538 242.25825)">$1.37M</text>
+   </g>
+   <g id="text_15">
+    <text style="fill: #ffffff; font: 8.8px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: middle" x="477.812993" y="242.25825" transform="rotate(-0 477.812993 242.25825)">$0.39M</text>
+   </g>
+   <g id="text_16">
+    <text style="fill: #ffffff; font: 8.8px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: middle" x="256.003525" y="163.149516" transform="rotate(-0 256.003525 163.149516)">$1.09M</text>
+   </g>
+   <g id="text_17">
+    <text style="fill: #ffffff; font: 8.8px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: middle" x="406.883912" y="163.149516" transform="rotate(-0 406.883912 163.149516)">$0.29M</text>
+   </g>
+  </g>
+  <g id="patch_19">
+   <path d="M 25.2 107.216 
+L 36.432 107.216 
+L 36.432 100.616 
+L 25.2 100.616 
+z
+" style="fill: #4e2a57; stroke: #4e2a57; stroke-linejoin: miter"/>
+  </g>
+  <g id="patch_20">
+   <path d="M 89.552 107.216 
+L 100.784 107.216 
+L 100.784 100.616 
+L 89.552 100.616 
+z
+" style="fill: #794583; stroke: #794583; stroke-linejoin: miter"/>
+  </g>
+  <g id="patch_21">
+   <path d="M 217.968 107.216 
+L 229.2 107.216 
+L 229.2 100.616 
+L 217.968 100.616 
+z
+" style="fill: #a06fa9; stroke: #a06fa9; stroke-linejoin: miter"/>
+  </g>
+  <g id="patch_22">
+   <path d="M 341.456 107.216 
+L 352.688 107.216 
+L 352.688 100.616 
+L 341.456 100.616 
+z
+" style="fill: #c49dcb; stroke: #c49dcb; stroke-linejoin: miter"/>
+  </g>
+  <g id="patch_23">
+   <path d="M 489.584 107.216 
+L 500.816 107.216 
+L 500.816 100.616 
+L 489.584 100.616 
+z
+" style="fill: #e2cce5; stroke: #e2cce5; stroke-linejoin: miter"/>
+  </g>
+  <g id="text_18">
+   <text style="fill: #55667a; font: 700 8.5px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: start" x="25.2" y="28.058672" transform="rotate(-0 25.2 28.058672)">F05b  ·  SCHEDULE J BREAKDOWN</text>
+  </g>
+  <g id="text_19">
+   <text style="fill: #243f5b; font: 700 16px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: start" x="25.2" y="49.9075" transform="rotate(-0 25.2 49.9075)">Presidential compensation components, Schedule J</text>
+  </g>
+  <g id="text_20">
+   <text style="fill: #55667a; font: 10.5px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: start" x="25.2" y="72.448359" transform="rotate(-0 25.2 72.448359)">Eric Kaler, Form 990 Schedule J Part II, FY2023–FY2025 filings (calendar-year 2022–2024 compensation).</text>
+  </g>
+  <g id="text_21">
+   <text style="fill: #55667a; font: 700 7.6px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: start" x="25.2" y="428.979438" transform="rotate(-0 25.2 428.979438)">Data freeze 2026-12-01 · GLO-CWRU · Not an official CWRU publication</text>
+  </g>
+  <g id="text_22">
+   <text style="fill: #55667a; font: 7.6px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" transform="translate(25.2 396.3638)">Sources: CWRU IRS Form 990 (FY2022–FY2025 originals; FY2021 via ProPublica) — Schedule J verified against original filings.</text>
+   <text style="fill: #55667a; font: 7.6px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" transform="translate(25.2 405.451619)">Schedule J column (F) notes compensation previously reported as deferred on a prior Form 990 for FY2023 and FY2024 filings. Totals include</text>
+   <text style="fill: #55667a; font: 7.6px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" transform="translate(25.2 414.539438)">retirement/deferred and nontaxable benefits.</text>
+  </g>
+  <g id="text_23">
+   <text style="fill: #55667a; font: 8.8px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: start" x="49.68" y="106.82825" transform="rotate(-0 49.68 106.82825)">Base</text>
+  </g>
+  <g id="text_24">
+   <text style="fill: #55667a; font: 8.8px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: start" x="114.032" y="106.82825" transform="rotate(-0 114.032 106.82825)">Bonus &amp; incentive</text>
+  </g>
+  <g id="text_25">
+   <text style="fill: #55667a; font: 8.8px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: start" x="242.448" y="106.82825" transform="rotate(-0 242.448 106.82825)">Other reportable</text>
+  </g>
+  <g id="text_26">
+   <text style="fill: #55667a; font: 8.8px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: start" x="365.936" y="106.82825" transform="rotate(-0 365.936 106.82825)">Retirement &amp; deferred</text>
+  </g>
+  <g id="text_27">
+   <text style="fill: #55667a; font: 8.8px 'DejaVu Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; text-anchor: start" x="514.064" y="106.82825" transform="rotate(-0 514.064 106.82825)">Nontaxable benefits</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p842118bf60">
+   <rect x="136.8" y="128.88" width="478.8" height="221.9"/>
+  </clipPath>
+ </defs>
+</svg>

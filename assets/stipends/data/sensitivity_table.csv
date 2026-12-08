@@ -1,0 +1,12 @@
+comparison,claim_id,value,display,status
+Primary: 2026 MIT / AY2026–27 stipend margin,margin_start_2026,-4532.0,"−$4,532",verified
+Alternative: 2026 MIT / AY2025–26 stipend margin,margin_end_2026,-5532.0,"−$5,532",sensitivity
+Primary: 2021 MIT / AY2021–22 stipend margin,margin_start_2021,2958.0,"+$2,958",verified
+Alternative: 2021 MIT / AY2020–21 (handbook-corroborated) margin,margin_end_2021,2458.0,"+$2,458",sensitivity
+"Stipend multiplier, ending-year (archive AY2022–23)",mult_kaler_vs_stipend,4.110600589746895,4.1×,verified
+"Stipend multiplier, ending-year (handbook AY2022–23)",mult_kaler_vs_stipend_if_handbook,7.515650331999922,7.5×,sensitivity
+"Stipend multiplier, start-year alignment",mult_kaler_vs_stipend_start,5.010433554666621,5.0×,sensitivity
+MIT change 2021→2026,mit_growth_2021_2026,0.5523857071535554,+55.2%,verified
+MIT change 2024→2026 (post category change),mit_growth_2024_2026,0.08658862291890279,+8.7%,sensitivity
+"Raises at $39,000 (current)",raises_39k_people,142.0,142,scenario
+"Raises at $38,000 (scenario)",raises_38k_people,116.0,116,scenario
