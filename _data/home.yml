@@ -32,3 +32,14 @@ closing:
   title: Have any questions? Want to get involved?
   button_label: Contact us
   button_url: /contact/
+highlight:
+  show: true
+  label: "New analysis"
+  title: "Presidential compensation grew 4.1× as fast as the graduate stipend"
+  text: "Between CWRU's FY2023 and FY2025 tax filings, the president's reported compensation grew +42.9%, an increase of $645,557. The standard BSTP stipend grew +10.4%, less than university revenue (+13.8%) and Cuyahoga County's published living-wage estimate (+30.3%)."
+  image: "/assets/images/highlights/F05.png"
+  image_mobile: "/assets/images/highlights/F05_mobile.png"
+  image_alt: "Ranked horizontal bars of cumulative growth FY2023 to FY2025: Kaler base compensation +45.7%, Kaler total compensation +42.9%, MIT estimate +30.3%, other salaries and wages +17.6%, university revenue +13.8%, net assets +13.7%, total expenses +13.6%, BSTP stipend +10.4%."
+  note: "Compensation is reported for calendar years 2022 and 2024; stipends are for AY2022–23 and AY2024–25. Periods are not perfectly aligned. Sources and methods are in the full analysis."
+  button_label: "Read the full analysis"
+  button_url: "/updates/2026/stipends/#F05"

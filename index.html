@@ -9,6 +9,41 @@ layout: default
   </div>
 </section>
 
+{%- assign hl = home.highlight %}
+{%- if hl.show %}
+<section class="band band--paper highlight" aria-labelledby="highlight-title">
+  <link rel="stylesheet" href="{{ '/assets/css/highlight.css' | relative_url }}">
+  <div class="wrap">
+    <div class="highlight__text">
+      {%- if hl.label and hl.label != "" %}
+      <p class="highlight__label">{{ hl.label }}</p>
+      {%- endif %}
+      <h2 class="section-title highlight__title" id="highlight-title">{{ hl.title }}</h2>
+      {%- if hl.text and hl.text != "" %}
+      <p class="highlight__body">{{ hl.text }}</p>
+      {%- endif %}
+    </div>
+    {%- if hl.image and hl.image != "" %}
+    <a class="highlight__media" href="{{ hl.button_url | relative_url }}" tabindex="-1">
+      <picture>
+        {%- if hl.image_mobile and hl.image_mobile != "" %}
+        <source media="(max-width: 40rem)" srcset="{{ hl.image_mobile | relative_url }}">
+        {%- endif %}
+        <img src="{{ hl.image | relative_url }}" alt="{{ hl.image_alt | escape }}">
+      </picture>
+    </a>
+    {%- endif %}
+    {%- if hl.note and hl.note != "" %}
+    <p class="highlight__note">{{ hl.note }}</p>
+    {%- endif %}
+    {%- if hl.button_label and hl.button_label != "" %}
+    <a class="btn" href="{{ hl.button_url | relative_url }}">{{ hl.button_label }}</a>
+    {%- endif %}
+  </div>
+</section>
+{%- endif %}
+
+
 {%- if home.announcement.show %}
 <section class="announcement" aria-label="Announcement">
   <div class="wrap">

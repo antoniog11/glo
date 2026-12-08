@@ -1,0 +1,10 @@
+/* Featured highlight on the home page (index.html, Home page -> Featured highlight in Pages CMS).
+   Uses the site's tokens from _data/theme.yml. The chart is full width so its text stays readable. */
+.highlight { border-bottom: 1px solid var(--rule); }
+.highlight__text { max-width: 46rem; }
+.highlight__label { margin: 0 0 0.5rem; color: var(--brand); font-size: 0.875rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; }
+.highlight__title { margin-bottom: 1rem; color: var(--brand); }
+.highlight__body { margin: 0 0 1.75rem; font-size: clamp(1.05rem, 1rem + 0.3vw, 1.2rem); line-height: 1.5; }
+.highlight__media { display: block; }
+.highlight__media img { display: block; width: 100%; height: auto; border: 1px solid var(--rule); }
+.highlight__note { max-width: 68ch; margin: 0.75rem 0 1.5rem; color: var(--muted); font-size: 0.9rem; line-height: 1.5; }
