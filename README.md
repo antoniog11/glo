@@ -32,6 +32,12 @@ A static site built by GitHub Pages (with its built-in Jekyll) and edited throug
 
 Every save rebuilds the site automatically. Changes show up in about a minute.
 
+**Citations.** To cite a source, link a number to it: type `[1](https://...)`, or select
+the number in the editor and add a link. The site shows it as a small raised ¹ that opens
+the source. This works even after the editor changes the text when saving
+(`_includes/citations.html`). A link whose text is a number of four or more digits, such
+as a year, stays a normal link.
+
 ## What only a maintainer changes
 
 | To change                 | Edit                                             |

@@ -1,0 +1,63 @@
+{%- comment -%}
+  Turns citation numbers in member-written text into small raised links, such as ¹.
+  Usage: {% include citations.html html=some_html %}
+
+  The Pages CMS editor drops <sup> tags and escapes square brackets when it saves, so a
+  citation written as <sup>[1](https://...)</sup> can come back in either of two forms:
+    \[1\](https://...)   shows on the page as the plain text "[1](https://...)"
+    [1](https://...)     shows as an ordinary link "1" on the line
+  This file turns both forms back into <sup><a href="https://...">1</a></sup>.
+  A citation is a number of one to three digits, so a link such as [2017](...) is left alone.
+{%- endcomment -%}
+{%- comment -%}
+  The end marker keeps split from dropping an empty last piece when the text ends
+  with "</a>"; it is removed again at the end.
+{%- endcomment -%}
+{%- assign html = include.html | append: "@@CITATIONS-END@@" -%}
+
+{%- comment -%} Form 1: the plain text "[N](https://...)" or "[N](http://...)". {%- endcomment -%}
+{%- if html contains "](http" -%}
+  {%- assign pieces = html | split: "](http" -%}
+  {%- capture html -%}
+    {%- for piece in pieces -%}
+      {%- if forloop.first -%}{%- assign before = piece -%}{%- continue -%}{%- endif -%}
+      {%- assign number = before | split: "[" | last -%}
+      {%- assign number_check = number | plus: 0 | append: "" -%}
+      {%- assign url = piece | split: ")" | first -%}
+      {%- if number_check == number and number.size <= 3 and piece contains ")" and before contains "[" -%}
+        {%- assign cut = number.size | plus: 1 -%}
+        {%- assign keep = before.size | minus: cut -%}
+        {{- before | slice: 0, keep -}}<sup><a href="http{{ url }}">{{ number }}</a></sup>
+        {%- assign skip = url.size | plus: 1 -%}
+        {%- assign rest = piece.size | minus: skip -%}
+        {%- assign before = piece | slice: skip, rest -%}
+      {%- else -%}
+        {{- before -}}](http
+        {%- assign before = piece -%}
+      {%- endif -%}
+    {%- endfor -%}
+    {{- before -}}
+  {%- endcapture -%}
+{%- endif -%}
+
+{%- comment -%} Form 2: a link whose text is only a number, not already inside <sup>. {%- endcomment -%}
+{%- if html contains "</a>" -%}
+  {%- assign pieces = html | split: "</a>" -%}
+  {%- capture html -%}
+    {%- for piece in pieces -%}
+      {%- if forloop.last -%}{{- piece -}}{%- break -%}{%- endif -%}
+      {%- assign link = piece | split: "<a " | last -%}
+      {%- assign number = link | split: ">" | last -%}
+      {%- assign number_check = number | plus: 0 | append: "" -%}
+      {%- assign keep = piece.size | minus: link.size | minus: 3 -%}
+      {%- assign before = piece | slice: 0, keep -%}
+      {%- assign before_end = before | slice: -5, 5 -%}
+      {%- if piece contains "<a " and number_check == number and number.size <= 3 and before_end != "<sup>" -%}
+        {{- before -}}<sup><a {{ link }}</a></sup>
+      {%- else -%}
+        {{- piece -}}</a>
+      {%- endif -%}
+    {%- endfor -%}
+  {%- endcapture -%}
+{%- endif -%}
+{{- html | remove: "@@CITATIONS-END@@" -}}

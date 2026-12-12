@@ -4,16 +4,18 @@
   Usage: {% include site-links.html html=some_html %}
   Leaves full addresses (https://...), protocol-relative ones (//...) and links that
   already start with the baseurl untouched.
+  It also turns citation numbers into small raised links first (see citations.html).
 {%- endcomment -%}
+{%- capture cited_html -%}{% include citations.html html=include.html %}{%- endcapture -%}
 {%- assign base = site.baseurl | default: "" -%}
 {%- if base == "" -%}
-{{ include.html }}
+{{ cited_html }}
 {%- else -%}
 {%- assign href_new = 'href="' | append: base | append: '/' -%}
 {%- assign src_new = 'src="' | append: base | append: '/' -%}
 {%- assign href_twice = 'href="' | append: base | append: base | append: '/' -%}
 {%- assign src_twice = 'src="' | append: base | append: base | append: '/' -%}
-{{ include.html
+{{ cited_html
   | replace: 'href="//', 'href="@@PROTOCOL-RELATIVE@@'
   | replace: 'src="//', 'src="@@PROTOCOL-RELATIVE@@'
   | replace: 'href="/', href_new
