@@ -130,6 +130,16 @@ content:
             label: Text
             type: rich-text
             options: { format: markdown }
+      - name: grievances_council
+        label: Grievances Council
+        type: file
+        path: grievances-council.md
+        fields:
+          - { name: title, label: Title, type: string, required: true }
+          - name: body
+            label: Text
+            type: rich-text
+            options: { format: markdown }
       - name: misc
         label: Misc
         type: file

@@ -20,6 +20,8 @@ defaults:
     values: { layout: post }
   - scope: { path: about.md }
     values: { layout: page, permalink: /about/ }
+  - scope: { path: grievances-council.md }
+    values: { layout: page, permalink: /grievances-council/ }
   - scope: { path: misc.md }
     values: { layout: page, permalink: /misc/ }
   - scope: { path: contact.md }

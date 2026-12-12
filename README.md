@@ -25,7 +25,7 @@ A static site built by GitHub Pages (with its built-in Jekyll) and edited throug
 | --------------- | ----------------------------------------------------------- | ---------------- |
 | Updates         | Blog posts. Each post is its own page.                      | `_posts/`        |
 | Home page       | Headline, announcement bar, intro, image cards, buttons     | `_data/home.yml` |
-| Pages → About, Contact, Misc | Title and text of each page                    | `about.md` etc.  |
+| Pages → About, Grievances Council, Contact, Misc | Title and text of each page | `about.md` etc.  |
 | Pages → FAQ     | Sections, questions and answers, and the references list    | `_data/faq.yml`  |
 | Pages → Grad Unions | The list of graduate unions and the text above it       | `_data/grad_unions.yml` |
 | Site settings   | Name, logo, email, meeting info, social links               | `_data/site.yml` |
