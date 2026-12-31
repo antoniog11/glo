@@ -14,14 +14,16 @@ intro:
 features:
   title: What we’re working on
   cards:
-    - title: Coming Soon. Tell us your priorities here.
+    - title: Grievances Council
+      url: /grievances-council/
+    - title: Direct Action Campaign Coming Soon. Tell us your priorities here.
       url: https://docs.google.com/forms/d/e/1FAIpQLSfZlxSg5H6k3o9eBM9ccyu3f7gfhQDnApVZFvMkiqj9jiGnGw/viewform
 resources:
   title: Resources for members
   rows:
     - label: New members
-      button_label: Join Us
-      url: https://docs.google.com/forms/d/e/1FAIpQLSdAHwnZgJeUp01a_Hxu_4F8avwnk7XPx-jCT6jkXnesoGgJVg/viewform
+      button_label: Read the FAQ
+      url: /faq/
     - label: Meetings and events
       button_label: See updates
       url: /updates/
